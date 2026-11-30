@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4 miliardy tokenů za 200 $ místo 15 000 $: Skutečná kontrola nákladů u AI agentů — Marian Stancik</title>
+<meta name="description" content="Spouštět každý úkol agenta na frontier modelu je způsob, jak se rozpočty vypaří. Zde je nastavení routingu, které snížilo můj účet za tokeny o ~98 % — a jak měřím, zda se to vyplatí.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.marianstancik.dev/blog/posts/cs/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
+<link rel="alternate" hreflang="en" href="https://www.marianstancik.dev/blog/posts/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
+<link rel="alternate" hreflang="sk" href="https://www.marianstancik.dev/blog/posts/sk/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
+<link rel="alternate" hreflang="cs" href="https://www.marianstancik.dev/blog/posts/cs/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
+<link rel="alternate" hreflang="de" href="https://www.marianstancik.dev/blog/posts/de/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
+<link rel="alternate" hreflang="pl" href="https://www.marianstancik.dev/blog/posts/pl/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
+<link rel="alternate" hreflang="x-default" href="https://www.marianstancik.dev/blog/posts/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Knowledge Graph">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#08080F">
+
+<!-- Open Graph -->
+<meta property="og:title" content="4 miliardy tokenů za 200 $ místo 15 000 $: Skutečná kontrola nákladů u AI agentů — Marian Stancik">
+<meta property="og:description" content="Spouštět každý úkol agenta na frontier modelu je způsob, jak se rozpočty vypaří. Zde je nastavení routingu, které snížilo můj účet za tokeny o ~98 % — a jak měřím, zda se to vyplatí.">
+<meta property="og:url" content="https://www.marianstancik.dev/blog/posts/cs/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://www.marianstancik.dev/og-image.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="4 miliardy tokenů za 200 $ místo 15 000 $: Skutečná kontrola nákladů u AI agentů">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="sk_SK">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:site_name" content="Marian Stancik">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marian_s_ai">
+<meta name="twitter:creator" content="@marian_s_ai">
+<meta name="twitter:image" content="https://www.marianstancik.dev/og-image.webp">
+
+<meta name="ai-generated-content" content="true">
+
+<!-- JSON-LD Structured Data with BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "4 miliardy tokenů za 200 $ místo 15 000 $: Skutečná kontrola nákladů u AI agentů",
+      "description": "Spouštět každý úkol agenta na frontier modelu je způsob, jak se rozpočty vypaří. Zde je nastavení routingu, které snížilo můj účet za tokeny o ~98 % — a jak měřím, zda se to vyplatí.",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {
+        "@type": "Person",
+        "name": "Marian Stancik",
+        "url": "https://www.marianstancik.dev"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Marian Stancik"
+      },
+      "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/cs/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control",
+      "keywords": ["AI Agents", "Token Economics", "DeepSeek", "OpenRouter", "Cost Control"],
+      "isBasedOn": "https://schema.org/AIGeneratedContent",
+      "creativeWorkStatus": "AIGenerated"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Domů",
+          "item": "https://www.marianstancik.dev/cs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.marianstancik.dev/cs/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "4 miliardy tokenů za 200 $ místo 15 000 $: Skutečná kontrola nákladů u AI agentů",
+          "item": "https://www.marianstancik.dev/blog/posts/cs/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#08080F;color:#E8E8F0;line-height:1.8;-webkit-font-smoothing:antialiased}
+.container{max-width:740px;margin:0 auto;padding:0 24px}
+nav{padding:16px 24px;border-bottom:1px solid rgba(255,255,255,0.04);background:rgba(8,8,15,0.85);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100}
+.nav-inner{max-width:740px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.nav-inner a{color:#8888A0;text-decoration:none;font-size:0.85rem;transition:color 0.3s}
+.nav-inner a:hover{color:#CD7F32}
+article{padding:48px 0 80px}
+.post-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:32px;font-size:0.78rem;color:#9090A8}
+.post-meta .tag{background:rgba(205,127,50,0.08);color:#E8B86D;padding:3px 10px;border-radius:100px;font-size:0.65rem;border:1px solid rgba(205,127,50,0.15)}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#F0F0F5;line-height:1.25;letter-spacing:-0.02em;margin-bottom:8px}
+h2{font-size:1.3rem;font-weight:600;color:#F0F0F5;margin:36px 0 12px;line-height:1.35}
+h3{font-size:1.05rem;font-weight:600;color:#D0D0E0;margin:24px 0 8px}
+p{color:#B0B0C8;margin-bottom:16px;font-size:0.95rem}
+a{color:#E8B86D;transition:color 0.3s}
+a:hover{color:#CD7F32}
+ul,ol{padding-left:20px;margin-bottom:16px;color:#B0B0C8;font-size:0.95rem}
+li{margin-bottom:6px}
+code{background:rgba(255,255,255,0.04);padding:2px 6px;border-radius:4px;font-size:0.85rem;color:#E8B86D;font-family:'Fira Code','Cascadia Code','JetBrains Mono',monospace}
+pre{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:20px;overflow-x:auto;margin-bottom:20px;font-size:0.82rem;line-height:1.5}
+pre code{background:none;padding:0;color:#C8C8D8}
+.callout{background:rgba(205,127,50,0.06);border-left:3px solid #CD7F32;border-radius:0 8px 8px 0;padding:16px 20px;margin:24px 0;color:#E8E8F0}
+footer{padding:36px 24px;text-align:center;color:#9090A8;font-size:0.75rem;border-top:1px solid rgba(255,255,255,0.04)}
+footer a{color:#8888A0;text-decoration:none}
+footer a:hover{color:#CD7F32}
+@media(max-width:600px){article{padding:32px 0 60px}}
+</style>
+<script defer src="https://api.marianstancik.dev/script.js" data-website-id="ec1c0df8-e51f-4236-9ad0-e3992f0b1637"></script>
+<script defer src="/js/posthog.js"></script>
+</head>
+<body>
+
+<nav aria-label="Navigace blogu">
+  <div class="nav-inner">
+    <a href="/cs/" aria-label="Marian Stancik domů"><span style="font-size:1.1rem">←</span> Domů</a>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <a href="/cs/blog/">Blog</a>
+      <div style="display:flex;gap:4px;background:rgba(255,255,255,0.06);padding:2px 4px;border-radius:100px;font-size:0.72rem;font-weight:600;">
+        <a href="/blog/posts/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control" hreflang="en" lang="en" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">EN</a>
+        <a href="/blog/posts/sk/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control" hreflang="sk" lang="sk" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">SK</a>
+        <a href="/blog/posts/cs/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control" hreflang="cs" lang="cs" style="padding:2px 8px;border-radius:100px;color:#CD7F32;background:rgba(205,127,50,0.15);text-decoration:none;">CS</a>
+        <a href="/blog/posts/de/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control" hreflang="de" lang="de" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">DE</a>
+        <a href="/blog/posts/pl/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control" hreflang="pl" lang="pl" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">PL</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+<article>
+<div class="post-meta">
+  <span>30. listopadu 2026</span>
+  <span class="tag">AI Agents</span>
+  <span>6 min čtení</span>
+  <span>Marian Stancik</span>
+</div>
+
+<h1>4 miliardy tokenů za 200 $ místo 15 000 $: Skutečná kontrola nákladů u AI agentů</h1>
+
+<div class="post-content">
+<p>Minulý měsíc moji agenti zpracovali přibližně 4 miliardy tokenů. Účet OpenRouter byl zhruba $200. Stejný objem na nejdražších frontier modelech by se vyšplhal někam k $15,000. Stejné úkoly, stejný užitečný výstup — rozdíl přibližně 98 %, který vzniká routingem, ne tajným promptem.</p><p>Za posledních 12 měsíců vypadá celkový obrázek takto: 11.5 miliardy tokenů, 113,000 požadavků, celkem $416.19. To vychází na $0.04 za milion tokenů v průměru, s mírou zásahů do cache 86.1%. Hermes Agent zpracoval 6.67 miliardy z těchto tokenů, OpenBot 4.67 miliardy.</p><h2>Problém: jeden drahý model na každý úkol</h2><p>Většina lidí, se kterými mluvím, nastaví jeden model na všechno a už se na to nikdy nepodívají. Obvykle je to ten největší a nejdražší, protože to působí bezpečněji. Pak se diví, proč měsíc práce agenta stojí víc než ojeté auto.</p><p>Matematika je nudná a brutální. Smyčka agenta není jeden požadavek — je to 20, 40, někdy 80 kroků a každý krok znovu odesílá kontext. Úkol, který na obrazovce vypadá malý, může snadno mít 150,000 až 250,000 tokenů, jakmile se započítají nástroje, historie a obsah souborů. Při frontier ceně vstupu $10 až $15 za milion tokenů je to $2 až $4 za jediný úkol. Spusťte 100 úkolů denně a jste na $200 až $400 denně, dřív než se vůbec někdo zeptá, zda ten úkol ten model vůbec potřeboval.</p><p>A tady je ta část, která bolí: většina těch kroků není těžká. Přejmenovávání souborů, třídění schránky, vytahování tří polí z faktury, sepisování odpovědi ve známém tónu, kontrola, zda stránka vrátila 200. Platit za to frontier ceny je jako najímat chirurga na loupání brambor.</p><h2>Jak to dělám: routovat podle úkolu, ne podle zvyku</h2><p>Vše jde přes OpenRouter, který mi umožňuje přepínat modely pro každý požadavek, aniž bych přepisoval agenta. Rozdělení je přibližně:</p><ul><li><strong>~82% DeepSeek V4 Flash</strong> — výchozí pracovník. Rutinní extrakce, klasifikace, sepisování, shrnování, volání nástrojů s jasnými schématy.</li><li><strong>~10% GLM Flash</strong> — levný strukturovaný výstup, kde chci mírně odlišný profil selhání, většinou extrakce JSON.</li><li><strong>~8% frontier modely</strong> — pouze pro skutečně těžké uvažování, finální kontrolu něčeho, co jde veřejně, nebo když levný model u stejného úkolu dvakrát selhal.</li></ul><p>V praxi to funguje díky dvěma pravidlům.</p><p><strong>1. Eskalujte, nevolte výchozí.</strong> Agent začíná levně. Pokud validace dvakrát selže, eskaluje o jednu úroveň a zaznamená proč. Ten log je nejcennější soubor v projektu — po několika týdnech přesně víte, které úkoly skutečně potřebují drahý model, a téměř nikdy jich není tolik, kolik jste předpokládali.</p><p><strong>2. Udržujte prompt v cacheovatelné podobě.</strong> Moje míra zásahů do cache 86.1% není štěstí. Statické instrukce, schémata nástrojů a referenční dokumenty sedí nahoře v promptu, beze změny. Cokoli dynamického — časová razítka, ID, vstup uživatele — jde dolů. Ve chvíli, kdy dáte <code>Current time: 14:32:07</code> na první řádek, platíte plnou cenu za celý kontext při každém jednotlivém kroku.</p><p>Měření je jednoduché. Zaznamenávám tokeny na vstupu, tokeny na výstupu, model, zásahy do cache, latenci a — co je nejdůležitější — zda úkol skutečně uspěl. Cena za úspěšný úkol je jediné číslo, které stojí za optimalizaci. Cena za milion tokenů je marnivá metrika, pokud vám klesá míra úspěšnosti.</p><h2>Kde to selhává a na co si dát pozor</h2><p>Levné modely nejsou malé verze drahých. Selhávají jinak.</p><ul><li><strong>Dlouhé vícestupňové uvažování.</strong> DeepSeek Flash je v pořádku u jednoho jasného kroku. Dejte mu dvanáctikrokový plán se závislostmi a začne přeskakovat věci. Na to je tu eskalační úroveň.</li><li><strong>Smyčky opakování požírají úspory.</strong> Levný model, který selže čtyřikrát, stojí víc než jedno čisté frontier volání. Omezte opakování na dvě, pak eskalujte.</li><li><strong>Tiché poklesy kvality.</strong> Nikdo vám nenapíše, když se výstup mírně zhorší. Udržujte 30 až 50 pevných testovacích případů a spouštějte je po každé změně modelu nebo promptu. Mně odhalily dvě regrese, kterých bych si okem nikdy nevšiml.</li><li><strong>Minutí cache kvůli malým úpravám.</strong> Přeformulování systémového promptu zneplatní cache. Dělejte změny promptu dávkově, místo abyste je ladili denně.</li><li><strong>Ne každá zátěž je náročná na tokeny.</strong> Pokud spouštíte 200 požadavků měsíčně, nic z toho nehraje roli. Optimalizujte, až když je účet skutečný.</li></ul><p>Jedna upřímná poznámka k právní stránce: jsem student třetího ročníku práv, ne právník, a neposkytuji právní poradenství. Cokoli píšu o EU AI Act nebo GDPR, je osobní poznámka — u skutečných otázek compliance se obraťte na advokáta. K transparentnosti: tento článek a web jsou připravovány s AI agenty a závěrečnou lidskou kontrolou, což je přesně to, o čem je článek 50.</p><h2>Shrnutí</h2><p>AI je nástroj, ne magie, a účet je místo, kde se to ukáže. Routing rutinní práce na DeepSeek přes OpenRouter mi snížil průměrnou cenu na přibližně $0.04 za milion tokenů — zhruba 98% pod úrovní provozování všeho na frontier modelech — bez viditelného poklesu v práci, která skutečně vychází.</p><p>Pokud si chcete porovnat poznámky ke svému vlastnímu nastavení, napište mi na WhatsApp na <a href="https://wa.me/421940377855">+421 940 377 855</a>. K dispozici jsou také bezplatné prompty a nástroje na <a href="/en/tools/">/en/tools/</a>, pokud raději začnete sami.</p>
+</div>
+</article>
+</div>
+
+<footer>
+  <p>© 2026 <a href="/cs/">Marian Stancik</a> — <a href="/cs/">www.marianstancik.dev</a></p>
+</footer>
+</body>
+</html>
