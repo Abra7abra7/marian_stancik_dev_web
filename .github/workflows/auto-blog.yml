@@ -47,12 +47,14 @@ jobs:
           BLOG_GEN_MODEL: ${{ vars.BLOG_GEN_MODEL || 'deepseek/deepseek-v4.1-flash-1017' }}
           HERMES_TRANSLATE_MODEL: ${{ vars.HERMES_TRANSLATE_MODEL || 'deepseek/deepseek-v4.1-flash-1017' }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_TOPIC: ${{ github.event.inputs.topic }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
-          EXTRA_ARGS=""
-          if [ -n "${{ github.event.inputs.topic }}" ]; then
-            EXTRA_ARGS="$EXTRA_ARGS --topic \"${{ github.event.inputs.topic }}\""
+          args=(scripts/generate_blog_draft.py)
+          if [ -n "$INPUT_TOPIC" ]; then
+            args+=(--topic "$INPUT_TOPIC")
           fi
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            EXTRA_ARGS="$EXTRA_ARGS --dry-run"
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
           fi
-          eval python3 scripts/generate_blog_draft.py $EXTRA_ARGS
+          python3 "${args[@]}"

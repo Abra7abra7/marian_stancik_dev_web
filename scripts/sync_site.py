@@ -299,8 +299,11 @@ def sync_sitemap(config):
         add(loc, alts, today, changefreq, priority)
 
     legal = [
-        ("/impressum", None), ("/impressum-en", None), ("/cookie", None),
-        ("/privacy", "/privacy-sk"), ("/terms", "/terms-sk"), ("/disclaimer", "/disclaimer-sk"),
+        ("/impressum-en", "/impressum"),
+        ("/cookie-en", "/cookie"),
+        ("/privacy", "/privacy-sk"),
+        ("/terms", "/terms-sk"),
+        ("/disclaimer", "/disclaimer-sk"),
     ]
     for en_path, sk_path in legal:
         if sk_path:
@@ -309,8 +312,6 @@ def sync_sitemap(config):
             add(SITE + sk_path, alts, today, 'monthly', '0.5')
         else:
             add(SITE + en_path, None, today, 'monthly', '0.5')
-    for extra in ["/llms.txt", "/llms-full.txt"]:
-        add(SITE + extra, None, today, 'monthly', '0.5')
 
     posts = []
     if os.path.exists(POSTS_JSON):
