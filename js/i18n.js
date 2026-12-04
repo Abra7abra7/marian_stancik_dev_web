@@ -417,7 +417,8 @@ document.addEventListener('click', function(e) {
   function run() {
     const params = new URLSearchParams(window.location.search);
     const state = params.get('confirmed');
-    if (state === null) return;
+    const unsub = params.get('unsubscribed');
+    if (state === null && unsub === null) return;
     const status = document.getElementById('leadStatus');
     const form = document.getElementById('leadForm');
     if (!status) return;
@@ -425,6 +426,40 @@ document.addEventListener('click', function(e) {
     const isCs = currentLang === 'cs';
     const isDe = currentLang === 'de';
     const isPl = currentLang === 'pl';
+
+    if (unsub !== null) {
+      if (unsub === '1') {
+        if (form) form.style.display = 'none';
+        const confirmNote = document.getElementById('leadConfirmNote');
+        const leadNote = document.getElementById('leadNote');
+        if (confirmNote) confirmNote.style.display = 'none';
+        if (leadNote) leadNote.style.display = 'none';
+        const uTitle = isSk ? '✅ Súhlas odvolaný — požiadavka na výmaz bola zaevidovaná'
+          : isCs ? '✅ Souhlas odvolán — žádost o výmaz byla zaevidována'
+          : isDe ? '✅ Einwilligung widerrufen — Löschantrag wurde erfasst'
+          : isPl ? '✅ Zgoda wycofana — żądanie usunięcia zostało zarejestrowane'
+          : '✅ Consent withdrawn — data erasure request recorded';
+        const uDesc = isSk ? 'Tvoj e-mail bude trvalo vymazaný zo schránky prevádzkovateľa bez zbytočného odkladu (najneskôr do 30 dní podľa čl. 17 GDPR) a žiadne ďalšie e-maily ti neprídu. Potvrdenie sme ti poslali aj e-mailom.'
+          : isCs ? 'Tvůj e-mail bude trvale smazán ze schránky provozovatele bez zbytečného odkladu (nejpozději do 30 dnů dle čl. 17 GDPR) a žádné další e-maily ti nepřijdou.'
+          : isDe ? 'Deine E-Mail wird unverzüglich (spätestens innerhalb von 30 Tagen gemäß Art. 17 DSGVO) dauerhaft gelöscht und du erhältst keine weiteren E-Mails.'
+          : isPl ? 'Twój adres e-mail zostanie trwale usunięty bez zbędnej zwłoki (najpóźniej w ciągu 30 dni zgodnie z art. 17 RODO) i nie otrzymasz już żadnych wiadomości.'
+          : 'Your email will be permanently deleted from the operator’s inbox without undue delay (within 30 days at the latest under Art. 17 GDPR) and no further emails will be sent. A confirmation email is on its way.';
+        status.className = 'lead-status lead-success';
+        status.innerHTML = `
+          <div style="text-align:left;padding:18px 20px;border-radius:12px;border:1px solid rgba(205,127,50,0.45);background:rgba(205,127,50,0.08);margin-top:8px;">
+            <p style="margin:0 0 8px;font-weight:700;font-size:1.05rem;color:#F0F0F5;">${uTitle}</p>
+            <p style="margin:0;color:#CBD5E1;font-size:0.92rem;line-height:1.55;">${uDesc}</p>
+          </div>`;
+      } else {
+        status.className = 'lead-status lead-error';
+        status.textContent = (isSk || isCs)
+          ? '❌ Neplatný odkaz na odhlásenie. Ak chceš odvolať súhlas, napíš na marianstancik@agentmail.to.'
+          : '❌ Invalid unsubscribe link. To withdraw consent, email marianstancik@agentmail.to.';
+      }
+      const panel = document.getElementById('lead-capture');
+      if (panel) setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'center' }), 120);
+      return;
+    }
     const kitFile = (isSk || isCs) ? '/downloads/ai-agent-starter-kit-sk.md' : '/downloads/ai-agent-starter-kit-en.md';
     const langPrefix = ['en', 'sk', 'cs', 'de', 'pl'].includes(currentLang) ? `/${currentLang}` : '/en';
 

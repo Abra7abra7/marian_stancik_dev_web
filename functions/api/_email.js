@@ -20,7 +20,7 @@ export function hasEmailConfig(env) {
   );
 }
 
-export async function sendEmail(env, { to, subject, text, html, replyTo } = {}) {
+export async function sendEmail(env, { to, subject, text, html, replyTo, headers } = {}) {
   if (env.RESEND_API_KEY) {
     const payload = {
       from: env.EMAIL_FROM || DEFAULT_FROM,
@@ -30,6 +30,7 @@ export async function sendEmail(env, { to, subject, text, html, replyTo } = {}) 
     };
     if (text) payload.text = text;
     if (html) payload.html = html;
+    if (headers && typeof headers === 'object') payload.headers = headers;
 
     const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',

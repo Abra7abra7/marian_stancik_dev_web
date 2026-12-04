@@ -14,6 +14,13 @@ function b64urlDecode(s) {
   return atob(s);
 }
 
+async function hmacSign(data, secretStr) {
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey('raw', enc.encode(secretStr), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign('HMAC', key, enc.encode(data));
+  return [...new Uint8Array(sig)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
 async function hmacVerify(data, sigHex, secretStr) {
   if (!/^[0-9a-f]{64}$/i.test(sigHex)) return false;
   const sigBytes = new Uint8Array(32);
@@ -78,14 +85,19 @@ export async function onRequestGet(context) {
   // (kdysi) Flip statusu v CRM — teraz no-op
   const crmRes = await crmToSheets('newsletter_confirm', { email, source, status: 'confirmed', date: dateStr, time: timeStr });
 
-  // 2. Welcome email with the downloadable Starter Kit bundle (sent ONLY now, after the confirmed click)
+  // 2. Welcome email with the downloadable Starter Kit bundle + 1-click GDPR unsubscribe (Art. 7(3) & Art. 17)
+  const unsubPayload = btoa(JSON.stringify({ e: email, l: uiLang, p: 'unsub', t: Date.now() }))
+    .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  const unsubSig = await hmacSign(unsubPayload, secret);
+  const unsubUrl = `${SITE}/api/unsubscribe?token=${encodeURIComponent(`${unsubPayload}.${unsubSig}`)}`;
+
   const bundleLink = `${SITE}/downloads/ai-agent-starter-kit-${lang}.md`;
   const kitLink = `${SITE}/${uiLang}/tools/prompt-library`;
   const howLink = `${SITE}/${uiLang}/how-it-works`;
   const subject = lang === 'sk' ? 'Tvoj AI Agent Starter Kit (na stiahnutie)' : 'Your AI Agent Starter Kit (ready to download)';
   const text = lang === 'sk'
-    ? `Ahoj,\n\npotvrdenie prišlo — tu je tvoj kompletný AI Agent Starter Kit na stiahnutie:\n\n⬇ Stiahnuť kompletný balík (.md — nahraj rovno do Claude, ChatGPT, Cursor, Hermes alebo OpenBot):\n   ${bundleLink}\n\nČo v balíku nájdeš (čo na verejnom webe nie je pokope):\n1. Playbook: Tvoj prvý funkčný AI agent za jedno popoludnie (3 kroky)\n2. Hotová šablóna AGENTS-starter.md (pravidlá, právomoci, formát výstupu)\n3. Produkčný Guardrails Checklist (12 kontrolných bodov pred spustením)\n4. Všetkých 15 overených promptov v jednom súbore na okamžité použitie\n\nOnline zdroje:\n- Knižnica promptov: ${kitLink}\n- Ako funguje náš 14-agentový tím: ${howLink}\n\nBonus (zdarma, bez háčika):\nOdpíš na tento e-mail jednou vetou, akú rutinnú úlohu chceš zautomatizovať ako prvú — pošlem ti späť konkrétny návrh role a pravidiel pre tvojho prvého agenta.\n\n— Marian Stancik\n\n(EU AI Act čl. 50: Tento e-mail odoslal automatizovaný systém marianstancik.dev pod ľudským dohľadom. Toto je posledný automatický e-mail z tejto sekvencie.)`
-    : `Hi,\n\nconfirmation received — here is your complete downloadable AI Agent Starter Kit:\n\n⬇ Download the full bundle (.md — upload directly to Claude, ChatGPT, Cursor, Hermes, or OpenBot):\n   ${bundleLink}\n\nWhat is inside the bundle:\n1. Playbook: Your first working AI agent in an afternoon (3 steps)\n2. Drop-in AGENTS-starter.md template (role, output contract, permissions & guardrails)\n3. Production Guardrails Checklist (12-point pre-flight check)\n4. All 15 field-tested prompts in a single copy/import file\n\nOnline links:\n- Prompt Library: ${kitLink}\n- How the 14-agent team works: ${howLink}\n\nFree 1-on-1 bonus:\nReply to this email with one sentence about the first routine task you want to automate — I will send back a concrete role and guardrails setup for your first agent.\n\n— Marian Stancik\n\n(EU AI Act Art. 50: This email was sent by an automated system on marianstancik.dev under human oversight. This is the last automated email of this sequence.)`;
+    ? `Ahoj,\n\npotvrdenie prišlo — tu je tvoj kompletný AI Agent Starter Kit na stiahnutie:\n\n⬇ Stiahnuť kompletný balík (.md — nahraj rovno do Claude, ChatGPT, Cursor, Hermes alebo OpenBot):\n   ${bundleLink}\n\nČo v balíku nájdeš (čo na verejnom webe nie je pokope):\n1. Playbook: Tvoj prvý funkčný AI agent za jedno popoludnie (3 kroky)\n2. Hotová šablóna AGENTS-starter.md (pravidlá, právomoci, formát výstupu)\n3. Produkčný Guardrails Checklist (12 kontrolných bodov pred spustením)\n4. Všetkých 15 overených promptov v jednom súbore na okamžité použitie\n\nOnline zdroje:\n- Knižnica promptov: ${kitLink}\n- Ako funguje náš 14-agentový tím: ${howLink}\n\nBonus (zdarma, bez háčika):\nOdpíš na tento e-mail jednou vetou, akú rutinnú úlohu chceš zautomatizovať ako prvú — pošlem ti späť konkrétny návrh role a pravidiel pre tvojho prvého agenta.\n\n— Marian Stancik\n\nOdvolať súhlas a vymazať moje údaje (1 klik): ${unsubUrl}\n(EU AI Act čl. 50: Tento e-mail odoslal automatizovaný systém marianstancik.dev pod ľudským dohľadom. Toto je posledný automatický e-mail z tejto sekvencie.)`
+    : `Hi,\n\nconfirmation received — here is your complete downloadable AI Agent Starter Kit:\n\n⬇ Download the full bundle (.md — upload directly to Claude, ChatGPT, Cursor, Hermes, or OpenBot):\n   ${bundleLink}\n\nWhat is inside the bundle:\n1. Playbook: Your first working AI agent in an afternoon (3 steps)\n2. Drop-in AGENTS-starter.md template (role, output contract, permissions & guardrails)\n3. Production Guardrails Checklist (12-point pre-flight check)\n4. All 15 field-tested prompts in a single copy/import file\n\nOnline links:\n- Prompt Library: ${kitLink}\n- How the 14-agent team works: ${howLink}\n\nFree 1-on-1 bonus:\nReply to this email with one sentence about the first routine task you want to automate — I will send back a concrete role and guardrails setup for your first agent.\n\n— Marian Stancik\n\nWithdraw consent & erase my data (1 click): ${unsubUrl}\n(EU AI Act Art. 50: This email was sent by an automated system on marianstancik.dev under human oversight. This is the last automated email of this sequence.)`;
   const html = `<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#222;line-height:1.6;">
     <h2 style="color:#CD7F32;">${lang === 'sk' ? 'Tvoj AI Agent Starter Kit' : 'Your AI Agent Starter Kit'}</h2>
     <p>${lang === 'sk' ? 'Potvrdenie prišlo — tu je tvoj kompletný balík (.md), ktorý si môžeš rovno nahrať do Claude, ChatGPT, Cursor, Hermes alebo OpenBot:' : 'Confirmation received — here is your complete downloadable bundle (.md), ready to upload into Claude, ChatGPT, Cursor, Hermes, or OpenBot:'}</p>
@@ -104,12 +116,23 @@ export async function onRequestGet(context) {
         ? 'Odpíš na tento e-mail jednou vetou, akú rutinnú úlohu chceš zautomatizovať ako prvú — pošlem ti späť konkrétny návrh role a pravidiel pre tvojho prvého agenta.'
         : 'Reply to this email with one sentence about the first routine task you want to automate — I will send back a concrete role and guardrails setup for your first agent.'}
     </div>
-    <p style="font-size:0.8rem;color:#888;">${lang === 'sk' ? 'Toto je druhý a posledný automatický e-mail z tejto sekvencie.' : 'This is the second and last automated email of this sequence.'}</p>
+    <p style="font-size:0.8rem;color:#666;border-top:1px solid #eee;padding-top:12px;">${lang === 'sk'
+      ? 'Toto je druhý a posledný automatický e-mail z tejto sekvencie. <a href="' + unsubUrl + '" style="color:#CD7F32;text-decoration:underline;">Odvolať súhlas a vymazať moje údaje (1 klik)</a> · <a href="' + SITE + '/privacy-sk" style="color:#888;">Ochrana údajov</a>'
+      : 'This is the second and last automated email of this sequence. <a href="' + unsubUrl + '" style="color:#CD7F32;text-decoration:underline;">Withdraw consent &amp; erase my data (1 click)</a> · <a href="' + SITE + '/privacy" style="color:#888;">Privacy Policy</a>'}</p>
     <p style="font-size:0.75rem;color:#999;">${lang === 'sk' ? 'EU AI Act čl. 50: Automatizovaný e-mail zo systému marianstancik.dev pod ľudským dohľadom.' : 'EU AI Act Art. 50: Automated email from marianstancik.dev under human oversight.'}</p>
   </body></html>`;
 
   try {
-    await sendEmail(env, { to: email, subject, text, html });
+    await sendEmail(env, {
+      to: email,
+      subject,
+      text,
+      html,
+      headers: {
+        'List-Unsubscribe': `<${unsubUrl}>`,
+        'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+      }
+    });
   } catch (e) {
     console.error('Welcome email failed:', e.message);
     // status is already confirmed; the kit email can be re-sent manually — still redirect as success
