@@ -90,12 +90,26 @@ function switchLanguage(lang) {
     const pairedPages = ['services', 'privacy', 'terms', 'disclaimer'];
     for (const page of pairedPages) {
       if (path === `/${page}` || path === `/${page}.html`) {
-        if (lang === 'sk') {
+        if (lang === 'sk' || lang === 'cs') {
           window.location.href = `/${page}-sk`;
           return;
         }
       } else if (path === `/${page}-sk` || path === `/${page}-sk.html`) {
-        if (lang !== 'sk') {
+        if (lang !== 'sk' && lang !== 'cs') {
+          window.location.href = `/${page}`;
+          return;
+        }
+      }
+    }
+    const invertedLegal = ['cookie', 'impressum'];
+    for (const page of invertedLegal) {
+      if (path === `/${page}` || path === `/${page}.html`) {
+        if (lang !== 'sk' && lang !== 'cs') {
+          window.location.href = `/${page}-en`;
+          return;
+        }
+      } else if (path === `/${page}-en` || path === `/${page}-en.html`) {
+        if (lang === 'sk' || lang === 'cs') {
           window.location.href = `/${page}`;
           return;
         }
@@ -225,6 +239,13 @@ function applyTranslations() {
   legalPages.forEach(p => {
     const targetHref = (currentLang === 'sk' || currentLang === 'cs') ? `/${p}-sk` : `/${p}`;
     document.querySelectorAll(`a[href="/${p}"], a[href="/${p}-sk"]`).forEach(el => {
+      el.setAttribute('href', targetHref);
+    });
+  });
+  const invertedLegalPages = ['cookie', 'impressum'];
+  invertedLegalPages.forEach(p => {
+    const targetHref = (currentLang === 'sk' || currentLang === 'cs') ? `/${p}` : `/${p}-en`;
+    document.querySelectorAll(`a[href="/${p}"], a[href="/${p}-en"]`).forEach(el => {
       el.setAttribute('href', targetHref);
     });
   });
@@ -403,10 +424,12 @@ document.getElementById('leadForm')?.addEventListener('submit', async function(e
   status.textContent = '';
   status.className = 'lead-status';
   try {
+    const consentChecked = Boolean(document.querySelector('#leadForm input[name="gdpr_consent_check"]')?.checked);
+    const hpVal = document.querySelector('#leadForm input[name="hp"]')?.value || '';
     const res = await fetch('/api/subscribe', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email, source: document.querySelector('#leadForm input[name="source"]')?.value || 'marianstancik.dev', turnstile: window.__turnstileToken || '', lang: currentLang })
+      body: JSON.stringify({ email, consent: consentChecked, hp: hpVal, source: document.querySelector('#leadForm input[name="source"]')?.value || 'marianstancik.dev', turnstile: window.__turnstileToken || '', lang: currentLang })
     });
     const data = await res.json();
     if (res.ok && data.status === 'ok') {

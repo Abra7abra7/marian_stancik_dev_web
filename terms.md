@@ -10,7 +10,7 @@ For website https://marianstancik.dev
 - **Place of Business:** Černákova 2046/8, 977 01 Brezno, Slovak Republic
 - **Business ID (IČO):** 57068917 | **Tax ID (DIČ):** 1082585075 | Non-VAT payer
 - **Trade Register:** District Office Brezno, No. 630-22847
-- **Contact:** marianstancik@agentmail.to
+- **Contact:** marianstancik@agentmail.to (agent-managed) · info@marianstancik.dev (domain outbound/inbound)
 - **Web:** https://marianstancik.dev (hosting: Cloudflare Pages)
 
 The website **does not sell** goods or services, accepts no payments or orders; no paid contract is concluded here.
@@ -52,7 +52,7 @@ These Terms govern free use of:
 
 6.1 Complaints are received at marianstancik@agentmail.to; we respond without undue delay (within 30 days).
 
-6.2 The website does not sell; therefore the consumer’s right of withdrawal (§§ 18–19 of Act No. 108/2024 Coll.) and alternative dispute resolution (Act No. 391/2015 Coll.) do not apply to the use of free tools. (Note: the EU ODR platform was permanently discontinued on 20 July 2025 pursuant to Regulation (EU) 2024/3228.)
+6.2 The website does not sell; therefore the consumer’s right of withdrawal (§§ 19–20 of Act No. 108/2024 Coll.) and alternative dispute resolution (Act No. 391/2015 Coll.) do not apply to the use of free tools. (Note: the EU ODR platform was permanently discontinued on 20 July 2025 pursuant to Regulation (EU) 2024/3228.)
 
 ## 7. Final Provisions
 
@@ -66,7 +66,7 @@ These Terms govern free use of:
 
 ---
 
-*Sources: § 39, § 40, § 87 et seq. of Act No. 185/2015 Coll.; §§ 420–424 of Act No. 40/1964 Coll.; §§ 18–19 of Act No. 108/2024 Coll.; Art. 50 of Regulation (EU) 2024/1689 (applicable from 2 August 2026). All citations in force as of 1 November 2026 (verified via Slov-Lex/EUR-Lex).*
+*Sources: § 39, § 40, § 87 et seq. of Act No. 185/2015 Coll.; §§ 420–424 of Act No. 40/1964 Coll.; §§ 19–20 of Act No. 108/2024 Coll.; Art. 50 of Regulation (EU) 2024/1689 (applicable from 2 August 2026). All citations in force as of 4 December 2026 (verified via Slov-Lex/EUR-Lex).*
 
 ---
 

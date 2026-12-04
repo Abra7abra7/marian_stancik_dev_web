@@ -21,7 +21,7 @@ Podľa § 109 ods. 8 zákona č. 452/2021 Z. z. (v platnom znení; transpozícia
 
 ### B. Analytika — **len po súhlase (opt-in)**
 
-- Po kliknutí na „Súhlasím“ (dialog „Cookies a analytika“ v pätičke) sa načíta **PostHog EU Cloud (Frankfurt, Nemecko)** s persistence `localStorage+cookie` a začne sa zaznamenávať návštevnosť (page views, udalosti používania nástrojov).
+- Po kliknutí na „Súhlasím“ (dialog „Cookies a analytika“ v pätičke) sa načíta **PostHog EU Cloud (Frankfurt, Nemecko)** s persistence `localStorage+cookie` (vrátane kľúčov `ph_*` v `localStorage`, `sessionStorage` a cookies) a začne sa zaznamenávať návštevnosť (page views, udalosti používania nástrojov).
 - **Bez súhlasu sa nič neukladá ani sa neposiela žiadny request na PostHog** (overené v js/posthog.js: pred opt-inom nie je vytvorený žiadny ph_* cookie ani localStorage záznam).
 - Nevykonáva sa žiadne krížové sledovanie medzi webmi ani remarketing.
 - Súhlas môžete kedykoľvek zmeniť cez „Nastavenia cookies“ (odhlásenie = opt-out, ďalšie zaznamenávanie sa zastaví).

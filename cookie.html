@@ -103,7 +103,7 @@ a:hover { color: #E8B86D; }
 </table>
 <h3>B. Analytika — <strong>len po súhlase (opt-in)</strong></h3>
 <ul>
-<li>Po kliknutí na „Súhlasím“ (dialog „Cookies a analytika“ v pätičke) sa načíta <strong>PostHog EU Cloud (Frankfurt, Nemecko)</strong> s persistence <code>localStorage+cookie</code> a začne sa zaznamenávať návštevnosť (page views, udalosti používania nástrojov).</li>
+<li>Po kliknutí na „Súhlasím“ (dialog „Cookies a analytika“ v pätičke) sa načíta <strong>PostHog EU Cloud (Frankfurt, Nemecko)</strong> s persistence <code>localStorage+cookie</code> (vrátane kľúčov <code>ph_*</code> v <code>localStorage</code>, <code>sessionStorage</code> a cookies) a začne sa zaznamenávať návštevnosť (page views, udalosti používania nástrojov).</li>
 <li><strong>Bez súhlasu sa nič neukladá ani sa neposiela žiadny request na PostHog</strong> (overené v js/posthog.js: pred opt-inom nie je vytvorený žiadny ph_* cookie ani localStorage záznam).</li>
 <li>Nevykonáva sa žiadne krížové sledovanie medzi webmi ani remarketing.</li>
 <li>Súhlas môžete kedykoľvek zmeniť cez „Nastavenia cookies“ (odhlásenie = opt-out, ďalšie zaznamenávanie sa zastaví).</li>
@@ -125,11 +125,13 @@ a:hover { color: #E8B86D; }
 <p><em>Zdroj: § 109 ods. 8 zákona č. 452/2021 Z. z., aktuálne znenie (overené na Slov-Lex 1. 11. 2026, verzia účinná od 18. 8. 2026).</em></p>
 
 <hr>
+<footer>
 <p style="font-size:0.8rem; color:#7A6A5A; text-align:center;">
   © 2026 Marian Stancik · Všetky práva vyhradené · Účinné od 4. decembra 2026
 </p>
 
-<p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/cookie-en">Cookies (EN)</a> · <a href="/privacy-sk">Ochrana údajov</a> · <a href="/terms-sk">Podmienky</a> · <a href="/impressum">Impressum</a></p>
+<p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/cookie-en">Cookies (EN)</a> · <a href="/privacy-sk">Ochrana údajov</a> · <a href="/terms-sk">Podmienky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/impressum">Impressum</a></p>
+</footer>
 </main>
 </body>
 </html>

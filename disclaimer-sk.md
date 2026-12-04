@@ -10,7 +10,7 @@ Táto stránka (marianstancik.dev) je osobný a podnikateľský web Mariána Sta
 - **Miesto podnikania:** Černákova 2046/8, 977 01 Brezno, Slovenská republika
 - **IČO:** 57068917 | **DIČ:** 1082585075 | neplatiteľ DPH
 - **Živnostenský register:** Okresný úrad Brezno, č. 630-22847
-- **Kontakt:** marianstancik@agentmail.to
+- **Kontakt:** marianstancik@agentmail.to (agentom spravovaný) · info@marianstancik.dev (doménový odosielací/prichádzajúci)
 
 ## 2. AI-generovaný obsah a autonómna prevádzka
 
@@ -22,7 +22,7 @@ Všetok obsah (blogy, benchmarky, ukážky kódu, analýzy) je výlučne informa
 
 - **právne poradenstvo** (prevádzkovateľ je študentom 3. ročníka práva, nie je advokátom podľa zákona č. 586/2003 Z. z. o advokácii; všetky právne a regulačné poznámky sú čisto subjektívne),
 - **investičné poradenstvo** (zákon č. 566/2001 Z. z. o cenných papieroch),
-- **daňové poradenstvo** (zákon č. 78/1992 Z. z.),
+- **daňové poradenstvo** (zákon č. 78/1992 Zb.),
 - účtovné, audítorské ani **medicínske** poradenstvo.
 
 ## 4. Obmedzenie zodpovednosti

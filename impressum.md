@@ -16,8 +16,10 @@ Podľa § 4 zákona č. 22/2004 Z. z. o elektronickom obchode (v platnom znení;
 
 ## 2. Kontakt
 
-- **E-mail:** marianstancik@agentmail.to (elektronický kontaktný bod)
-- **Web:** https://marianstancik.dev
+- **E-mail (agentom spravovaný):** marianstancik@agentmail.to (elektronický kontaktný bod)
+- **Doménový e-mail (transakčný & príjem):** info@marianstancik.dev (preposiela do `marianstancik@agentmail.to`)
+- **WhatsApp (priamy kontakt):** +421 940 377 855
+- **Web:** https://www.marianstancik.dev
 
 ## 3. Hosting a technická prevádzka
 
@@ -30,6 +32,7 @@ Podľa § 4 zákona č. 22/2004 Z. z. o elektronickom obchode (v platnom znení;
 Webová stránka **nepredáva** tovary ani služby, neprijíma platby ani objednávky. Údaje uvedené nižšie poskytujeme z dôvodu transparentnosti prevádzkovateľa a kvôli prípadným spotrebiteľským informáciám:
 
 - **Dozorný orgán pre ochranu spotrebiteľa:** Slovenská obchodná inšpekcia (SOI), Inšpektorát pre Banskobystrický kraj, Dolná 46, 974 00 Banská Bystrica 1, https://www.soi.sk (podnety: https://www.soi.sk/sk/Podavanie-podnetov-staznosti-navrhov-a-ziadosti.soi)
+- **Alternatívne riešenie sporov (ARS):** v spotrebiteľskom spore možno podať návrh podľa zákona č. 391/2015 Z. z. na SOI *(informatívne — web nepredáva; pozn.: platforma EÚ ODR bola k 20. júlu 2025 trvalo zrušená nariadením (EÚ) 2024/3228)*
 
 ## 5. Dozorný orgán pre ochranu osobných údajov
 
@@ -37,7 +40,7 @@ Webová stránka **nepredáva** tovary ani služby, neprijíma platby ani objedn
 
 ## 6. Súvisiace dokumenty
 
-Zásady ochrany osobných údajov · Cookie a úložisková politika · Podmienky používania webu · Disclaimer.
+[Zásady ochrany osobných údajov](/privacy-sk) · [Cookie a úložisková politika](/cookie) · [Podmienky používania webu](/terms-sk) · [Disclaimer](/disclaimer-sk).
 
 ---
 

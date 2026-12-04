@@ -57,6 +57,11 @@ export async function onRequest(context) {
         return context.env.ASSETS.fetch(new URL(`${cleanPath}.md`, request.url));
       }
     }
+    const legalPaths = new Set(['/privacy', '/privacy-sk', '/cookie', '/cookie-en', '/terms', '/terms-sk', '/impressum', '/impressum-en', '/disclaimer', '/disclaimer-sk']);
+    const cleanLegal = url.pathname.replace(/\/$/, '');
+    if (legalPaths.has(cleanLegal)) {
+      return context.env.ASSETS.fetch(new URL(`${cleanLegal}.md`, request.url));
+    }
   }
 
   return await next();
