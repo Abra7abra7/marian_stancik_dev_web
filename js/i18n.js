@@ -412,6 +412,91 @@ document.addEventListener('click', function(e) {
   }
 });
 
+// Lead form + double opt-in confirmation banner (?confirmed=1|0|2)
+(function initStarterKitConfirmedState() {
+  function run() {
+    const params = new URLSearchParams(window.location.search);
+    const state = params.get('confirmed');
+    if (state === null) return;
+    const status = document.getElementById('leadStatus');
+    const form = document.getElementById('leadForm');
+    if (!status) return;
+    const isSk = currentLang === 'sk';
+    const isCs = currentLang === 'cs';
+    const isDe = currentLang === 'de';
+    const isPl = currentLang === 'pl';
+    const kitFile = (isSk || isCs) ? '/downloads/ai-agent-starter-kit-sk.md' : '/downloads/ai-agent-starter-kit-en.md';
+    const langPrefix = ['en', 'sk', 'cs', 'de', 'pl'].includes(currentLang) ? `/${currentLang}` : '/en';
+
+    if (state === '1') {
+      if (form) form.style.display = 'none';
+      const confirmNote = document.getElementById('leadConfirmNote');
+      const leadNote = document.getElementById('leadNote');
+      if (confirmNote) confirmNote.style.display = 'none';
+      if (leadNote) leadNote.style.display = 'none';
+
+      const copy = isSk ? {
+        title: '✅ Potvrdené — tvoj AI Agent Starter Kit je pripravený!',
+        desc: 'Môžeš si ho stiahnuť hneď teraz (kópiu sme ti zároveň poslali aj na e-mail). Obsahuje šablónu AGENTS-starter.md, 3-krokový playbook, 12-bodový guardrails checklist a všetkých 15 promptov v jednom súbore.',
+        dl: 'Stiahnuť Starter Kit (.md)',
+        lib: 'Otvoriť Prompt Library',
+        tip: 'Tip: Odpíš na potvrdzovací e-mail jednou vetou, akú úlohu chceš zautomatizovať ako prvú — pošlem ti konkrétny návrh role a pravidiel.'
+      } : isCs ? {
+        title: '✅ Potvrzeno — tvůj AI Agent Starter Kit je připraven!',
+        desc: 'Můžeš si ho stáhnout hned teď (kopii jsme ti zároveň poslali na e-mail). Obsahuje šablonu AGENTS-starter.md, 3krokový playbook, 12bodový guardrails checklist a všech 15 promptů v jednom souboru.',
+        dl: 'Stáhnout Starter Kit (.md)',
+        lib: 'Otevřít Prompt Library',
+        tip: 'Tip: Odepíš na e-mail jednou větou, jaký úkol chceš zautomatizovat jako první — pošlu ti konkrétní návrh role a pravidel.'
+      } : isDe ? {
+        title: '✅ Bestätigt — dein AI Agent Starter Kit ist bereit!',
+        desc: 'Du kannst es sofort herunterladen (eine Kopie ist ebenfalls per E-Mail unterwegs). Enthält die AGENTS-starter.md-Vorlage, das 3-Schritte-Playbook, die 12-Punkte-Guardrails-Checkliste und alle 15 Prompts in einer Datei.',
+        dl: 'Starter Kit herunterladen (.md)',
+        lib: 'Prompt Library öffnen',
+        tip: 'Tipp: Antworte auf die E-Mail mit einem Satz zu deiner ersten Aufgabe — ich schicke dir einen konkreten Rollen- und Guardrails-Vorschlag.'
+      } : isPl ? {
+        title: '✅ Potwierdzone — twój AI Agent Starter Kit jest gotowy!',
+        desc: 'Możesz pobrać go od razu (kopia jest też w drodze na e-mail). Zawiera szablon AGENTS-starter.md, 3-krokowy playbook, 12-punktową listę guardrails i wszystkie 15 promptów w jednym pliku.',
+        dl: 'Pobierz Starter Kit (.md)',
+        lib: 'Otwórz Prompt Library',
+        tip: 'Wskazówka: Odpisz na e-mail jednym zdaniem o pierwszym zadaniu do automatyzacji — odeślę konkretny projekt roli i guardrails.'
+      } : {
+        title: '✅ Confirmed — your AI Agent Starter Kit is ready!',
+        desc: 'Download it right away below (a copy is also on its way to your inbox). Includes the AGENTS-starter.md template, 3-step playbook, 12-point guardrails checklist, and all 15 prompts in one ready-to-import file.',
+        dl: 'Download Starter Kit (.md)',
+        lib: 'Open Prompt Library',
+        tip: 'Tip: Reply to the Kit email with one sentence about the first task you want to automate — I will send back a concrete role and guardrails setup.'
+      };
+
+      status.className = 'lead-status lead-success';
+      status.innerHTML = `
+        <div style="text-align:left;padding:18px 20px;border-radius:12px;border:1px solid rgba(205,127,50,0.45);background:rgba(205,127,50,0.08);margin-top:8px;">
+          <p style="margin:0 0 8px;font-weight:700;font-size:1.05rem;color:#F0F0F5;">${copy.title}</p>
+          <p style="margin:0 0 16px;color:#CBD5E1;font-size:0.92rem;line-height:1.55;">${copy.desc}</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+            <a href="${kitFile}" download class="btn-primary" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;">⬇ ${copy.dl}</a>
+            <a href="${langPrefix}/tools/prompt-library" class="btn-secondary" style="display:inline-flex;align-items:center;text-decoration:none;">${copy.lib} →</a>
+          </div>
+          <p style="margin:0;font-size:0.82rem;color:#94A3B8;">${copy.tip}</p>
+        </div>`;
+    } else if (state === '2') {
+      status.className = 'lead-status lead-error';
+      status.textContent = (isSk || isCs)
+        ? '❌ Potvrdzovací odkaz vypršal (platnosť je 30 dní). Zadaj e-mail znova a pošleme ti nový.'
+        : '❌ Confirmation link expired (30-day validity). Enter your email again to get a fresh link.';
+    } else {
+      status.className = 'lead-status lead-error';
+      status.textContent = (isSk || isCs)
+        ? '❌ Neplatný potvrdzovací odkaz. Zadaj e-mail znova a pošleme ti nový.'
+        : '❌ Invalid confirmation link. Enter your email again to get a fresh link.';
+    }
+
+    const panel = document.getElementById('lead-capture');
+    if (panel) setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'center' }), 120);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();
+
 // Lead form
 document.getElementById('leadForm')?.addEventListener('submit', async function(e) {
   e.preventDefault();

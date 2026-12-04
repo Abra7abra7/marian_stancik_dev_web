@@ -56,10 +56,12 @@ export async function onRequestGet(context) {
   const validSig = await hmacVerify(payloadB64, sig, secret);
   if (!validSig) return fail('en', 0);
 
-  const lang = payload.l === 'sk' ? 'sk' : 'en';
+  const rawLang = String(payload.l || 'en').toLowerCase().slice(0, 2);
+  const uiLang = ['en', 'sk', 'cs', 'de', 'pl'].includes(rawLang) ? rawLang : 'en';
+  const lang = (uiLang === 'sk' || uiLang === 'cs') ? 'sk' : 'en';
 
   // 30-day validity
-  if (!payload.t || Date.now() - payload.t > 30 * 24 * 3600 * 1000) return fail(lang, 2);
+  if (!payload.t || Date.now() - payload.t > 30 * 24 * 3600 * 1000) return fail(uiLang, 2);
 
   const email = String(payload.e).toLowerCase();
   const source = String(payload.s || 'web').slice(0, 50);
@@ -76,21 +78,33 @@ export async function onRequestGet(context) {
   // (kdysi) Flip statusu v CRM — teraz no-op
   const crmRes = await crmToSheets('newsletter_confirm', { email, source, status: 'confirmed', date: dateStr, time: timeStr });
 
-  // 2. Welcome email with the Starter Kit (sent ONLY now, after the confirmed click)
-  const kitLink = `${SITE}/${lang}/tools/prompt-library`;
-  const howLink = `${SITE}/${lang}/how-it-works`;
-  const subject = lang === 'sk' ? 'Tvoj AI Agent Starter Kit' : 'Your AI Agent Starter Kit';
+  // 2. Welcome email with the downloadable Starter Kit bundle (sent ONLY now, after the confirmed click)
+  const bundleLink = `${SITE}/downloads/ai-agent-starter-kit-${lang}.md`;
+  const kitLink = `${SITE}/${uiLang}/tools/prompt-library`;
+  const howLink = `${SITE}/${uiLang}/how-it-works`;
+  const subject = lang === 'sk' ? 'Tvoj AI Agent Starter Kit (na stiahnutie)' : 'Your AI Agent Starter Kit (ready to download)';
   const text = lang === 'sk'
-    ? `Ahoj,\n\npotvrdenie prišlo — tu je AI Agent Starter Kit:\n\n1. Prompt Library (15 promptov vo formáte prompt → vstup → výstup → zlyhania):\n   ${kitLink}\n\n2. Ako funguje tím 14 agentov (príbeh a pravidlá):\n   ${howLink}\n\nTri tipy na začiatok:\n- Nečítaj všetko naraz. Začni orkestrátorom a pravidlom formátu.\n- Každý prompt má vypísané známe zlyhania — prečítaj si ich skôr, než prompt použiješ.\n- Najčastejšia chyba začiatočníkov je agent „na všetko“. Daj mu jednu rolu.\n\nAk niečo nebude jasné, odpovedaj na tento e-mail.\n\n— Marian Stancik\n\n(EU AI Act čl. 50: Tento e-mail odoslal automatizovaný systém marianstancik.dev pod ľudským dohľadom. Toto je posledný e-mail z tejto sekvencie.)`
-    : `Hi,\n\nconfirmation received — here is your AI Agent Starter Kit:\n\n1. Prompt Library (15 prompts in the prompt → input → output → known failures format):\n   ${kitLink}\n\n2. How the 14-agent team works (the story and the rules):\n   ${howLink}\n\nThree tips to start:\n- Don't read everything at once. Start with the orchestrator and the format rule.\n- Every prompt lists its known failures — read them before you use the prompt.\n- The most common beginner mistake is the "does everything" agent. Give it one role.\n\nIf anything is unclear, just reply to this email.\n\n— Marian Stancik\n\n(EU AI Act Art. 50: This email was sent by an automated system on marianstancik.dev under human oversight. This is the last email of this sequence.)`;
-  const html = `<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#222;">
+    ? `Ahoj,\n\npotvrdenie prišlo — tu je tvoj kompletný AI Agent Starter Kit na stiahnutie:\n\n⬇ Stiahnuť kompletný balík (.md — nahraj rovno do Claude, ChatGPT, Cursor, Hermes alebo OpenBot):\n   ${bundleLink}\n\nČo v balíku nájdeš (čo na verejnom webe nie je pokope):\n1. Playbook: Tvoj prvý funkčný AI agent za jedno popoludnie (3 kroky)\n2. Hotová šablóna AGENTS-starter.md (pravidlá, právomoci, formát výstupu)\n3. Produkčný Guardrails Checklist (12 kontrolných bodov pred spustením)\n4. Všetkých 15 overených promptov v jednom súbore na okamžité použitie\n\nOnline zdroje:\n- Knižnica promptov: ${kitLink}\n- Ako funguje náš 14-agentový tím: ${howLink}\n\nBonus (zdarma, bez háčika):\nOdpíš na tento e-mail jednou vetou, akú rutinnú úlohu chceš zautomatizovať ako prvú — pošlem ti späť konkrétny návrh role a pravidiel pre tvojho prvého agenta.\n\n— Marian Stancik\n\n(EU AI Act čl. 50: Tento e-mail odoslal automatizovaný systém marianstancik.dev pod ľudským dohľadom. Toto je posledný automatický e-mail z tejto sekvencie.)`
+    : `Hi,\n\nconfirmation received — here is your complete downloadable AI Agent Starter Kit:\n\n⬇ Download the full bundle (.md — upload directly to Claude, ChatGPT, Cursor, Hermes, or OpenBot):\n   ${bundleLink}\n\nWhat is inside the bundle:\n1. Playbook: Your first working AI agent in an afternoon (3 steps)\n2. Drop-in AGENTS-starter.md template (role, output contract, permissions & guardrails)\n3. Production Guardrails Checklist (12-point pre-flight check)\n4. All 15 field-tested prompts in a single copy/import file\n\nOnline links:\n- Prompt Library: ${kitLink}\n- How the 14-agent team works: ${howLink}\n\nFree 1-on-1 bonus:\nReply to this email with one sentence about the first routine task you want to automate — I will send back a concrete role and guardrails setup for your first agent.\n\n— Marian Stancik\n\n(EU AI Act Art. 50: This email was sent by an automated system on marianstancik.dev under human oversight. This is the last automated email of this sequence.)`;
+  const html = `<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#222;line-height:1.6;">
     <h2 style="color:#CD7F32;">${lang === 'sk' ? 'Tvoj AI Agent Starter Kit' : 'Your AI Agent Starter Kit'}</h2>
-    <p>${lang === 'sk' ? 'Potvrdenie prišlo — tu je Kit:' : 'Confirmation received — here is the Kit:'}</p>
-    <p><a href="${kitLink}" style="display:inline-block;background:#CD7F32;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:bold;">${lang === 'sk' ? 'Otvoriť Prompt Library' : 'Open the Prompt Library'}</a></p>
-    <p>${lang === 'sk'
-      ? 'Ďalej: <a href="' + howLink + '">ako funguje tím 14 agentov</a>. Tri tipy: začni orkestrátorom, čítaj známe zlyhania skôr než prompt použiješ, a nedaj agentovi „všetko“ — jednu rolu.'
-      : 'Also: <a href="' + howLink + '">how the 14-agent team works</a>. Three tips: start with the orchestrator, read the known failures before using a prompt, and never give an agent "everything" — one role.'}</p>
-    <p style="font-size:0.8rem;color:#888;">${lang === 'sk' ? 'Toto je druhý a posledný e-mail z tejto sekvencie.' : 'This is the second and last email of this sequence.'}</p>
+    <p>${lang === 'sk' ? 'Potvrdenie prišlo — tu je tvoj kompletný balík (.md), ktorý si môžeš rovno nahrať do Claude, ChatGPT, Cursor, Hermes alebo OpenBot:' : 'Confirmation received — here is your complete downloadable bundle (.md), ready to upload into Claude, ChatGPT, Cursor, Hermes, or OpenBot:'}</p>
+    <p><a href="${bundleLink}" style="display:inline-block;background:#CD7F32;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:bold;">${lang === 'sk' ? '⬇ Stiahnuť Starter Kit (.md)' : '⬇ Download Starter Kit (.md)'}</a></p>
+    <ul style="padding-left:20px;color:#333;">
+      <li>${lang === 'sk' ? '<strong>Playbook:</strong> Prvý funkčný AI agent za jedno popoludnie (3 kroky)' : '<strong>Playbook:</strong> Your first working AI agent in an afternoon (3 steps)'}</li>
+      <li>${lang === 'sk' ? '<strong>Šablóna AGENTS-starter.md:</strong> hotové pravidlá, formát výstupu a mantinely' : '<strong>AGENTS-starter.md template:</strong> drop-in rules, output contract &amp; guardrails'}</li>
+      <li>${lang === 'sk' ? '<strong>Guardrails Checklist:</strong> 12 kontrolných bodov pred spustením v produkcii' : '<strong>Guardrails Checklist:</strong> 12-point pre-flight check before production'}</li>
+      <li>${lang === 'sk' ? '<strong>Všetkých 15 promptov</strong> v jednom súbore na okamžité použitie' : '<strong>All 15 field-tested prompts</strong> in one single file'}</li>
+    </ul>
+    <p style="font-size:0.9rem;">${lang === 'sk'
+      ? 'Online: <a href="' + kitLink + '">Prompt Library</a> · <a href="' + howLink + '">Ako funguje tím 14 agentov</a>.'
+      : 'Online: <a href="' + kitLink + '">Prompt Library</a> · <a href="' + howLink + '">How the 14-agent team works</a>.'}</p>
+    <div style="background:#f8f5f0;border-left:3px solid #CD7F32;padding:12px 14px;margin:16px 0;border-radius:4px;font-size:0.9rem;">
+      <strong>${lang === 'sk' ? 'Bonus (1-on-1):' : 'Free 1-on-1 bonus:'}</strong> ${lang === 'sk'
+        ? 'Odpíš na tento e-mail jednou vetou, akú rutinnú úlohu chceš zautomatizovať ako prvú — pošlem ti späť konkrétny návrh role a pravidiel pre tvojho prvého agenta.'
+        : 'Reply to this email with one sentence about the first routine task you want to automate — I will send back a concrete role and guardrails setup for your first agent.'}
+    </div>
+    <p style="font-size:0.8rem;color:#888;">${lang === 'sk' ? 'Toto je druhý a posledný automatický e-mail z tejto sekvencie.' : 'This is the second and last automated email of this sequence.'}</p>
     <p style="font-size:0.75rem;color:#999;">${lang === 'sk' ? 'EU AI Act čl. 50: Automatizovaný e-mail zo systému marianstancik.dev pod ľudským dohľadom.' : 'EU AI Act Art. 50: Automated email from marianstancik.dev under human oversight.'}</p>
   </body></html>`;
 
@@ -110,5 +124,5 @@ export async function onRequestGet(context) {
     }).catch(e => console.error('Admin notify failed:', e.message));
   }
 
-  return Response.redirect(`${SITE}/${lang}/tools/starter-kit?confirmed=1`, 302);
+  return Response.redirect(`${SITE}/${uiLang}/tools/starter-kit?confirmed=1`, 302);
 }

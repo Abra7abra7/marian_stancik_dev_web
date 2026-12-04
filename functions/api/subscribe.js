@@ -146,8 +146,10 @@ export async function onRequestPost(context) {
       // signing secret is required for the opt-in token — never sign with an empty/default key
       return new Response(JSON.stringify({ error: 'Opt-in signing secret not configured (set OPTIN_SECRET)' }), { status: 500, headers: corsHeaders });
     }
-    const lang = (body.lang === 'sk') ? 'sk' : 'en';
-    const payload = btoa(JSON.stringify({ e: email, s: source, l: lang, t: Date.now() }))
+    const rawLang = String(body.lang || 'en').toLowerCase().slice(0, 2);
+    const uiLang = ['en', 'sk', 'cs', 'de', 'pl'].includes(rawLang) ? rawLang : 'en';
+    const lang = (uiLang === 'sk' || uiLang === 'cs') ? 'sk' : 'en';
+    const payload = btoa(JSON.stringify({ e: email, s: source, l: uiLang, t: Date.now() }))
       .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     const sig = await hmacSign(payload, optinSecret);
     const token = `${payload}.${sig}`;
