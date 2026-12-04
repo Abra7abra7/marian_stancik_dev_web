@@ -5,14 +5,30 @@ import { sendGmail } from './_gmail.js';
 // The legacy third-party inbox provider is fully removed from the personal-data flow.
 // TODO(Marián — Google Workspace Admin konzola, mimo repozitára): Data Region = Europe (Sheets + Gmail).
 // The welcome/kit email is sent from functions/api/confirm.js AFTER the confirmation link click.
+const ALLOWED_ORIGINS = [
+  'https://www.marianstancik.dev',
+  'https://marianstancik.dev',
+  'http://localhost:3000',
+  'http://localhost:5000',
+  'http://127.0.0.1:3000',
+  'http://127.0.0.1:5500'
+];
+
+function resolveCorsOrigin(origin) {
+  return (ALLOWED_ORIGINS.includes(origin) || origin.endsWith('.marianstancik.dev'))
+    ? origin
+    : 'https://www.marianstancik.dev';
+}
+
 export async function onRequestOptions(context) {
   const origin = context.request.headers.get('origin') || '';
   return new Response(null, {
-    status: 200,
+    status: 204,
     headers: {
-      'Access-Control-Allow-Origin': origin || 'https://www.marianstancik.dev',
+      'Access-Control-Allow-Origin': resolveCorsOrigin(origin),
       'Access-Control-Allow-Methods': 'POST, OPTIONS',
       'Access-Control-Allow-Headers': 'Content-Type',
+      'Vary': 'Origin',
     }
   });
 }
@@ -20,19 +36,12 @@ export async function onRequestOptions(context) {
 export async function onRequestPost(context) {
   const { request, env } = context;
   const origin = request.headers.get('origin') || '';
-  const allowedOrigins = [
-    'https://www.marianstancik.dev',
-    'https://marianstancik.dev',
-    'http://localhost:3000',
-    'http://localhost:5000',
-    'http://127.0.0.1:3000',
-    'http://127.0.0.1:5500'
-  ];
 
   const corsHeaders = {
-    'Access-Control-Allow-Origin': (allowedOrigins.includes(origin) || origin.endsWith('.marianstancik.dev')) ? origin : 'https://www.marianstancik.dev',
+    'Access-Control-Allow-Origin': resolveCorsOrigin(origin),
     'Access-Control-Allow-Methods': 'POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type',
+    'Vary': 'Origin',
     'Content-Type': 'application/json'
   };
 
@@ -102,8 +111,9 @@ export async function onRequestPost(context) {
     const timeStr = now.toTimeString().split(' ')[0];
 
     // E-mail sending via Gmail (Google Workspace) — see functions/api/_gmail.js
-    const ADMIN_EMAIL = env.ADMIN_EMAIL || env.GMAIL_USER || 'stancikmarian8@gmail.com';
+    const ADMIN_EMAIL = env.ADMIN_EMAIL || env.GMAIL_USER || '';
     async function notifyAdmin(subject, text) {
+      if (!ADMIN_EMAIL) return;
       await sendGmail(env, ADMIN_EMAIL, subject, text, null)
         .catch(e => console.error('Admin notify failed:', e.message));
     }
@@ -143,8 +153,8 @@ export async function onRequestPost(context) {
       ? 'Potvrď prihlásenie — AI Agent Starter Kit'
       : 'Confirm your subscription — AI Agent Starter Kit';
     const confText = lang === 'sk'
-      ? `Ahoj,\n\nraz si požiadal(a) o AI Agent Starter Kit na marianstancik.dev.\n\nPosledný krok: potvrď prihlásenie kliknutím na tento odkaz:\n${confirmUrl}\n\nBez potvrdenia ti nič nepošleme. Odkaz platí 30 dní.\n\nAk si o to nepožiadal(a), tento e-mail ignoruj a nič sa nestane.\n\n— Marian Stancik`
-      : `Hi,\n\nyou requested the AI Agent Starter Kit on marianstancik.dev.\n\nOne last step: confirm your subscription by clicking this link:\n${confirmUrl}\n\nNothing gets sent without confirmation. The link is valid for 30 days.\n\nIf you did not request this, ignore this email and nothing happens.\n\n— Marian Stancik`;
+      ? `Ahoj,\n\nraz si požiadal(a) o AI Agent Starter Kit na marianstancik.dev.\n\nPosledný krok: potvrď prihlásenie kliknutím na tento odkaz:\n${confirmUrl}\n\nBez potvrdenia ti nič nepošleme. Odkaz platí 30 dní.\n\nAk si o to nepožiadal(a), tento e-mail ignoruj a nič sa nestane.\n\n— Marian Stancik\n\n(Poznámka podľa čl. 50 EU AI Act: Tento e-mail odoslal automatizovaný systém marianstancik.dev pod ľudským dohľadom.)`
+      : `Hi,\n\nyou requested the AI Agent Starter Kit on marianstancik.dev.\n\nOne last step: confirm your subscription by clicking this link:\n${confirmUrl}\n\nNothing gets sent without confirmation. The link is valid for 30 days.\n\nIf you did not request this, ignore this email and nothing happens.\n\n— Marian Stancik\n\n(EU AI Act Art. 50 notice: This email was sent by an automated system on marianstancik.dev under human oversight.)`;
     const confHtml = `<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#222;">
       <h2 style="color:#CD7F32;">${lang === 'sk' ? 'Potvrď prihlásenie' : 'Confirm your subscription'}</h2>
       <p>${lang === 'sk'
@@ -152,6 +162,7 @@ export async function onRequestPost(context) {
         : 'You requested the AI Agent Starter Kit. One last step: click the confirmation button below. Nothing gets sent without confirmation.'}</p>
       <p><a href="${confirmUrl}" style="display:inline-block;background:#CD7F32;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:bold;">${lang === 'sk' ? 'Potvrdiť prihlásenie' : 'Confirm subscription'}</a></p>
       <p style="font-size:0.8rem;color:#888;">${lang === 'sk' ? 'Odkaz platí 30 dní. Ak si o to nepožiadal(a), ignoruj tento e-mail.' : 'The link is valid for 30 days. If you did not request this, ignore this email.'}</p>
+      <p style="font-size:0.75rem;color:#999;">${lang === 'sk' ? 'EU AI Act čl. 50: Automatizovaný e-mail zo systému marianstancik.dev pod ľudským dohľadom.' : 'EU AI Act Art. 50: Automated email from marianstancik.dev under human oversight.'}</p>
     </body></html>`;
 
     try {

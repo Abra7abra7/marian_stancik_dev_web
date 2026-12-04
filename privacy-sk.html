@@ -6,6 +6,7 @@
 <title>Zásady ochrany osobných údajov — Marian Stancik</title>
 <meta name="description" content="Zásady ochrany osobných údajov pre web marianstancik.dev podľa nariadenia GDPR (EÚ) 2016/679 a zákona č. 18/2018 Z. z. Prevádzkovateľ Marian Stancik, FO.">
 <meta name="robots" content="index, follow">
+<meta name="ai-generated-content" content="true">
 <meta property="og:title" content="Zásady ochrany osobných údajov — Marian Stancik">
 <meta property="og:description" content="GDPR zásady spracúvania osobných údajov na marianstancik.dev.">
 <meta property="og:url" content="https://www.marianstancik.dev/privacy-sk">
@@ -59,10 +60,10 @@ a:hover { color: #E8B86D; }
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <main id="main-content">
 
-<a href="/" class="back-link">← Späť na marianstancik.dev</a>
+<a href="/sk/" class="back-link">← Späť na marianstancik.dev</a>
 
 <h1>Zásady ochrany osobných údajov (Privacy Policy)</h1>
-<p><em>Verzia 3.1 · Účinnosť od 25. novembra 2026</em></p>
+<p><em>Verzia 3.2 · Účinnosť od 4. decembra 2026</em></p>
 <p>Pre webovú stránku https://marianstancik.dev</p>
 <h2>1. Prevádzkovateľ (správca osobných údajov)</h2>
 <p>Správcom osobných údajov podľa čl. 4 bodu 7 nariadenia (EÚ) 2016/679 (GDPR) a § 22 zákona č. 18/2018 Z. z. o ochrane osobných údajov je:</p>
@@ -106,11 +107,11 @@ a:hover { color: #E8B86D; }
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>Pending</strong> (e-mail odoslaný, opt-in nepotvrdený)</td>
-<td style="text-align: left;"><strong>30 dní</strong>, potom automatické vymazanie adresy s archiváciou záznamu</td>
+<td style="text-align: left;"><strong>30 dní</strong> (platnosť potvrdzovacieho tokenu; po uplynutí lehoty sa e-mailová notifikácia maže)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Confirmed</strong> (dvojitý opt-in potvrdený)</td>
-<td style="text-align: left;">Do odvolania súhlasu (odhlásenie 1 klikom) + najviac 6 mesiacov evidence súhlasu na preukázanie splnenia povinností podľa čl. 5 ods. 2 GDPR</td>
+<td style="text-align: left;">Do odvolania súhlasu (odpoveďou na e-mail alebo žiadosťou na <code>marianstancik@agentmail.to</code>; po odoslaní Starter Kitu sa ďalšie hromadné e-maily neposielajú) + najviac 6 mesiacov evidencie súhlasu na preukázanie splnenia povinností podľa čl. 5 ods. 2 GDPR</td>
 </tr>
 </tbody>
 </table>
@@ -133,8 +134,8 @@ a:hover { color: #E8B86D; }
 </tr>
 </tbody>
 </table>
-<h3>2.3 Priamy kontakt (WhatsApp a e-mail spravovaný agentom)</h3>
-<p>Ak prevádzkovateľa dobrovoľne kontaktujete cez WhatsApp (<code>+421 940 377 855</code>) alebo e-mailom (<code>marianstancik@agentmail.to</code>), vašu správu a kontaktné údaje spracúvame výhradne na vybavenie podnetu (čl. 6 ods. 1 písm. b) alebo f) GDPR) len po nevyhnutný čas komunikácie. Prichádzajúce e-maily na <code>marianstancik@agentmail.to</code> triedi a navrhuje odpovede AI agent (cez OpenRouter API) pod ľudským dohľadom (human-in-the-loop); e-mailom neposielajte osobitné kategórie osobných údajov (čl. 9 GDPR).</p>
+<h3>2.3 Priamy kontakt (WhatsApp, agentom spravovaný e-mail a Google Calendar/Meet)</h3>
+<p>Ak prevádzkovateľa dobrovoľne kontaktujete cez WhatsApp (<code>+421 940 377 855</code>), e-mailom (<code>marianstancik@agentmail.to</code>) alebo si rezervujete 20-minútový hovor cez Google Calendar/Meet, vašu správu a kontaktné údaje spracúvame výhradne na vybavenie podnetu (čl. 6 ods. 1 písm. b) alebo f) GDPR) len po nevyhnutný čas komunikácie. Prichádzajúce e-maily na <code>marianstancik@agentmail.to</code> (cez službu AgentMail) triedi a navrhuje odpovede AI agent (cez OpenRouter API) pod ľudským dohľadom (human-in-the-loop); e-mailom neposielajte osobitné kategórie osobných údajov (čl. 9 GDPR).</p>
 <h3>2.4 Čo NESPRACÚVAME</h3>
 <ul>
 <li>Žiadne platobné údaje (web neprijíma platby).</li>
@@ -158,14 +159,29 @@ a:hover { color: #E8B86D; }
 <td style="text-align: left;">USA — certifikovaný v EU-US Data Privacy Framework + SCC</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Google Workspace / Google Ireland Ltd.</strong> (Sheets + Gmail)</td>
-<td style="text-align: left;">Transakčné e-maily (potvrdenie prihlásenia, welcome e-mail, odhlásenie) a evidencia prihlásených adries (Sheets). Prevádzkovateľ nastavuje <strong>Data Region Europe</strong> v Admin konzole Google Workspace — spracúvanie obmedzené na dáta región EÚ; v prípade transferu do USA sa uplatnia SCC / DPF</td>
-<td style="text-align: left;">Írsko (EÚ); dáta región EÚ (nastavenie Admin konzoly)</td>
+<td style="text-align: left;"><strong>Google Workspace / Google Ireland Ltd.</strong> (Gmail, Calendar, Meet)</td>
+<td style="text-align: left;">Transakčné e-maily (potvrdenie prihlásenia, zaslanie Starter Kitu) a rezervácia dobrovoľných 20-minútových hovorov. Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF).</td>
+<td style="text-align: left;">Írsko (EÚ) / USA (DPF + SCC)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>PostHog</strong> (EU Cloud, Frankfurt)</td>
 <td style="text-align: left;">Analytika návštevnosti <strong>výhradne po opt-in súhlase</strong></td>
 <td style="text-align: left;">Nemecko (EÚ), bez marketingových cookies</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Meta Platforms Ireland Ltd.</strong> (WhatsApp)</td>
+<td style="text-align: left;">Dobrovoľný priamy kontakt cez WhatsApp (<code>+421 940 377 855</code>)</td>
+<td style="text-align: left;">Írsko (EÚ) / USA (DPF + SCC)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>AgentMail</strong> (<code>agentmail.to</code>)</td>
+<td style="text-align: left;">Prijímanie a správa e-mailovej schránky <code>marianstancik@agentmail.to</code></td>
+<td style="text-align: left;">USA — SCC / zmluvné záruky</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OpenRouter, Inc.</strong></td>
+<td style="text-align: left;">API smerovanie AI modelov pri triedení a návrhu odpovedí v schránke <code>marianstancik@agentmail.to</code> (pod ľudským dohľadom)</td>
+<td style="text-align: left;">USA — SCC / zmluvné záruky</td>
 </tr>
 </tbody>
 </table>
@@ -191,10 +207,10 @@ a:hover { color: #E8B86D; }
 
 <hr>
 <p style="font-size:0.8rem; color:#7A6A5A; text-align:center;">
-  © 2026 Marian Stancik · Všetky práva vyhradené · Účinnosť od 25. novembra 2026
+  © 2026 Marian Stancik · Všetky práva vyhradené · Účinnosť od 4. decembra 2026
 </p>
 
-<p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/impressum">Impressum</a></p>
+<p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/privacy">Privacy (EN)</a> · <a href="/terms-sk">Podmienky</a> · <a href="/cookie">Cookies</a> · <a href="/impressum">Impressum</a></p>
 </main>
 </body>
 </html>
