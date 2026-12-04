@@ -22,7 +22,7 @@ Pursuant to § 4 of Act No. 22/2004 Coll. on Electronic Commerce (as amended; tr
 ## 3. Hosting & Technical Operation
 
 - **Hosting/CDN:** Cloudflare Pages (Cloudflare, Inc.)
-- **Transactional e-mail:** Gmail / Google Workspace (Google Ireland Ltd., EU data region)
+- **E-mail delivery & inbound:** Resend (EU region, Ireland `eu-west-1`, no tracking pixels)
 - **Analytics:** PostHog EU (Frankfurt) — only after opt-in consent (see Cookie & Storage Policy)
 
 ## 4. Nature of the Service

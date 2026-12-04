@@ -22,7 +22,7 @@ Podľa § 4 zákona č. 22/2004 Z. z. o elektronickom obchode (v platnom znení;
 ## 3. Hosting a technická prevádzka
 
 - **Hosting/CDN:** Cloudflare Pages (Cloudflare, Inc.)
-- **E-mailová prevádzka (transakčná):** Gmail / Google Workspace (Google Ireland Ltd., dáta región EÚ)
+- **E-mailová prevádzka (transakčná & príjem):** Resend (región EÚ, Írsko `eu-west-1`, bez sledovacích pixelov)
 - **Analytika:** PostHog EU (Frankfurt) — len po opt-in súhlase (viď Cookie a úložisková politika)
 
 ## 4. Charakter služby

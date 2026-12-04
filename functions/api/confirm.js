@@ -1,12 +1,10 @@
-// Cloudflare Pages Function — Double opt-in CONFIRMATION endpoint (legal v3.0.1).
-// E-mails via Gmail (Google Workspace) — Legacy third-party inbox provider removed from the personal-data flow.
-// TODO(Marián — Google Workspace Admin konzola, mimo repozitára): Data Region = Europe (Sheets + Gmail).
+// Cloudflare Pages Function — Double opt-in CONFIRMATION endpoint (legal v3.2).
+// E-mails via Resend (EU Ireland) — see functions/api/_email.js.
 // GET /api/confirm?token=<payload>.<hmac>
 //  - verifies the signed token (HMAC-SHA256, 30-day validity)
-//  - flips the contact to status=confirmed in the CRM (Sheets)
 //  - sends the welcome email with the AI Agent Starter Kit
 //  - redirects the subscriber back to the Starter Kit page
-import { sendGmail } from './_gmail.js';
+import { sendEmail, hasEmailConfig } from './_email.js';
 
 const SITE = 'https://www.marianstancik.dev';
 
@@ -38,8 +36,8 @@ export async function onRequestGet(context) {
 
   const fail = (lang, code) => Response.redirect(`${SITE}/${lang}/tools/starter-kit?confirmed=${code}`, 302);
 
-  if (!env.GMAIL_REFRESH_TOKEN && !env.GMAIL_SERVICE_ACCOUNT_JSON) {
-    return new Response('Gmail credentials not configured', { status: 500 });
+  if (!hasEmailConfig(env)) {
+    return new Response('Email provider credentials not configured', { status: 500 });
   }
   if (!token || !token.includes('.')) return fail('en', 0);
 
@@ -97,7 +95,7 @@ export async function onRequestGet(context) {
   </body></html>`;
 
   try {
-    await sendGmail(env, email, subject, text, html);
+    await sendEmail(env, { to: email, subject, text, html });
   } catch (e) {
     console.error('Welcome email failed:', e.message);
     // status is already confirmed; the kit email can be re-sent manually — still redirect as success
@@ -105,9 +103,11 @@ export async function onRequestGet(context) {
 
   const adminEmail = env.ADMIN_EMAIL || env.GMAIL_USER || '';
   if (adminEmail) {
-    await sendGmail(env, adminEmail, `✅ Opt-in POTVRDENÝ: ${email}`,
-      `Opt-in potvrdený (status=confirmed), kit odoslaný:\nEmail: ${email}\nZdroj: ${source}\nDátum: ${dateStr} ${timeStr}`)
-      .catch(e => console.error('Admin notify failed:', e.message));
+    await sendEmail(env, {
+      to: adminEmail,
+      subject: `✅ Opt-in POTVRDENÝ: ${email}`,
+      text: `Opt-in potvrdený (status=confirmed), kit odoslaný:\nEmail: ${email}\nZdroj: ${source}\nDátum: ${dateStr} ${timeStr}`
+    }).catch(e => console.error('Admin notify failed:', e.message));
   }
 
   return Response.redirect(`${SITE}/${lang}/tools/starter-kit?confirmed=1`, 302);

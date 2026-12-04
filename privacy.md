@@ -54,7 +54,8 @@ If you contact the Operator voluntarily via WhatsApp (`+421 940 377 855`), e-mai
 | Provider | Role | Country / Transfer |
 | --- | --- | --- |
 | **Cloudflare, Inc.** | Hosting (Cloudflare Pages), CDN, security headers, form verification (Turnstile) | USA — EU-US Data Privacy Framework certified + SCCs |
-| **Google Workspace / Google Ireland Ltd.** (Gmail, Calendar, Meet) | Transactional e-mails (confirmation and Starter Kit delivery) and voluntary 20-minute call bookings. Any transfer to the USA is governed by SCCs and the EU-US Data Privacy Framework (DPF). | Ireland (EU) / USA (DPF + SCCs) |
+| **Resend (Plus Five Five, Inc.)** — EU region, Ireland (`eu-west-1`) | Transactional e-mail delivery (double opt-in confirmation, Starter Kit delivery) and inbound e-mail receiving/forwarding for `marianstancik.dev` (zero tracking pixels / open-tracking disabled) | Ireland (EU) / USA (DPA + SCCs) |
+| **Google Workspace / Google Ireland Ltd.** (Gmail, Calendar, Meet) | Voluntary 20-minute call bookings and receipt of forwarded messages/notifications. Any transfer to the USA is governed by SCCs and the EU-US Data Privacy Framework (DPF). | Ireland (EU) / USA (DPF + SCCs) |
 | **PostHog** (EU Cloud, Frankfurt) | Traffic analytics **only after opt-in consent** | Germany (EU), no marketing cookies |
 | **Meta Platforms Ireland Ltd.** (WhatsApp) | Voluntary direct messaging via WhatsApp (`+421 940 377 855`) | Ireland (EU) / USA (DPF + SCCs) |
 | **AgentMail** (`agentmail.to`) | Hosting and routing of the `marianstancik@agentmail.to` inbox | USA — SCCs / contractual safeguards |

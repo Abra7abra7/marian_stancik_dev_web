@@ -1,9 +1,8 @@
-import { sendGmail } from './_gmail.js';
+import { sendEmail, hasEmailConfig } from './_email.js';
 
-// Cloudflare Pages Function — Lead capture with STRICT double opt-in (legal v3.0.1).
-// Transactional e-mails go through Gmail (Google Workspace) via functions/api/_gmail.js —
-// The legacy third-party inbox provider is fully removed from the personal-data flow.
-// TODO(Marián — Google Workspace Admin konzola, mimo repozitára): Data Region = Europe (Sheets + Gmail).
+// Cloudflare Pages Function — Lead capture with STRICT double opt-in (legal v3.2).
+// Transactional e-mails go through Resend (EU Ireland region) via functions/api/_email.js
+// with optional fallback to Gmail API if RESEND_API_KEY is not set.
 // The welcome/kit email is sent from functions/api/confirm.js AFTER the confirmation link click.
 const ALLOWED_ORIGINS = [
   'https://www.marianstancik.dev',
@@ -46,8 +45,8 @@ export async function onRequestPost(context) {
   };
 
   try {
-    if (!env.GMAIL_REFRESH_TOKEN && !env.GMAIL_SERVICE_ACCOUNT_JSON) {
-      return new Response(JSON.stringify({ error: 'Gmail credentials not configured' }), { status: 500, headers: corsHeaders });
+    if (!hasEmailConfig(env)) {
+      return new Response(JSON.stringify({ error: 'Email provider credentials not configured (set RESEND_API_KEY)' }), { status: 500, headers: corsHeaders });
     }
 
     let body = {};
@@ -110,11 +109,11 @@ export async function onRequestPost(context) {
     const dateStr = now.toISOString().split('T')[0];
     const timeStr = now.toTimeString().split(' ')[0];
 
-    // E-mail sending via Gmail (Google Workspace) — see functions/api/_gmail.js
+    // E-mail sending via Resend (EU Ireland) — see functions/api/_email.js
     const ADMIN_EMAIL = env.ADMIN_EMAIL || env.GMAIL_USER || '';
     async function notifyAdmin(subject, text) {
       if (!ADMIN_EMAIL) return;
-      await sendGmail(env, ADMIN_EMAIL, subject, text, null)
+      await sendEmail(env, { to: ADMIN_EMAIL, subject, text })
         .catch(e => console.error('Admin notify failed:', e.message));
     }
 
@@ -166,7 +165,7 @@ export async function onRequestPost(context) {
     </body></html>`;
 
     try {
-      await sendGmail(env, email, confSubject, confText, confHtml);
+      await sendEmail(env, { to: email, subject: confSubject, text: confText, html: confHtml });
     } catch (e) {
       console.error('Confirmation email failed:', e.message);
       return new Response(JSON.stringify({ error: 'Confirmation email could not be sent. Try again later.' }), { status: 502, headers: corsHeaders });
