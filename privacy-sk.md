@@ -54,7 +54,8 @@ Ak prevádzkovateľa dobrovoľne kontaktujete cez WhatsApp (`+421 940 377 855`),
 | Subjekt | Úloha | Krajina / transfer |
 | --- | --- | --- |
 | **Cloudflare, Inc.** | Hosting (Cloudflare Pages), CDN, bezpečnostné hlavičky, overenie formulára (Turnstile) | USA — certifikovaný v EU-US Data Privacy Framework + SCC |
-| **Google Workspace / Google Ireland Ltd.** (Gmail, Calendar, Meet) | Transakčné e-maily (potvrdenie prihlásenia, zaslanie Starter Kitu) a rezervácia dobrovoľných 20-minútových hovorov. Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF). | Írsko (EÚ) / USA (DPF + SCC) |
+| **Resend (Plus Five Five, Inc.)** — región EÚ, Írsko (`eu-west-1`) | Odosielanie transakčných e-mailov (potvrdenie double opt-in, zaslanie Starter Kitu) a príjem/preposielanie e-mailov pre doménu `marianstancik.dev` (bez sledovacích pixelov / open-tracking vypnutý) | Írsko (EÚ) / USA (DPA + SCC) |
+| **Google Workspace / Google Ireland Ltd.** (Gmail, Calendar, Meet) | Rezervácia dobrovoľných 20-minútových hovorov a príjem preposlaných správ/notifikácií. Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF). | Írsko (EÚ) / USA (DPF + SCC) |
 | **PostHog** (EU Cloud, Frankfurt) | Analytika návštevnosti **výhradne po opt-in súhlase** | Nemecko (EÚ), bez marketingových cookies |
 | **Meta Platforms Ireland Ltd.** (WhatsApp) | Dobrovoľný priamy kontakt cez WhatsApp (`+421 940 377 855`) | Írsko (EÚ) / USA (DPF + SCC) |
 | **AgentMail** (`agentmail.to`) | Prijímanie a správa e-mailovej schránky `marianstancik@agentmail.to` | USA — SCC / zmluvné záruky |
