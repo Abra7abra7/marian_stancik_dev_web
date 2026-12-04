@@ -105,6 +105,11 @@ export async function onRequestPost(context) {
       return new Response(JSON.stringify({ status: 'ok', type: 'test-skip', email, note: 'Test request - email not sent' }), { status: 200, headers: corsHeaders });
     }
 
+    // Explicit GDPR consent verification (Art. 6(1)(a) & Art. 7(1) GDPR)
+    if (body.consent !== true) {
+      return new Response(JSON.stringify({ error: 'Explicit GDPR consent is required.' }), { status: 400, headers: corsHeaders });
+    }
+
     const now = new Date();
     const dateStr = now.toISOString().split('T')[0];
     const timeStr = now.toTimeString().split(' ')[0];
@@ -171,7 +176,7 @@ export async function onRequestPost(context) {
       return new Response(JSON.stringify({ error: 'Confirmation email could not be sent. Try again later.' }), { status: 502, headers: corsHeaders });
     }
 
-    await notifyAdmin(`✦ Nový PENDING opt-in: ${email}`, `Nový pending opt-in (čaká na potvrdenie):\nEmail: ${email}\nZdroj: ${source}\nDátum: ${dateStr} ${timeStr}\nCRM: vypnutý (webhook odstránený)`, null)
+    await notifyAdmin(`✦ Nový PENDING opt-in: ${email}`, `Nový pending opt-in (čaká na potvrdenie):\nEmail: ${email}\nZdroj: ${source}\nSúhlas (Art. 7 GDPR): explicit-checkbox=true (${dateStr} ${timeStr})\nDátum: ${dateStr} ${timeStr}\nCRM: vypnutý (webhook odstránený)`, null)
       .catch(e => console.error('Admin notify failed:', e.message));
 
     return new Response(JSON.stringify({ status: 'ok', type: 'newsletter', double_optin: 'pending', email, crm: 'disabled' }), { status: 200, headers: corsHeaders });

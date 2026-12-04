@@ -336,6 +336,7 @@
           <button type="submit" id="subscribeBtn" data-i18n="subscribeBtn">Subscribe</button>
         </div>
         <input type="hidden" name="source" value="homepage-newsletter">
+        <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
         <label class="lead-consent">
           <input type="checkbox" name="gdpr_consent_check" required aria-label="GDPR consent">
           <span id="leadConsentText" data-i18n="leadConsentText">I agree to the <a href="/privacy">Privacy Policy</a> and consent to processing my email for updates and the Starter Kit.</span>
@@ -343,7 +344,7 @@
         <div class="cf-turnstile" data-sitekey="" data-theme="dark" hidden aria-hidden="true"></div>
       </form>
       <div id="leadStatus" class="lead-status" role="alert"></div>
-      <p class="lead-note" id="leadNote" data-i18n="leadNote">Double opt-in: we send a confirmation email first. Unsubscribe with one click anytime.</p>
+      <p class="lead-note" id="leadNote" data-i18n="leadNote">Double opt-in: we send a confirmation email first. No spam — withdraw consent anytime by replying.</p>
     </div>
   </div>
 </section>

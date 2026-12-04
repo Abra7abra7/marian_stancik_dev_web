@@ -10,7 +10,7 @@ This website (marianstancik.dev) is the personal and business website of Marian 
 - **Place of business:** Černákova 2046/8, 977 01 Brezno, Slovak Republic
 - **Business ID (IČO):** 57068917 | **Tax ID (DIČ):** 1082585075 | Non-VAT payer
 - **Trade Register:** District Office Brezno, No. 630-22847
-- **Contact:** marianstancik@agentmail.to
+- **Contact:** marianstancik@agentmail.to (agent-managed) · info@marianstancik.dev (domain outbound/inbound)
 
 ## 2. AI-Generated Content & Autonomous Operations
 

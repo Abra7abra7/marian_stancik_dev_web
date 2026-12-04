@@ -10,7 +10,7 @@ Pre webovú stránku https://marianstancik.dev
 - **Miesto podnikania:** Černákova 2046/8, 977 01 Brezno, Slovenská republika
 - **IČO:** 57068917 | **DIČ:** 1082585075 | neplatiteľ DPH
 - **Živnostenský register:** Okresný úrad Brezno, č. 630-22847
-- **Kontakt:** marianstancik@agentmail.to
+- **Kontakt:** marianstancik@agentmail.to (agentom spravovaný) · info@marianstancik.dev (doménový odosielací/prichádzajúci)
 - **Web:** https://marianstancik.dev (hosting: Cloudflare Pages)
 
 Web **nepredáva** tovary ani služby, neprijíma platby ani objednávky; neuzatvára sa tu kúpna alebo iná zaplatená zmluva.
@@ -52,7 +52,7 @@ Tieto Podmienky upravujú bezplatné používanie:
 
 6.1 Podnety a reklamácie prijímame na marianstancik@agentmail.to; reagujeme bez zbytočného odkladu (do 30 dní).
 
-6.2 Web nepredáva, preto sa právo spotrebiteľa na odstúpenie od zmluvy (§ 18 – § 19 zákona č. 108/2024 Z. z.) a alternatívne riešenie sporov (zákon č. 391/2015 Z. z.) nevzťahuje na používanie bezplatných nástrojov (pozn.: platforma EÚ ODR bola k 20. júlu 2025 zrušená nariadením (EÚ) 2024/3228).
+6.2 Web nepredáva, preto sa právo spotrebiteľa na odstúpenie od zmluvy (§ 19 – § 20 zákona č. 108/2024 Z. z.) a alternatívne riešenie sporov (zákon č. 391/2015 Z. z.) nevzťahuje na používanie bezplatných nástrojov (pozn.: platforma EÚ ODR bola k 20. júlu 2025 zrušená nariadením (EÚ) 2024/3228).
 
 ## 7. Konečné ustanovenia
 
@@ -66,7 +66,7 @@ Tieto Podmienky upravujú bezplatné používanie:
 
 ---
 
-*Zdroje citácií: § 39, § 40, § 87 a nasl. zákona č. 185/2015 Z. z.; § 420 – § 424 zákona č. 40/1964 Zb.; § 18 – § 19 zákona č. 108/2024 Z. z.; čl. 50 nariadenia (EÚ) 2024/1689 (účinné od 2. 8. 2026). Všetky citácie v platnom znení (overené Slov-Lex/EUR-Lex).*
+*Zdroje citácií: § 39, § 40, § 87 a nasl. zákona č. 185/2015 Z. z.; § 420 – § 424 zákona č. 40/1964 Zb.; § 19 – § 20 zákona č. 108/2024 Z. z.; čl. 50 nariadenia (EÚ) 2024/1689 (účinné od 2. 8. 2026). Všetky citácie v platnom znení (overené Slov-Lex/EUR-Lex).*
 
 ---
 

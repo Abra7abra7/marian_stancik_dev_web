@@ -6,13 +6,13 @@ For website https://marianstancik.dev
 
 ## 1. Data Controller
 
-The Controller pursuant to Article 4(7) of Regulation (EU) 2016/679 (GDPR) and Section 22 of Act No. 18/2018 Coll. on Personal Data Protection is:
+The Controller pursuant to Article 4(7) of Regulation (EU) 2016/679 (GDPR) and Section 5(o) of Act No. 18/2018 Coll. on Personal Data Protection is:
 
 - **Controller:** Marian Stancik — Sole Proprietor (fyzická osoba – podnikateľ)
 - **Place of Business:** Černákova 2046/8, 977 01 Brezno, Slovak Republic
 - **Business ID (IČO):** 57068917 | **Tax ID (DIČ):** 1082585075 | Non-VAT payer
 - **Trade Register:** District Office Brezno, No. 630-22847
-- **GDPR Contact:** marianstancik@agentmail.to
+- **GDPR Contact:** marianstancik@agentmail.to (agent-managed) · info@marianstancik.dev (domain outbound/inbound)
 - **Web:** https://marianstancik.dev
 
 ## 2. What Personal Data We Process and Why
@@ -23,7 +23,7 @@ This website sells no products or services and collects personal data voluntaril
 
 | Purpose | Categories of Data | Lawful Basis | Retention |
 | --- | --- | --- | --- |
-| Sending the free “Starter Kit” (prompt pack, playbook, checklist) and optional updates by e-mail | E-mail address, optionally name, date/time of submission, source tag (“homepage-newsletter” or “starter-kit”) | **Consent** — Art. 6(1)(a) GDPR; § 13 of Act No. 18/2018 Coll. (mandatory checkbox + double opt-in) | By opt-in status — detailed retention in the “Retention by opt-in status” table below |
+| Sending the free “Starter Kit” (prompt pack, playbook, checklist) and optional updates by e-mail | E-mail address, explicit consent confirmation, date/time of submission, source tag (“homepage-newsletter” or “starter-kit”) | **Consent** — Art. 6(1)(a) GDPR; § 13 of Act No. 18/2018 Coll. (mandatory checkbox + double opt-in) | By opt-in status — detailed retention in the “Retention by opt-in status” table below |
 
 **Retention by opt-in status:**
 
@@ -40,14 +40,14 @@ This website sells no products or services and collects personal data voluntaril
 
 ### 2.3 Direct contact (WhatsApp, Agent-Managed E-mail & Google Calendar/Meet)
 
-If you contact the Operator voluntarily via WhatsApp (`+421 940 377 855`), e-mail (`marianstancik@agentmail.to`), or book a 20-minute call via Google Calendar/Meet, your message and contact details are processed strictly to answer your inquiry (Art. 6(1)(b) or Art. 6(1)(f) GDPR) and retained only as long as needed for the conversation. Incoming e-mails to `marianstancik@agentmail.to` (via AgentMail) are triaged and drafted by an AI agent (via OpenRouter API) under human-in-the-loop oversight; do not send sensitive personal data (Art. 9 GDPR) by e-mail.
+If you contact the Operator voluntarily via WhatsApp (`+421 940 377 855`), e-mail (`marianstancik@agentmail.to` or `info@marianstancik.dev`, which forwards to `marianstancik@agentmail.to`), or book a 20-minute call via Google Calendar/Meet, your message and contact details are processed strictly to answer your inquiry (Art. 6(1)(b) or Art. 6(1)(f) GDPR) and retained only as long as needed for the conversation. Incoming e-mails to `marianstancik@agentmail.to` (via AgentMail) are triaged and drafted by an AI agent (via OpenRouter API) under human-in-the-loop oversight; do not send sensitive personal data (Art. 9 GDPR) by e-mail.
 
 ### 2.4 What we DO NOT process
 
 - No payment data (the website accepts no payments).
 - No marketing, tracking or advertising cookies without consent (see Cookie Policy; PostHog EU analytics runs **only after an explicit opt-in consent**).
 - No profiling or automated decision-making within the meaning of Article 22 GDPR.
-- Children’s data: the website is not directed at persons under 16 (Art. 8 GDPR; § 20 of Act No. 18/2018 Coll.); we do not request consent or data from such persons.
+- Children’s data: the website is not directed at persons under 16 (Art. 8 GDPR; § 15 of Act No. 18/2018 Coll.); we do not request consent or data from such persons.
 
 ## 3. Recipients and Processors
 
@@ -56,16 +56,16 @@ If you contact the Operator voluntarily via WhatsApp (`+421 940 377 855`), e-mai
 | **Cloudflare, Inc.** | Hosting (Cloudflare Pages), CDN, security headers, form verification (Turnstile) | USA — EU-US Data Privacy Framework certified + SCCs |
 | **Resend (Plus Five Five, Inc.)** — EU region, Ireland (`eu-west-1`) | Transactional e-mail delivery (double opt-in confirmation, Starter Kit delivery) and inbound e-mail receiving/forwarding for `marianstancik.dev` (zero tracking pixels / open-tracking disabled) | Ireland (EU) / USA (DPA + SCCs) |
 | **Google Workspace / Google Ireland Ltd.** (Gmail, Calendar, Meet) | Voluntary 20-minute call bookings and receipt of forwarded messages/notifications. Any transfer to the USA is governed by SCCs and the EU-US Data Privacy Framework (DPF). | Ireland (EU) / USA (DPF + SCCs) |
-| **PostHog** (EU Cloud, Frankfurt) | Traffic analytics **only after opt-in consent** | Germany (EU), no marketing cookies |
+| **PostHog, Inc.** (EU Cloud, Frankfurt) | Traffic analytics **only after opt-in consent** | Hosting: Germany (EU); provider: USA (DPA + SCCs), no marketing cookies |
 | **Meta Platforms Ireland Ltd.** (WhatsApp) | Voluntary direct messaging via WhatsApp (`+421 940 377 855`) | Ireland (EU) / USA (DPF + SCCs) |
 | **AgentMail** (`agentmail.to`) | Hosting and routing of the `marianstancik@agentmail.to` inbox | USA — SCCs / contractual safeguards |
 | **OpenRouter, Inc.** | AI model API routing for triaging and drafting replies in `marianstancik@agentmail.to` (under human oversight) | USA — SCCs / contractual safeguards |
 
-Data processing agreements (Art. 28 GDPR) are or will be concluded, or standard contractual clauses apply where the provider is not covered by applicable EU transfer mechanisms.
+Data processing agreements (Art. 28 GDPR) and applicable EU transfer safeguards (EU-US Data Privacy Framework and/or Standard Contractual Clauses under Art. 46 GDPR) are in place with all processors listed above.
 
 ## 4. Rights of Data Subjects
 
-Under Articles 15–22 GDPR and Act No. 18/2018 Coll. (§§ 28–48), you have in particular:
+Under Articles 15–22 GDPR and Act No. 18/2018 Coll. (§§ 19–30), you have in particular:
 
 - right of access (Art. 15),
 - rectification (Art. 16) and erasure (Art. 17),

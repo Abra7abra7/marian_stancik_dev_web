@@ -16,8 +16,10 @@ Pursuant to § 4 of Act No. 22/2004 Coll. on Electronic Commerce (as amended; tr
 
 ## 2. Contact
 
-- **E-mail:** marianstancik@agentmail.to (electronic contact point)
-- **Web:** https://marianstancik.dev
+- **E-mail (agent-managed):** marianstancik@agentmail.to (electronic contact point)
+- **Domain e-mail (transactional & inbound):** info@marianstancik.dev (forwards to `marianstancik@agentmail.to`)
+- **WhatsApp (direct contact):** +421 940 377 855
+- **Web:** https://www.marianstancik.dev
 
 ## 3. Hosting & Technical Operation
 
@@ -38,7 +40,7 @@ The website **does not sell** goods or services, accepts no payments or orders. 
 
 ## 6. Related Documents
 
-Privacy Policy · Cookie & Storage Policy · Terms of Use · Disclaimer.
+[Privacy Policy](/privacy) · [Cookie & Storage Policy](/cookie-en) · [Terms of Use](/terms) · [Disclaimer](/disclaimer).
 
 ---
 
