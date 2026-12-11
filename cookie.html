@@ -4,8 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Zásady používania súborov cookies — Marian Stancik</title>
-<meta name="description" content="Informácie o používaní cookies, local storage a cookieless analytiky na marianstancik.dev. Prevádzkovateľ Marian Stancik, FO.">
+<meta name="description" content="Informácie o používaní cookies, localStorage a opt-in analytiky PostHog EU na marianstancik.dev. Prevádzkovateľ Marian Stancik, FO.">
 <meta name="robots" content="index, follow">
+<meta name="ai-generated-content" content="true">
 <meta property="og:title" content="Zásady používania súborov cookies — Marian Stancik">
 <meta property="og:description" content="Pravidlá používania cookies a technológií ukladania dát na webe marianstancik.dev.">
 <meta property="og:url" content="https://www.marianstancik.dev/cookie">
@@ -21,6 +22,9 @@
 <meta name="twitter:creator" content="@marian_s_ai">
 <meta name="twitter:image" content="https://www.marianstancik.dev/og-image.webp">
 <link rel="canonical" href="https://www.marianstancik.dev/cookie">
+<link rel="alternate" hreflang="x-default" href="https://www.marianstancik.dev/cookie-en">
+<link rel="alternate" hreflang="en" href="https://www.marianstancik.dev/cookie-en">
+<link rel="alternate" hreflang="sk" href="https://www.marianstancik.dev/cookie">
 <link rel="alternate" type="text/markdown" href="/cookie.md" title="Cookie Policy Markdown Alternate">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Knowledge Graph">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=4">
@@ -57,10 +61,10 @@ a:hover { color: #E8B86D; }
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <main id="main-content">
 
-<a href="/" class="back-link">← Späť na marianstancik.dev</a>
+<a href="/sk/" class="back-link">← Späť na marianstancik.dev</a>
 
 <h1>Cookie a úložisková politika</h1>
-<p><em>Verzia 3.1 · Účinnosť od 25. novembra 2026</em></p>
+<p><em>Verzia 3.2 · Účinnosť od 4. decembra 2026</em></p>
 <p>Pre webovú stránku https://marianstancik.dev</p>
 <h2>1. Právny základ (ePrivacy)</h2>
 <p>Podľa § 109 ods. 8 zákona č. 452/2021 Z. z. (v platnom znení; transpozícia čl. 5 ods. 3 smernice 2002/58/ES) je každý, kto ukladá alebo získava prístup k informáciám uloženým v koncovom zariadení užívateľa, oprávnený na to <strong>iba so súhlasom užívateľa</strong>. To nebráni <strong>technickému uloženiu údajov alebo prístupu k nim</strong>, ktorých jediným účelom je prenos alebo uľahčenie prenosu správy, alebo ktoré je <strong>bezpodmienečne potrebné na poskytovanie služby informačnej spoločnosti, ktorú si užívateľ výslovne vyžiadal</strong> (výnimka pre technicky nevyhnutné ukladanie).</p>
@@ -86,8 +90,8 @@ a:hover { color: #E8B86D; }
 <td style="text-align: left;">12 mesiacov</td>
 </tr>
 <tr>
-<td style="text-align: left;">Session storage / token: <strong>Cloudflare Turnstile</strong></td>
-<td style="text-align: left;">Ochrana formulára <code>#leadForm</code> (novinky a Starter Kit) proti spamu/botom (bez sledovania, bez marketingu)</td>
+<td style="text-align: left;">Session storage / token: <strong>Cloudflare Turnstile</strong> (ak je aktivovaný)</td>
+<td style="text-align: left;">Voliteľná ochrana formulára <code>#leadForm</code> proti spamu/botom (bez sledovania, bez marketingu; aktivuje sa len po zapnutí kľúča prevádzkovateľom)</td>
 <td style="text-align: left;">Krátkodobo, pri odoslaní formulára</td>
 </tr>
 <tr>
@@ -99,7 +103,7 @@ a:hover { color: #E8B86D; }
 </table>
 <h3>B. Analytika — <strong>len po súhlase (opt-in)</strong></h3>
 <ul>
-<li>Po kliknutí na „Súhlasím“ (dialog „Cookies a analytika“ v pätičke) sa načíta <strong>PostHog EU Cloud (Frankfurt, Nemecko)</strong> s persistence <code>localStorage+cookie</code> a začne sa zaznamenávať návštevnosť (page views, udalosti používania nástrojov).</li>
+<li>Po kliknutí na „Súhlasím“ (dialog „Cookies a analytika“ v pätičke) sa načíta <strong>PostHog EU Cloud (Frankfurt, Nemecko)</strong> s persistence <code>localStorage+cookie</code> (vrátane kľúčov <code>ph_*</code> v <code>localStorage</code>, <code>sessionStorage</code> a cookies) a začne sa zaznamenávať návštevnosť (page views, udalosti používania nástrojov).</li>
 <li><strong>Bez súhlasu sa nič neukladá ani sa neposiela žiadny request na PostHog</strong> (overené v js/posthog.js: pred opt-inom nie je vytvorený žiadny ph_* cookie ani localStorage záznam).</li>
 <li>Nevykonáva sa žiadne krížové sledovanie medzi webmi ani remarketing.</li>
 <li>Súhlas môžete kedykoľvek zmeniť cez „Nastavenia cookies“ (odhlásenie = opt-out, ďalšie zaznamenávanie sa zastaví).</li>
@@ -121,11 +125,13 @@ a:hover { color: #E8B86D; }
 <p><em>Zdroj: § 109 ods. 8 zákona č. 452/2021 Z. z., aktuálne znenie (overené na Slov-Lex 1. 11. 2026, verzia účinná od 18. 8. 2026).</em></p>
 
 <hr>
+<footer>
 <p style="font-size:0.8rem; color:#7A6A5A; text-align:center;">
-  © 2026 Marian Stancik · Všetky práva vyhradené · Účinné od 25. novembra 2026
+  © 2026 Marian Stancik · Všetky práva vyhradené · Účinné od 4. decembra 2026
 </p>
 
-<p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/impressum">Impressum</a></p>
+<p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/cookie-en">Cookies (EN)</a> · <a href="/privacy-sk">Ochrana údajov</a> · <a href="/terms-sk">Podmienky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/impressum">Impressum</a></p>
+</footer>
 </main>
 </body>
 </html>

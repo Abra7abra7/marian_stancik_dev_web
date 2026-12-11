@@ -183,22 +183,6 @@ Action:             Governance nie je optional. Je production requirement.
 
 ```
 
-  
-
-### ☢ Subscribe pre architektonické eseje o agentoch
-  
-
-Každý článok rozoberá čo production agent infraštruktúra skutočne znamená — patterny, failure, architektonické decisiony zo systému ktorý beží 24/7 mesiacami.
-  
-    
-    
-    Odoberať
-  
-  
-  
-
-No spam. Unsubscribe kedykoľvek.
-
 🤖 AI-generated | Info only | marianstancik.dev/disclaimer
 
 ---

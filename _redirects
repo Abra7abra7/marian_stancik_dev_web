@@ -3,22 +3,21 @@
 / /en/ 302
 
 # --- Deleted pages (redesign 31.10.2026): services, about, drones, skills, expertise, audit-report ---
-# Redirects live here in _redirects (Cloudflare Pages), NOT in build_i18n.py —
-# build_i18n only rewrites internal hrefs; no duplicate redirect logic in the build pipeline.
-/services /tools/ 301
-/services-sk /tools/ 301
-/services.html /tools/ 301
-/services-sk.html /tools/ 301
-/about / 301
-/about.html / 301
-/drones / 301
-/drones.html / 301
-/skills / 301
-/skills.html / 301
-/expertise / 301
-/expertise.html / 301
-/audit-report / 301
-/audit-report.html / 301
+# Redirects go directly to canonical /{lang}/ targets (no / -> /en/ redirect chains).
+/services /en/tools/ 301
+/services-sk /sk/tools/ 301
+/services.html /en/tools/ 301
+/services-sk.html /sk/tools/ 301
+/about /en/ 301
+/about.html /en/ 301
+/drones /en/ 301
+/drones.html /en/ 301
+/skills /en/ 301
+/skills.html /en/ 301
+/expertise /en/ 301
+/expertise.html /en/ 301
+/audit-report /en/ 301
+/audit-report.html /en/ 301
 /en/services /en/tools/ 301
 /sk/services /sk/tools/ 301
 /cs/services /cs/tools/ 301
@@ -55,7 +54,7 @@
 /blog/ /en/blog/ 301
 
 # --- Legacy Stripe/order paths (removed in legal v3.0; web does not sell) ---
-/order /tools/starter-kit 301
-/order-confirm /tools/starter-kit 301
-/checkout /tools/starter-kit 301
-/thank-you /tools/starter-kit 301
+/order /en/tools/starter-kit 301
+/order-confirm /en/tools/starter-kit 301
+/checkout /en/tools/starter-kit 301
+/thank-you /en/tools/starter-kit 301

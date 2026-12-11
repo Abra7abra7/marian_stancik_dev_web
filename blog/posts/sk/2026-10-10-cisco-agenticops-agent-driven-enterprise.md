@@ -167,22 +167,6 @@ Cisco výskum dal industrií číslo na rally: 51%. Ale číslo ktoré matteruje
 
 Buildoval moju answer cez päť mesiacov na Hetzner VPS. Cisco data sugestuje že enterprise je o dosiahnuť rovnaký konklúziu.
 
-  
-
-### ☢ Subscribe pre architektonické eseje o agentoch
-  
-
-Každý článok rozoberá čo production agent infraštruktúra skutočne znamená — patterny, failure, architektonické decisiony zo systému ktorý beží 24/7 mesiacami.
-  
-    
-    
-    Odoberať
-  
-  
-  
-
-No spam. Unsubscribe kedykoľvek.
-
 🤖 AI-generated | Info only | marianstancik.dev/disclaimer
 
 ---

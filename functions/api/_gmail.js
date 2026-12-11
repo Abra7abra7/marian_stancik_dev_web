@@ -8,7 +8,7 @@
 //      (OAuth2 offline refresh token — works for the Workspace mailbox)
 //   B) GMAIL_SERVICE_ACCOUNT_JSON + GMAIL_IMPERSONATED_USER
 //      (service account JSON key + domain-wide delegation, Workspace only)
-// Optional: GMAIL_USER (defaults to stancikmarian8@gmail.com), GMAIL_FROM_NAME.
+// Optional: GMAIL_USER (required when using OAuth refresh token), GMAIL_FROM_NAME.
 //
 // TODO(Marián — Google Workspace Admin konzola, mimo repozitára):
 //   - Data Region = Europe (Sheets + Gmail). Zásady OOU v3.0.1 to deklarujú;
@@ -19,7 +19,6 @@
 
 const TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const SCOPE = 'https://www.googleapis.com/auth/gmail.send';
-const DEFAULT_USER = 'stancikmarian8@gmail.com';
 
 function b64urlEncode(bytes) {
   let bin = '';
@@ -52,7 +51,7 @@ async function accessTokenFromServiceAccount(env) {
     iss: sa.client_email,
     scope: SCOPE,
     aud: TOKEN_URL,
-    sub: env.GMAIL_IMPERSONATED_USER || DEFAULT_USER, // domain-wide delegation
+    sub: env.GMAIL_IMPERSONATED_USER || env.GMAIL_USER, // domain-wide delegation
     iat: now,
     exp: now + 3600
   })));
@@ -120,7 +119,8 @@ function buildMime({ from, to, subject, text, html }) {
 
 export async function sendGmail(env, to, subject, text, html) {
   const accessToken = await getAccessToken(env);
-  const user = env.GMAIL_USER || DEFAULT_USER;
+  const user = env.GMAIL_USER || env.GMAIL_IMPERSONATED_USER;
+  if (!user) throw new Error('Gmail user not configured (set GMAIL_USER or GMAIL_IMPERSONATED_USER in Pages env)');
   const fromName = env.GMAIL_FROM_NAME || 'Marian Stancik';
   const mime = buildMime({ from: `${fromName} <${user}>`, to, subject, text, html });
 
