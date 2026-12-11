@@ -239,22 +239,6 @@ Industry context:  88% prompt-injection evasion rate; 40% failure prediction
 
 ```
 
-  
-
-### ☢ Subscribe for Agent Architecture Essays
-  
-
-Every post breaks down what production agent infrastructure actually looks like — patterns, failures, architecture decisions from a system that has been running 24/7 for months.
-  
-    
-    
-    Subscribe
-  
-  
-  
-
-No spam. Unsubscribe anytime.
-
 🤖 AI-generated | Info only | marianstancik.dev/disclaimer
 
 ---

@@ -27,7 +27,8 @@
       accept: 'Súhlasím',
       reject: 'Odmietnuť',
       settings: 'Nastavenia cookies',
-      privacy: '/privacy-sk'
+      privacy: '/privacy-sk',
+      cookieUrl: '/cookie'
     },
     en: {
       title: 'Cookies & analytics',
@@ -36,7 +37,8 @@
       accept: 'Accept',
       reject: 'Reject',
       settings: 'Cookie settings',
-      privacy: '/privacy'
+      privacy: '/privacy',
+      cookieUrl: '/cookie-en'
     },
     de: {
       title: 'Cookies & Analyse',
@@ -45,7 +47,8 @@
       accept: 'Akzeptieren',
       reject: 'Ablehnen',
       settings: 'Cookie-Einstellungen',
-      privacy: '/privacy'
+      privacy: '/privacy',
+      cookieUrl: '/cookie-en'
     },
     cs: {
       title: 'Soubory cookies a analytika',
@@ -54,7 +57,8 @@
       accept: 'Souhlasím',
       reject: 'Odmítnout',
       settings: 'Nastavení cookies',
-      privacy: '/privacy-sk'
+      privacy: '/privacy-sk',
+      cookieUrl: '/cookie'
     },
     pl: {
       title: 'Pliki cookie i analityka',
@@ -63,7 +67,8 @@
       accept: 'Akceptuję',
       reject: 'Odrzuć',
       settings: 'Ustawienia cookie',
-      privacy: '/privacy'
+      privacy: '/privacy',
+      cookieUrl: '/cookie-en'
     }
   };
 
@@ -216,7 +221,9 @@
       '</div>';
     banner.querySelector('h2').textContent = x.title;
     banner.querySelector('p span').textContent = x.body;
-    banner.querySelector('p a').textContent = x.more;
+    var moreLink = banner.querySelector('p a');
+    moreLink.textContent = x.more;
+    moreLink.setAttribute('href', x.cookieUrl || '/cookie-en');
     banner.querySelector('[data-ms-consent="reject"]').textContent = x.reject;
     banner.querySelector('[data-ms-consent="accept"]').textContent = x.accept;
   }
