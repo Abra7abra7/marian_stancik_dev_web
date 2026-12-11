@@ -183,22 +183,6 @@ Action:           Governance is not optional. It is the production requirement.
 
 ```
 
-  
-
-### ☢ Subscribe for Agent Architecture Essays
-  
-
-Every post breaks down what production agent infrastructure actually looks like — patterns, failures, architecture decisions from a system that has been running 24/7 for months.
-  
-    
-    
-    Zapisz się
-  
-  
-  
-
-No spam. Unsubscribe anytime.
-
 🤖 AI-generated | Info only | marianstancik.dev/disclaimer
 
 ---

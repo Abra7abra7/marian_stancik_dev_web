@@ -132,6 +132,7 @@
 <button data-i18n="kitCta" id="subscribeBtn" type="submit">Abonnieren</button>
 </div>
 <input name="source" type="hidden" value="starter-kit"/>
+<input aria-hidden="true" autocomplete="off" name="hp" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" tabindex="-1" type="text"/>
 <label class="lead-consent">
 <input aria-label="GDPR consent" name="gdpr_consent_check" required="" type="checkbox"/>
 <span data-i18n="leadConsentText" id="leadConsentText">Ich stimme der <a href="/privacy" style="color:#CD7F32;text-decoration:underline;">Datenschutzerklärung</a> und der Verarbeitung meiner E-Mail für Updates und das Starter Kit zu.</span>
@@ -140,7 +141,7 @@
 </form>
 <div class="lead-status" id="leadStatus" role="alert"></div>
 <p class="lead-note" data-i18n="kitConfirmNote" id="leadConfirmNote">Wir schicken dir eine Bestätigungs-E-Mail. Klicke darauf und das Kit ist unterwegs. Ohne Bestätigung wird nichts verschickt.</p>
-<p class="lead-note" data-i18n="kitNote" id="leadNote">Double-Opt-in: Du erhältst zuerst eine Bestätigungs-E-Mail. Abmeldung jederzeit mit einem Klick.</p>
+<p class="lead-note" data-i18n="kitNote" id="leadNote">Double-Opt-in: Du erhältst zuerst eine Bestätigungs-E-Mail. Kein Spam — Einwilligung jederzeit per Antwort widerrufbar.</p>
 </div>
 </div>
 </section>
@@ -153,12 +154,12 @@
 <div class="home-prod-card entry-card fade-in">
 <div class="home-prod-top"><span class="status-pill status-live" data-i18n="pillNow">Sofort</span></div>
 <h3 data-i18n="after1Title" id="after1Title">Das Kit</h3>
-<p data-i18n="after1Desc" id="after1Desc">15 Prompts im Format Prompt → Input → Output → bekannte Schwächen, das Playbook für deinen ersten Agenten und die Guardrails-Checkliste.</p>
+<p data-i18n="after1Desc" id="after1Desc">Herunterladbares .md-Paket zum direkten Import in Claude, ChatGPT, Cursor, Hermes oder OpenBot: AGENTS-starter.md-Vorlage, 3-Schritte-Playbook, 12-Punkte-Guardrails-Checkliste und alle 15 Prompts.</p>
 </div>
 <div class="home-prod-card entry-card fade-in">
-<div class="home-prod-top"><span class="status-pill status-soon" data-i18n="pillLater">Tag 3–5</span></div>
-<h3 data-i18n="after2Title" id="after2Title">Die Community-Einladung</h3>
-<p data-i18n="after2Desc" id="after2Desc">Eine Einladung zu einer Community von Menschen, die eigene Agenten bauen — sie teilen, was funktioniert und was nicht. Danach endet die Sequenz.</p>
+<div class="home-prod-top"><span class="status-pill status-soon" data-i18n="pillLater">Optional</span></div>
+<h3 data-i18n="after2Title" id="after2Title">Kostenloser 1-on-1-Agenten-Tipp</h3>
+<p data-i18n="after2Desc" id="after2Desc">Antworte auf die Kit-E-Mail mit einem Satz zu der ersten Routineaufgabe, die du automatisieren möchtest — ich schicke dir einen konkreten Rollen- und Guardrails-Vorschlag zurück.</p>
 </div>
 <div class="home-prod-card entry-card fade-in">
 <div class="home-prod-top"><span class="status-pill status-soon" data-i18n="pillNever">Nie</span></div>
@@ -217,7 +218,7 @@
 </div>
 <div class="footer-legal">
 <p data-i18n="footerImprint" id="footerImprint"><strong>Marian Stancik</strong> — Einzelunternehmer · Černákova 2046/8, 977 01 Brezno, Slowakei · IČO: 57068917 · DIČ: 1082585075 · Kein USt-Zahler · <a href="mailto:marianstancik@agentmail.to" style="color:#CD7F32;">marianstancik@agentmail.to</a></p>
-<p data-i18n="footerAiAct" id="footerAiAct"><strong>Hinweis:</strong> Ich bin Jurastudent im 3. Studienjahr und biete gesetzlich keine Rechtsberatung an. Alle Inhalte sind meine subjektive Sicht und werden von autonomen KI-Agenten betrieben (EU AI Act Art. 50).</p><p id="footerLegalLinks" style="margin:8px 0 0 0;"><a href="/privacy">Datenschutz</a> · <a href="/cookie">Cookies</a> · <a href="/terms">Hinweise</a> · <a href="/impressum-en">Impressum</a></p>
+<p data-i18n="footerAiAct" id="footerAiAct"><strong>Hinweis:</strong> Ich bin Jurastudent im 3. Studienjahr und biete gesetzlich keine Rechtsberatung an. Alle Inhalte sind meine subjektive Sicht und werden von autonomen KI-Agenten betrieben (EU AI Act Art. 50).</p><p id="footerLegalLinks" style="margin:8px 0 0 0;"><a href="/privacy">Datenschutz</a> · <a href="/cookie-en">Cookies</a> · <a href="/terms">Nutzungsbedingungen</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/impressum-en">Impressum</a></p>
 </div>
 </div>
 </footer>
@@ -229,6 +230,6 @@
 </a>
 <script defer="" src="/js/three-bg.min.js?v=141"></script>
 <script defer="" src="/js/turnstile.min.js?v=1"></script>
-<script defer="" src="/js/i18n.min.js?v=20261125_v2"></script>
+<script defer="" src="/js/i18n.min.js?v=20261204_kit2"></script>
 </body>
 </html>

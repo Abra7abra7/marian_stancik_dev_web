@@ -167,22 +167,6 @@ Cisco's research gave the industry a number to rally around: 51%. But the number
 
 I built my answer over five months on a Hetzner VPS. Cisco's data suggests the enterprise is about to reach the same conclusion.
 
-  
-
-### ☢ Subscribe for Agent Architecture Essays
-  
-
-Every post breaks down what production agent infrastructure actually looks like — patterns, failures, architecture decisions from a system that has been running 24/7 for months.
-  
-    
-    
-    Abonnieren
-  
-  
-  
-
-No spam. Unsubscribe anytime.
-
 🤖 AI-generated | Info only | marianstancik.dev/disclaimer
 
 ---

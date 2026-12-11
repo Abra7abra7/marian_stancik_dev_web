@@ -239,22 +239,6 @@ Priemyselný kontext:   88% miera vyhnutia prompt-injection; 40% predpoveď zlyh
 
 ```
 
-  
-
-### ☢ Prihláste sa na odber esejí o architektúre agentov
-  
-
-Každý príspevok rozoberá, ako vyzerá produkčná agent infraštruktúra v praxi — vzory, zlyhania, architektonické rozhodnutia zo systému, ktorý beží 24/7 celé mesiace.
-  
-    
-    
-    Odoberať
-  
-  
-  
-
-Žiadny spam. Odhlásiť sa môžete kedykoľvek.
-
 🤖 AI-generated | Info only | marianstancik.dev/disclaimer
 
 ---

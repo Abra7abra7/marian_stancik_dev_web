@@ -152,6 +152,7 @@
 <button data-i18n="kitCta" id="subscribeBtn" type="submit">Zapisz się</button>
 </div>
 <input name="source" type="hidden" value="starter-kit"/>
+<input aria-hidden="true" autocomplete="off" name="hp" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" tabindex="-1" type="text"/>
 <label class="lead-consent">
 <input aria-label="GDPR consent" name="gdpr_consent_check" required="" type="checkbox"/>
 <span data-i18n="leadConsentText" id="leadConsentText">Akceptuję <a href="/privacy" style="color:#CD7F32;text-decoration:underline;">Politykę prywatności</a> i zgadzam się na przetwarzanie mojego e-maila w celu wysyłki nowości i Starter Kitu.</span>
@@ -159,7 +160,7 @@
 <div aria-hidden="true" class="cf-turnstile" data-sitekey="" data-theme="dark" hidden=""></div>
 </form>
 <div class="lead-status" id="leadStatus" role="alert"></div>
-<p class="lead-note" data-i18n="kitConfirmNote" id="leadNote">Double opt-in: najpierw wyślemy mail potwierdzający. Wypiszesz się jednym kliknięciem.</p>
+<p class="lead-note" data-i18n="kitConfirmNote" id="leadNote">Double opt-in: najpierw wyślemy mail potwierdzający. Zero spamu — zgodę możesz w każdej chwili wycofać odpowiedzią.</p>
 </div>
 </div>
 </section>
@@ -211,7 +212,7 @@
 </div>
 <div class="footer-legal">
 <p data-i18n="footerImprint" id="footerImprint"><strong>Marian Stancik</strong> — działalność jednoosobowa · Černákova 2046/8, 977 01 Brezno, Słowacja · IČO: 57068917 · DIČ: 1082585075 · Niepłatnik VAT · <a href="mailto:marianstancik@agentmail.to" style="color:#CD7F32;">marianstancik@agentmail.to</a></p>
-<p data-i18n="footerAiAct" id="footerAiAct"><strong>Zastrzeżenie:</strong> Jestem studentem 3. roku prawa i z mocy prawa nie udzielam porad prawnych. Wszystko na tej stronie to moja subiektywna opinia, a treściami zarządzają autonomiczni agenci AI (EU AI Act art. 50).</p><p id="footerLegalLinks" style="margin:8px 0 0 0;"><a href="/privacy">Prywatność</a> · <a href="/cookie">Cookies</a> · <a href="/terms">Zasady &amp; Disclaimer</a></p>
+<p data-i18n="footerAiAct" id="footerAiAct"><strong>Zastrzeżenie:</strong> Jestem studentem 3. roku prawa i z mocy prawa nie udzielam porad prawnych. Wszystko na tej stronie to moja subiektywna opinia, a treściami zarządzają autonomiczni agenci AI (EU AI Act art. 50).</p><p id="footerLegalLinks" style="margin:8px 0 0 0;"><a href="/privacy">Prywatność</a> · <a href="/cookie-en">Cookies</a> · <a href="/terms">Zasady</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/impressum-en">Impressum</a></p>
 </div>
 </div>
 </footer>
@@ -223,6 +224,6 @@
 </a>
 <script defer="" src="/js/three-bg.min.js?v=141"></script>
 <script defer="" src="/js/turnstile.min.js?v=1"></script>
-<script defer="" src="/js/i18n.min.js?v=20261125_v2"></script>
+<script defer="" src="/js/i18n.min.js?v=20261204_kit2"></script>
 </body>
 </html>
