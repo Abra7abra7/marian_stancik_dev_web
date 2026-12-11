@@ -1,5 +1,53 @@
 [
   {
+    "slug": "2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "date": "2026-12-07",
+    "tags": [
+      "AI Agents",
+      "Token Economics",
+      "DeepSeek",
+      "OpenRouter",
+      "Cost Control"
+    ],
+    "langs": [
+      "en",
+      "sk",
+      "cs",
+      "de",
+      "pl"
+    ],
+    "url": "blog/posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "blogUrl": "posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "displayDate": "December 07, 2026",
+    "title": "4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings",
+    "excerpt": "Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.",
+    "readTime": "6 min read",
+    "urlSk": "blog/posts/sk/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "blogUrlSk": "posts/sk/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "displayDateSk": "7. december 2026",
+    "titleSk": "4 miliardy tokenov za 200 USD namiesto 15 000: ako reálne šetriť na agentoch",
+    "excerptSk": "Rutinu posielam na DeepSeek cez OpenRouter a faktúra je o ~98% nižšia. Tu je rozpis, reálne čísla a kde to zlyháva.",
+    "readTimeSk": "6 min čítania",
+    "urlCs": "blog/posts/cs/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "blogUrlCs": "posts/cs/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "displayDateCs": "7. prosince 2026",
+    "titleCs": "4 miliardy tokenů za 200 $ místo 15 000 $: Skutečné úspory nákladů u AI agentů",
+    "excerptCs": "Přesměrování rutinní práce agenta na DeepSeek přes OpenRouter mi snížilo účet za tokeny zhruba o 98 %. Tady je rozpis, skutečná čísla a místa, kde to selhává.",
+    "readTimeCs": "6 min čtení",
+    "urlDe": "blog/posts/de/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "blogUrlDe": "posts/de/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "displayDateDe": "7. Dezember 2026",
+    "titleDe": "4 Milliarden Token für 200 $ statt 15.000 $: Echte Kosteneinsparungen bei KI-Agenten",
+    "excerptDe": "Die Weiterleitung routinemäßiger Agentenarbeit an DeepSeek über OpenRouter hat meine Token-Rechnung um rund 98 % gesenkt. Hier ist die Aufschlüsselung, die echten Zahlen und wo es an seine Grenzen stößt.",
+    "readTimeDe": "6 Min. Lesezeit",
+    "urlPl": "blog/posts/pl/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "blogUrlPl": "posts/pl/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
+    "displayDatePl": "7 grudnia 2026",
+    "titlePl": "4 miliardy tokenów za 200 dolarów zamiast 15 000 dolarów: rzeczywiste oszczędności kosztów agenta AI",
+    "excerptPl": "Kierowanie rutynowej pracy agenta do DeepSeek przez OpenRouter obniżyło mój rachunek za tokeny o około 98%. Oto szczegóły, rzeczywiste liczby i miejsca, w których to zawodzi.",
+    "readTimePl": "6 min czytania"
+  },
+  {
     "slug": "2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control",
     "date": "2026-12-04",
     "tags": [
