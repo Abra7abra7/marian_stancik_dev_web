@@ -29,6 +29,7 @@
 
 ## Technical Articles
 
+- [4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control](https://www.marianstancik.dev/blog/posts/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control): Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.
 - [4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control](https://www.marianstancik.dev/blog/posts/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control): Running every agent task on a frontier model is how budgets vanish. Here is the routing setup that cut my token bill by ~98% — and how I measure if it pays off.
 - [4 Billion Tokens for $200 Instead of $15,000: Real Savings on AI Agents](https://www.marianstancik.dev/blog/posts/2026-11-26-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents): Running every agent task on a frontier model is how budgets quietly disappear. Here is how routing routine work to DeepSeek via OpenRouter cut my token bill by roughly 98%.
 - [Five Tests I Run Before an AI Agent Touches Real Work](https://www.marianstancik.dev/blog/posts/2026-11-25-five-tests-i-run-before-an-ai-agent-touches-real-work): A cheap agent that fails silently costs more than an expensive one that stops. Five boring checks I run before handing over a real task.
