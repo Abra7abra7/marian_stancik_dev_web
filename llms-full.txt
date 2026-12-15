@@ -28,6 +28,7 @@
 
 ## Blog Articles
 
+- [Hermes Agent and OpenBot: Why I Left Closed Bots for Open Source](https://www.marianstancik.dev/blog/posts/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source): Closed agent platforms look convenient until you try to move your data out. Here's why I switched to Hermes Agent and OpenBot — and what it actually costs.
 - [4 Billion Tokens for $200 Instead of $15,000: Real Savings on AI Agents](https://www.marianstancik.dev/blog/posts/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents): Same agent work, same output, 98% lower bill. Here is how routing routine tasks to DeepSeek via OpenRouter works — and where it breaks.
 - [4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings](https://www.marianstancik.dev/blog/posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings): Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.
 - [4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control](https://www.marianstancik.dev/blog/posts/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control): Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.

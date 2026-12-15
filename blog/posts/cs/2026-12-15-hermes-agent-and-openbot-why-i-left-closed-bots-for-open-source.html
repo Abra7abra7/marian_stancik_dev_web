@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hermes Agent a OpenBot: Proč jsem opustil uzavřené boty kvůli open source — Marian Stancik</title>
+<meta name="description" content="Uzavřené agentní platformy vypadají pohodlně, dokud se nepokusíte dostat svá data ven. Zde je důvod, proč jsem přešel na Hermes Agent a OpenBot — a co to skutečně stojí.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.marianstancik.dev/blog/posts/cs/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="en" href="https://www.marianstancik.dev/blog/posts/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="sk" href="https://www.marianstancik.dev/blog/posts/sk/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="cs" href="https://www.marianstancik.dev/blog/posts/cs/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="de" href="https://www.marianstancik.dev/blog/posts/de/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="pl" href="https://www.marianstancik.dev/blog/posts/pl/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="x-default" href="https://www.marianstancik.dev/blog/posts/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Knowledge Graph">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#08080F">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Hermes Agent a OpenBot: Proč jsem opustil uzavřené boty kvůli open source — Marian Stancik">
+<meta property="og:description" content="Uzavřené agentní platformy vypadají pohodlně, dokud se nepokusíte dostat svá data ven. Zde je důvod, proč jsem přešel na Hermes Agent a OpenBot — a co to skutečně stojí.">
+<meta property="og:url" content="https://www.marianstancik.dev/blog/posts/cs/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://www.marianstancik.dev/og-image.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hermes Agent a OpenBot: Proč jsem opustil uzavřené boty kvůli open source">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="sk_SK">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:site_name" content="Marian Stancik">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marian_s_ai">
+<meta name="twitter:creator" content="@marian_s_ai">
+<meta name="twitter:image" content="https://www.marianstancik.dev/og-image.webp">
+
+<meta name="ai-generated-content" content="true">
+
+<!-- JSON-LD Structured Data with BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Hermes Agent a OpenBot: Proč jsem opustil uzavřené boty kvůli open source",
+      "description": "Uzavřené agentní platformy vypadají pohodlně, dokud se nepokusíte dostat svá data ven. Zde je důvod, proč jsem přešel na Hermes Agent a OpenBot — a co to skutečně stojí.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+        "@type": "Person",
+        "name": "Marian Stancik",
+        "url": "https://www.marianstancik.dev"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Marian Stancik"
+      },
+      "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/cs/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+      "keywords": ["Hermes Agent", "OpenBot", "Open Source", "AI Agents", "Orchestration"],
+      "isBasedOn": "https://schema.org/AIGeneratedContent",
+      "creativeWorkStatus": "AIGenerated"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Domů",
+          "item": "https://www.marianstancik.dev/cs/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.marianstancik.dev/cs/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hermes Agent a OpenBot: Proč jsem opustil uzavřené boty kvůli open source",
+          "item": "https://www.marianstancik.dev/blog/posts/cs/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#08080F;color:#E8E8F0;line-height:1.8;-webkit-font-smoothing:antialiased}
+.container{max-width:740px;margin:0 auto;padding:0 24px}
+nav{padding:16px 24px;border-bottom:1px solid rgba(255,255,255,0.04);background:rgba(8,8,15,0.85);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100}
+.nav-inner{max-width:740px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.nav-inner a{color:#8888A0;text-decoration:none;font-size:0.85rem;transition:color 0.3s}
+.nav-inner a:hover{color:#CD7F32}
+article{padding:48px 0 80px}
+.post-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:32px;font-size:0.78rem;color:#9090A8}
+.post-meta .tag{background:rgba(205,127,50,0.08);color:#E8B86D;padding:3px 10px;border-radius:100px;font-size:0.65rem;border:1px solid rgba(205,127,50,0.15)}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#F0F0F5;line-height:1.25;letter-spacing:-0.02em;margin-bottom:8px}
+h2{font-size:1.3rem;font-weight:600;color:#F0F0F5;margin:36px 0 12px;line-height:1.35}
+h3{font-size:1.05rem;font-weight:600;color:#D0D0E0;margin:24px 0 8px}
+p{color:#B0B0C8;margin-bottom:16px;font-size:0.95rem}
+a{color:#E8B86D;transition:color 0.3s}
+a:hover{color:#CD7F32}
+ul,ol{padding-left:20px;margin-bottom:16px;color:#B0B0C8;font-size:0.95rem}
+li{margin-bottom:6px}
+code{background:rgba(255,255,255,0.04);padding:2px 6px;border-radius:4px;font-size:0.85rem;color:#E8B86D;font-family:'Fira Code','Cascadia Code','JetBrains Mono',monospace}
+pre{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:20px;overflow-x:auto;margin-bottom:20px;font-size:0.82rem;line-height:1.5}
+pre code{background:none;padding:0;color:#C8C8D8}
+.callout{background:rgba(205,127,50,0.06);border-left:3px solid #CD7F32;border-radius:0 8px 8px 0;padding:16px 20px;margin:24px 0;color:#E8E8F0}
+footer{padding:36px 24px;text-align:center;color:#9090A8;font-size:0.75rem;border-top:1px solid rgba(255,255,255,0.04)}
+footer a{color:#8888A0;text-decoration:none}
+footer a:hover{color:#CD7F32}
+@media(max-width:600px){article{padding:32px 0 60px}}
+</style>
+<script defer src="https://api.marianstancik.dev/script.js" data-website-id="ec1c0df8-e51f-4236-9ad0-e3992f0b1637"></script>
+<script defer src="/js/posthog.js"></script>
+</head>
+<body>
+
+<nav aria-label="Navigace blogu">
+  <div class="nav-inner">
+    <a href="/cs/" aria-label="Marian Stancik domů"><span style="font-size:1.1rem">←</span> Domů</a>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <a href="/cs/blog/">Blog</a>
+      <div style="display:flex;gap:4px;background:rgba(255,255,255,0.06);padding:2px 4px;border-radius:100px;font-size:0.72rem;font-weight:600;">
+        <a href="/blog/posts/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="en" lang="en" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">EN</a>
+        <a href="/blog/posts/sk/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="sk" lang="sk" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">SK</a>
+        <a href="/blog/posts/cs/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="cs" lang="cs" style="padding:2px 8px;border-radius:100px;color:#CD7F32;background:rgba(205,127,50,0.15);text-decoration:none;">CS</a>
+        <a href="/blog/posts/de/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="de" lang="de" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">DE</a>
+        <a href="/blog/posts/pl/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="pl" lang="pl" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">PL</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+<article>
+<div class="post-meta">
+  <span>15. prosince 2026</span>
+  <span class="tag">Hermes Agent</span>
+  <span>6 min čtení</span>
+  <span>Marian Stancik</span>
+</div>
+
+<h1>Hermes Agent a OpenBot: Proč jsem opustil uzavřené boty kvůli open source</h1>
+
+<div class="post-content">
+<h2>Problém: pohodlí, které vás tiše uzamkne</h2>
+<p>Většina lidí si vybírá platformu pro agenty stejně jako tarif mobilního operátora — podle toho, co se nejsnáze registruje. Uzavřený bot vám dá hezké UI, pár integrací a bezplatnou úroveň. O šest měsíců později přes něj běží vaše workflow, tým je na něj vyškolený a nemáte čistý způsob, jak cokoli exportovat.</p>
+<p>To je past. Uzavřené platformy pro agenty — Grok bot, většina SaaS produktů pro AI zaměstnance a každý nástroj pro tvorbu agentů, který chce vaši kreditní kartu, než vám ukáže ceník — mají stejný tvar:</p>
+<ul>
+<li>Vaše prompty, paměť a logika workflow žijí na jejich serverech, v jejich formátu.</li>
+<li>Ceny se mění bez varování a vy nevidíte, co náklady pohání.</li>
+<li>Volba modelu je pevně daná — dostanete to, co vyjednali oni, ne to, co je nejlevnější nebo nejlepší pro váš úkol.</li>
+<li>Když se změní API nebo se firma přeorientuje, vaše automatizace se rozbijí a vy je nemůžete opravit.</li>
+</ul>
+<p>Nejsem proti placení za software. Jsem proti tomu platit za výsadu toho, že nemůžete odejít.</p>
+
+<h2>Jak to teď provozuji: Hermes Agent + OpenBot</h2>
+<p>Svoji rutinní práci jsem přesunul na dva open-source frameworky pro agenty: <strong>Hermes Agent</strong> pro orchestraci a dlouho běžící úlohy a <strong>OpenBot</strong> jako open-source alternativu k produktu Grok bot — stejná myšlenka chatování s agentem, který skutečně dokáže věci dělat, ale hostujete ho sami a stav vlastníte vy.</p>
+<p>Stack je záměrně nudný:</p>
+<ul>
+<li><strong>Hermes Agent</strong> — zajišťuje naplánované úlohy, vícekrokové workflow a propojení mezi nástroji. Běží na malém VPS.</li>
+<li><strong>OpenBot</strong> — konverzační front end. Čte soubory, volá nástroje, zapisuje výsledky zpět.</li>
+<li><strong>DeepSeek V4 Flash via OpenRouter</strong> — výchozí model. Levný, dostatečně rychlý, dobrý ve volání nástrojů.</li>
+<li><strong>GLM Flash</strong> — záložní model pro úlohy, na kterých DeepSeek selhává.</li>
+</ul>
+<p>Čísla z mého vlastního přehledu OpenRouter za posledních 12 měsíců: <strong>11.5 miliardy tokenů při 113K požadavcích za celkem $416.19</strong>. To je 0.04 USD za milion smíšených tokenů s 86% mírou zásahů cache. Hermes Agent z toho spotřeboval 6.67B, OpenBot 4.67B.</p>
+<p>Pro srovnání: stejný objem na nejdražších špičkových modelech by stál přibližně <strong>$15,000</strong>. Není to překlep. Rozdíl mezi $416 a $15,000 není v kvalitě — je v tom, že vyberete správný model pro danou úlohu a agresivně využíváte cache.</p>
+<p>Druhá věc, kterou vám open source kupuje, je možnost <em>vidět</em>, co se děje. Když workflow ve 3 ráno selže, čtu logy. Když model zdraží, vyměním ho na jednom řádku konfigurace. Když chci vyzkoušet nového poskytovatele, neptám se na povolení.</p>
+
+<h2>Kde to selhává a na co si dát pozor</h2>
+<p>Open-source agenti nejsou zdarma tak, jak lidé doufají. Poctivý seznam:</p>
+<ul>
+<li><strong>Vy jste podpůrný tým.</strong> Nikdo vám nebude opravovat rozbité workflow. Pokud neumíte číst stack trace, není to cesta pro vás — nebo si na někoho, kdo to umí, naplánujte rozpočet.</li>
+<li><strong>Nastavení zabere víkend, ne pět minut.</strong> První funkční agent je pomalý. Desátý je rychlý.</li>
+<li><strong>Kvalita modelu pořád hraje roli.</strong> DeepSeek je skvělý na 80 % úloh a znatelně horší na zbylých 20 %. Na těžké případy si držím dražší model a explicitně na něj směruji.</li>
+<li><strong>Bezpečnost je vaše práce.</strong> Agent s přístupem k souborům a API klíčům je skutečná útočná plocha. Princip nejmenších oprávnění, oddělené klíče, žádné produkční přihlašovací údaje na stejném stroji jako chatovací bot.</li>
+<li><strong>AI je nástroj, ne magie.</strong> Neopraví rozbitý proces. Pokud je váš workflow nejasný člověku, bude nejasný i agentovi.</li>
+</ul>
+<p>Ještě jedna věc: pokud vaše práce zahrnuje osobní údaje nebo spadá pod EU AI Act, sežeňte si skutečného právníka. Jsem student třetího ročníku práv — toto téma mi přijde zajímavé, ale neposkytuji právní poradenství a neměl by ho poskytovat ani blogový příspěvek.</p>
+
+<h2>Závěr</h2>
+<p>Uzavřené boty fungují, dokud nepřestanou. Open-source agenti stojí na začátku více času a každý další měsíc méně — a zachováte si svá data, svá workflow a schopnost odejít. Pokud si chcete vyměnit poznatky o tom, jak to vypadá ve vašem prostředí, napište mi na WhatsApp na <strong>+421 940 377 855</strong>, nebo nejdřív vyzkoušejte bezplatné nástroje na <strong>/sk/tools/</strong>.</p>
+<p><em>Tento článek byl připraven s pomocí AI agentů a před publikováním ho zkontroloval člověk.</em></p>
+</div>
+</article>
+</div>
+
+<footer>
+  <p>© 2026 <a href="/cs/">Marian Stancik</a> — <a href="/cs/">www.marianstancik.dev</a></p>
+</footer>
+</body>
+</html>

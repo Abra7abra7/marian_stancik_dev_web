@@ -8,7 +8,7 @@
   },
   {
     "id": "hermes-agent-vs-openbot-open-source-stack",
-    "status": "pending",
+    "status": "done",
     "topic": "Hermes Agent a OpenBot: Prečo som prešiel z uzavretých botov na open-source alternatívu Grok bota",
     "angle": "Practical comparison of closed vs open-source agent frameworks, avoiding vendor lock-in, delegating routine work, and keeping control over your own data and workflows.",
     "tags": "Hermes Agent, OpenBot, Open Source, AI Agents, Orchestration"
