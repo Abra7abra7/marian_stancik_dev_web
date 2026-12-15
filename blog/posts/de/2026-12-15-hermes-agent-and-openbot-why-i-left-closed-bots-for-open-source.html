@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hermes Agent und OpenBot: Warum ich geschlossene Bots für Open Source verlassen habe — Marian Stancik</title>
+<meta name="description" content="Geschlossene Agent-Plattformen wirken praktisch – bis man versucht, seine Daten wieder herauszuholen. Hier ist, warum ich zu Hermes Agent und OpenBot gewechselt bin – und was es tatsächlich kostet.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.marianstancik.dev/blog/posts/de/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="en" href="https://www.marianstancik.dev/blog/posts/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="sk" href="https://www.marianstancik.dev/blog/posts/sk/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="cs" href="https://www.marianstancik.dev/blog/posts/cs/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="de" href="https://www.marianstancik.dev/blog/posts/de/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="pl" href="https://www.marianstancik.dev/blog/posts/pl/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" hreflang="x-default" href="https://www.marianstancik.dev/blog/posts/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Knowledge Graph">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#08080F">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Hermes Agent und OpenBot: Warum ich geschlossene Bots für Open Source verlassen habe — Marian Stancik">
+<meta property="og:description" content="Geschlossene Agent-Plattformen wirken praktisch – bis man versucht, seine Daten wieder herauszuholen. Hier ist, warum ich zu Hermes Agent und OpenBot gewechselt bin – und was es tatsächlich kostet.">
+<meta property="og:url" content="https://www.marianstancik.dev/blog/posts/de/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://www.marianstancik.dev/og-image.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hermes Agent und OpenBot: Warum ich geschlossene Bots für Open Source verlassen habe">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="sk_SK">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:site_name" content="Marian Stancik">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marian_s_ai">
+<meta name="twitter:creator" content="@marian_s_ai">
+<meta name="twitter:image" content="https://www.marianstancik.dev/og-image.webp">
+
+<meta name="ai-generated-content" content="true">
+
+<!-- JSON-LD Structured Data with BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Hermes Agent und OpenBot: Warum ich geschlossene Bots für Open Source verlassen habe",
+      "description": "Geschlossene Agent-Plattformen wirken praktisch – bis man versucht, seine Daten wieder herauszuholen. Hier ist, warum ich zu Hermes Agent und OpenBot gewechselt bin – und was es tatsächlich kostet.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+        "@type": "Person",
+        "name": "Marian Stancik",
+        "url": "https://www.marianstancik.dev"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Marian Stancik"
+      },
+      "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/de/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+      "keywords": ["Hermes Agent", "OpenBot", "Open Source", "AI Agents", "Orchestration"],
+      "isBasedOn": "https://schema.org/AIGeneratedContent",
+      "creativeWorkStatus": "AIGenerated"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://www.marianstancik.dev/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.marianstancik.dev/de/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hermes Agent und OpenBot: Warum ich geschlossene Bots für Open Source verlassen habe",
+          "item": "https://www.marianstancik.dev/blog/posts/de/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#08080F;color:#E8E8F0;line-height:1.8;-webkit-font-smoothing:antialiased}
+.container{max-width:740px;margin:0 auto;padding:0 24px}
+nav{padding:16px 24px;border-bottom:1px solid rgba(255,255,255,0.04);background:rgba(8,8,15,0.85);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100}
+.nav-inner{max-width:740px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.nav-inner a{color:#8888A0;text-decoration:none;font-size:0.85rem;transition:color 0.3s}
+.nav-inner a:hover{color:#CD7F32}
+article{padding:48px 0 80px}
+.post-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:32px;font-size:0.78rem;color:#9090A8}
+.post-meta .tag{background:rgba(205,127,50,0.08);color:#E8B86D;padding:3px 10px;border-radius:100px;font-size:0.65rem;border:1px solid rgba(205,127,50,0.15)}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#F0F0F5;line-height:1.25;letter-spacing:-0.02em;margin-bottom:8px}
+h2{font-size:1.3rem;font-weight:600;color:#F0F0F5;margin:36px 0 12px;line-height:1.35}
+h3{font-size:1.05rem;font-weight:600;color:#D0D0E0;margin:24px 0 8px}
+p{color:#B0B0C8;margin-bottom:16px;font-size:0.95rem}
+a{color:#E8B86D;transition:color 0.3s}
+a:hover{color:#CD7F32}
+ul,ol{padding-left:20px;margin-bottom:16px;color:#B0B0C8;font-size:0.95rem}
+li{margin-bottom:6px}
+code{background:rgba(255,255,255,0.04);padding:2px 6px;border-radius:4px;font-size:0.85rem;color:#E8B86D;font-family:'Fira Code','Cascadia Code','JetBrains Mono',monospace}
+pre{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:20px;overflow-x:auto;margin-bottom:20px;font-size:0.82rem;line-height:1.5}
+pre code{background:none;padding:0;color:#C8C8D8}
+.callout{background:rgba(205,127,50,0.06);border-left:3px solid #CD7F32;border-radius:0 8px 8px 0;padding:16px 20px;margin:24px 0;color:#E8E8F0}
+footer{padding:36px 24px;text-align:center;color:#9090A8;font-size:0.75rem;border-top:1px solid rgba(255,255,255,0.04)}
+footer a{color:#8888A0;text-decoration:none}
+footer a:hover{color:#CD7F32}
+@media(max-width:600px){article{padding:32px 0 60px}}
+</style>
+<script defer src="https://api.marianstancik.dev/script.js" data-website-id="ec1c0df8-e51f-4236-9ad0-e3992f0b1637"></script>
+<script defer src="/js/posthog.js"></script>
+</head>
+<body>
+
+<nav aria-label="Blog-Navigation">
+  <div class="nav-inner">
+    <a href="/de/" aria-label="Marian Stancik Startseite"><span style="font-size:1.1rem">←</span> Startseite</a>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <a href="/de/blog/">Blog</a>
+      <div style="display:flex;gap:4px;background:rgba(255,255,255,0.06);padding:2px 4px;border-radius:100px;font-size:0.72rem;font-weight:600;">
+        <a href="/blog/posts/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="en" lang="en" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">EN</a>
+        <a href="/blog/posts/sk/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="sk" lang="sk" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">SK</a>
+        <a href="/blog/posts/cs/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="cs" lang="cs" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">CS</a>
+        <a href="/blog/posts/de/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="de" lang="de" style="padding:2px 8px;border-radius:100px;color:#CD7F32;background:rgba(205,127,50,0.15);text-decoration:none;">DE</a>
+        <a href="/blog/posts/pl/2026-12-15-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source" hreflang="pl" lang="pl" style="padding:2px 8px;border-radius:100px;color:#8888A0;text-decoration:none;">PL</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+<article>
+<div class="post-meta">
+  <span>15. Dezember 2026</span>
+  <span class="tag">Hermes Agent</span>
+  <span>6 Min. Lesezeit</span>
+  <span>Von Marian Stancik</span>
+</div>
+
+<h1>Hermes Agent und OpenBot: Warum ich geschlossene Bots für Open Source verlassen habe</h1>
+
+<div class="post-content">
+<h2>Das Problem: Bequemlichkeit, die dich still und leise einsperrt</h2>
+<p>Die meisten Leute wählen eine Agentenplattform so wie sie einen Handytarif wählen — whatever is easiest to sign up for. Ein geschlossener Bot gibt dir eine schöne UI, ein paar Integrationen und einen kostenlosen Tarif. Sechs Monate später laufen Workflows darüber, dein Team ist darauf geschult, und es gibt keinen sauberen Weg, irgendetwas davon zu exportieren.</p>
+<p>Das ist die Falle. Geschlossene Agentenplattformen — der Grok bot, die meisten KI-Mitarbeiter-SaaS-Produkte und jeder Agenten-Builder, der deine Kreditkarte will, bevor er dir die Preise zeigt — haben alle dieselbe Form:</p>
+<ul>
+<li>Deine Prompts, dein Gedächtnis und deine Workflow-Logik liegen auf ihren Servern, in ihrem Format.</li>
+<li>Die Preise ändern sich ohne Vorwarnung, und du kannst nicht sehen, was die Kosten treibt.</li>
+<li>Die Modellwahl ist festgelegt — du bekommst, was auch immer sie ausgehandelt haben, nicht das, was für deine Aufgabe am günstigsten oder besten ist.</li>
+<li>Wenn sich die API ändert oder das Unternehmen die Richtung wechselt, brechen deine Automatisierungen und du kannst sie nicht reparieren.</li>
+</ul>
+<p>Ich habe nichts gegen bezahlte Software. Ich habe etwas dagegen, für das Privileg zu bezahlen, nicht gehen zu können.</p>
+
+<h2>So betreibe ich es jetzt: Hermes Agent + OpenBot</h2>
+<p>Ich habe meine Routinearbeit auf zwei Open-Source-Agenten-Frameworks verlagert: <strong>Hermes Agent</strong> für Orchestrierung und lang laufende Aufgaben und <strong>OpenBot</strong> als Open-Source-Alternative zum Grok bot — dieselbe Idee, mit einem Agenten zu chatten, der tatsächlich Dinge tun kann, aber du hostest ihn und du besitzt den Zustand.</p>
+<p>Der Stack ist absichtlich langweilig:</p>
+<ul>
+<li><strong>Hermes Agent</strong> — übernimmt geplante Jobs, mehrstufige Workflows und das Bindeglied zwischen Tools. Läuft auf einem kleinen VPS.</li>
+<li><strong>OpenBot</strong> — das konversationelle Frontend. Liest Dateien, ruft Tools auf, schreibt Ergebnisse zurück.</li>
+<li><strong>DeepSeek V4 Flash via OpenRouter</strong> — das Standardmodell. Günstig, schnell genug, gut bei Tool-Aufrufen.</li>
+<li><strong>GLM Flash</strong> — Fallback für die Aufgaben, bei denen DeepSeek patzt.</li>
+</ul>
+<p>Die Zahlen aus meinem eigenen OpenRouter-Dashboard über die letzten 12 Monate: <strong>11.5 billion tokens über 113K Requests für insgesamt $416.19</strong>. Das sind $0.04 pro Million gemischter Tokens, bei einer Cache-Hit-Rate von 86%. Hermes Agent hat davon 6.67B verbraucht, OpenBot 4.67B.</p>
+<p>Zum Vergleich: dasselbe Volumen auf den teuersten Frontier-Modellen hätte ungefähr <strong>$15,000</strong> gekostet. Kein Tippfehler. Der Unterschied zwischen $416 und $15,000 ist nicht die Qualität — es ist die Wahl des richtigen Modells für die Aufgabe und aggressives Caching.</p>
+<p>Das andere, was dir Open Source verschafft, ist die Fähigkeit zu <em>sehen</em>, was passiert. Wenn ein Workflow um 3 Uhr morgens fehlschlägt, lese ich die Logs. Wenn ein Modell teuer wird, tausche ich es in einer Konfigurationszeile aus. Wenn ich einen neuen Anbieter ausprobieren will, frage ich nicht um Erlaubnis.</p>
+
+<h2>Wo es scheitert und worauf du achten solltest</h2>
+<p>Open-Source-Agenten sind nicht kostenlos in der Art, wie Menschen es hoffen. Eine ehrliche Liste:</p>
+<ul>
+<li><strong>Du bist das Support-Team.</strong> Niemand wird deinen kaputten Workflow reparieren. Wenn du keinen Stack Trace lesen kannst, ist das nicht der Weg für dich — oder du planst jemanden ein, der es kann.</li>
+<li><strong>Die Einrichtung dauert ein Wochenende, nicht fünf Minuten.</strong> Der erste funktionierende Agent ist langsam. Der zehnte ist schnell.</li>
+<li><strong>Modellqualität zählt weiterhin.</strong> DeepSeek ist großartig für 80% der Aufgaben und merklich schlechter bei den anderen 20%. Ich behalte ein teureres Modell für die schwierigen Fälle und route explizit dorthin.</li>
+<li><strong>Sicherheit ist deine Aufgabe.</strong> Ein Agent mit Dateizugriff und API-Schlüsseln ist eine echte Angriffsfläche. Least Privilege, getrennte Schlüssel, keine Produktionszugangsdaten auf derselben Maschine wie der Chat-Bot.</li>
+<li><strong>KI ist ein Werkzeug, keine Magie.</strong> Sie wird einen kaputten Prozess nicht reparieren. Wenn dein Workflow für einen Menschen unklar ist, wird er auch für den Agenten unklar sein.</li>
+</ul>
+<p>Noch etwas: Wenn deine Arbeit personenbezogene Daten berührt oder unter den EU AI Act fällt, hol dir einen echten Anwalt. Ich bin Jurastudent im dritten Jahr — ich finde dieses Zeug interessant, aber ich gebe keine Rechtsberatung, und ein Blogbeitrag sollte das auch nicht tun.</p>
+
+<h2>Unterm Strich</h2>
+<p>Geschlossene Bots sind in Ordnung, bis sie es nicht mehr sind. Open-Source-Agenten kosten anfangs mehr Zeit und danach jeden Monat weniger — und du behältst deine Daten, deine Workflows und deine Fähigkeit zu gehen. Wenn du dich darüber austauschen willst, wie das für dein Setup aussieht, schreib mir auf WhatsApp unter <strong>+421 940 377 855</strong>, oder probiere zuerst die kostenlosen Tools unter <strong>/sk/tools/</strong> aus.</p>
+<p><em>Dieser Artikel wurde mit Hilfe von KI-Agenten erstellt und vor der Veröffentlichung von einem Menschen geprüft.</em></p>
+</div>
+</article>
+</div>
+
+<footer>
+  <p>© 2026 <a href="/de/">Marian Stancik</a> — <a href="/de/">www.marianstancik.dev</a></p>
+</footer>
+</body>
+</html>
