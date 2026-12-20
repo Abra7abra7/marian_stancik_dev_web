@@ -370,5 +370,6 @@ translations["cs"] = {
  "heroEyebrow": "Praktičtí AI agenti · Bez hype",
  "heroPortraitLocation": "Marian Stancik · AI agenti",
  "heroPortraitStatus": "Stavím na Hermes Agent & OpenBot",
- "mixTitle": "Reálné směrování modelů na OpenRouter (12 měsíců, 113 tis. požadavků)"
+ "mixTitle": "Reálné směrování modelů na OpenRouter (12 měsíců, 113 tis. požadavků)",
+ "aiContentLabel": "Vytvořeno s asistencí AI · upraveno člověkem · <a href=\"/disclaimer\">Disclaimer</a>"
 };

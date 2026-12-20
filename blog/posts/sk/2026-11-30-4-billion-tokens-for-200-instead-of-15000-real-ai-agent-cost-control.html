@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť na AI agentoch — Marian Stancik</title>
+<title>Rozpočtové mantinely agenta: lacné úlohy smeruj lacno, drahé drž draho — Marian Stancik</title>
 <meta name="description" content="Púšťať každú úlohu na najdrahší model je najrýchlejšia cesta k vyhodeným peniazom. Tu je routing cez DeepSeek a OpenRouter, ktorý mi zrazil účet o ~98 %.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://www.marianstancik.dev/blog/posts/sk/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
@@ -22,14 +22,14 @@
 <meta name="theme-color" content="#08080F">
 
 <!-- Open Graph -->
-<meta property="og:title" content="4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť na AI agentoch — Marian Stancik">
+<meta property="og:title" content="Rozpočtové mantinely agenta: lacné úlohy smeruj lacno, drahé drž draho — Marian Stancik">
 <meta property="og:description" content="Púšťať každú úlohu na najdrahší model je najrýchlejšia cesta k vyhodeným peniazom. Tu je routing cez DeepSeek a OpenRouter, ktorý mi zrazil účet o ~98 %.">
 <meta property="og:url" content="https://www.marianstancik.dev/blog/posts/sk/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://www.marianstancik.dev/og-image.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť na AI agentoch">
+<meta property="og:image:alt" content="Rozpočtové mantinely agenta: lacné úlohy smeruj lacno, drahé drž draho">
 <meta property="og:locale" content="sk_SK">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="cs_CZ">
@@ -50,23 +50,15 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť na AI agentoch",
+      "headline": "Rozpočtové mantinely agenta: lacné úlohy smeruj lacno, drahé drž draho",
       "description": "Púšťať každú úlohu na najdrahší model je najrýchlejšia cesta k vyhodeným peniazom. Tu je routing cez DeepSeek a OpenRouter, ktorý mi zrazil účet o ~98 %.",
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30",
-      "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
-      },
-      "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
-      },
+      "author":{"@id":"https://www.marianstancik.dev/#person"},
+      "publisher":{"@id":"https://www.marianstancik.dev/#organization"},
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/sk/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control",
       "keywords": ["AI Agents", "Token Economics", "DeepSeek", "OpenRouter", "Cost Control"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "creativeWorkStatus":{"@type":"DefinedTerm","name":"AI-generated, human-edited"}
     },
     {
       "@type": "BreadcrumbList",
@@ -86,7 +78,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť na AI agentoch",
+          "name": "Rozpočtové mantinely agenta: lacné úlohy smeruj lacno, drahé drž draho",
           "item": "https://www.marianstancik.dev/blog/posts/sk/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control"
         }
       ]
@@ -153,7 +145,8 @@ footer a:hover{color:#CD7F32}
   <span>Marian Stancik</span>
 </div>
 
-<h1>4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť na AI agentoch</h1>
+<h1>Rozpočtové mantinely agenta: lacné úlohy smeruj lacno, drahé drž draho</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-asistované · upravené človekom · <a href="/disclaimer-sk">Disclaimer</a></p>
 
 <div class="post-content">
 <p>Minulý mesiac moji agenti spracovali približne 4 miliardy tokenov. Účet na OpenRouteri bol okolo 200 USD. Rovnaký objem na najdrahších modeloch by vyšiel zhruba na 15 000 USD. Tie isté úlohy, ten istý použiteľný výsledok — rozdiel asi 98 %, ktorý nevzniká tajným promptom, ale routingom.</p><p>Za posledných 12 mesiacov to celé vyzerá takto: 11,5 miliardy tokenov, 113 000 requestov, spolu 416,19 USD. To je 0,04 USD za milión tokenov v priemere, s 86,1 % cache hit rate. Hermes Agent spracoval 6,67 miliardy z toho, OpenBot 4,67 miliardy.</p><h2>Problém: jeden drahý model na všetko</h2><p>Väčšina ľudí, s ktorými sa bavím, zapojí jeden model všade a potom sa naň už nikdy nepozrie. Zvyčajne ten najväčší a najdrahší, lebo pôsobí bezpečnejšie. A potom sa čudujú, že mesiac práce agenta stojí viac než ojazdené auto.</p><p>Matematika je nudná a brutálna. Agent loop nie je jeden request — je to 20, 40, niekedy 80 krokov a každý krok posiela kontext znova. Úloha, ktorá na obrazovke vyzerá malá, má kľudne 150 000 až 250 000 tokenov, keď sa započítajú nástroje, história a obsah súborov. Pri cene 10 až 15 USD za milión vstupných tokenov na drahých modeloch je to 2 až 4 USD za jedinú úlohu. Pri 100 úlohách denne si na 200 až 400 USD denne — a to sa ešte nikto neopýtal, či tú úlohu vôbec musel robiť drahý model.</p><p>A teraz to najnepríjemnejšie: väčšina tých krokov nie je ťažká. Premenovať súbory, pretriediť inbox, vytiahnuť tri polia z faktúry, napísať odpoveď známym tónom, overiť, či stránka vrátila 200. Platiť za to ceny najdrahšieho modelu je ako najímať chirurga na lúpanie zemiakov.</p><h2>Ako to riešim ja: routuj podľa úlohy, nie podľa zvyku</h2><p>Všetko ide cez OpenRouter, ktorý mi dovoľuje prepínať model po jednotlivých requestoch bez prepisovania agenta. Rozdelenie je približne takéto:</p><ul><li><strong>~82 % DeepSeek V4 Flash</strong> — predvolený robotník. Rutinná extrakcia, klasifikácia, drafty, zhrnutia, tool calls s jasnou schémou.</li><li><strong>~10 % GLM Flash</strong> — lacný štruktúrovaný výstup tam, kde chcem trochu iný profil chýb, väčšinou JSON extrakcia.</li><li><strong>~8 % drahé modely</strong> — len na naozaj ťažké uvažovanie, finálnu kontrolu niečoho, čo ide von, alebo keď lacný model zlyhal dvakrát na tej istej úlohe.</li></ul><p>V praxi to držia dve pravidlá.</p><p><strong>1. Eskaluj, nie defaultuj.</strong> Agent začína lacno. Ak validácia zlyhá dvakrát, posunie sa o level vyššie a zapíše prečo. Ten log je najcennejší súbor v projekte — po pár týždňoch presne vieš, ktoré úlohy naozaj potrebujú drahý model. A takmer nikdy to nie je toľko, koľko si čakal.</p><p><strong>2. Drž prompt v podobe, ktorú vie cache.</strong> Moja 86,1 % cache hit rate nie je náhoda. Statické inštrukcie, schémy nástrojov a referenčné dokumenty sú na začiatku promptu a nemenia sa. Všetko dynamické — čas, ID, vstup od používateľa — ide na koniec. Vo chvíli, keď dáš <code>Aktuálny čas: 14:32:07</code> do prvého riadku, platíš plnú cenu za celý kontext pri každom kroku.</p><p>Meranie je jednoduché. Logujem tokeny dnu, tokeny von, model, cache hity, latenciu a hlavne to, či úloha naozaj dopadla. Cena za úspešnú úlohu je jediné číslo, ktoré má zmysel optimalizovať. Cena za milión tokenov je ukazovateľ pre ego, ak ti padá úspešnosť.</p><h2>Kde to zlyháva a na čo si dať pozor</h2><p>Lacné modely nie sú malé verzie drahých. Zlyhávajú inak.</p><ul><li><strong>Dlhé viackrokové uvažovanie.</strong> DeepSeek Flash zvládne jeden jasný krok. Daj mu dvanásťkrokový plán so závislosťami a začne vynechávať. Presne na to je eskalačný level.</li><li><strong>Retry slučky zožerú úsporu.</strong> Lacný model, ktorý zlyhá štyrikrát, stojí viac než jeden čistý call na drahom modeli. Obmedz retry na dva a potom eskaluj.</li><li><strong>Tiché zhoršenie kvality.</strong> Nikto ti nenapíše, že výstup je o kúsok horší. Drž si 30 až 50 fixných testovacích prípadov a púšťaj ich po každej zmene modelu alebo promptu. Mne takto chytili dve regresie, ktoré by som okom nikdy nevidel.</li><li><strong>Cache miss z malej úpravy.</strong> Preformulovanie system promptu zruší cache. Meniť prompty dávkovo, nie každý deň po jednom slove.</li><li><strong>Nie každá práca je tokenovo ťažká.</strong> Ak máš 200 requestov za mesiac, toto celé nerieš. Optimalizuj, keď je účet naozaj reálny.</li></ul><p>Jedna úprimná poznámka k právu: som študent 3. ročníka práva, nie advokát, a právne poradenstvo neposkytujem. Čokoľvek píšem o EU AI Act alebo GDPR, je môj subjektívny pohľad — na reálne otázky compliance si zavolaj advokáta. K transparentnosti: tento článok aj web pripravujú AI agenti s finálnou ľudskou kontrolou, čo je presne to, o čom hovorí článok 50.</p><h2>Zrnutie</h2><p>AI je nástroj, nie mágia, a najviac to vidno práve na účte. Routing rutinných úloh na DeepSeek cez OpenRouter mi zrazil priemernú cenu na približne 0,04 USD za milión tokenov — zhruba o 98 % menej než púšťať všetko na najdrahšie modely — a bez viditeľného zhoršenia práce, ktorá ide von.</p><p>Ak si chceš porovnať poznámky k vlastnému setupu, napíš mi na WhatsApp <a href="https://wa.me/421940377855">+421 940 377 855</a>. Ak chceš začať sám, bezplatné prompty a nástroje nájdeš na <a href="/sk/tools/">/sk/tools/</a>.</p>

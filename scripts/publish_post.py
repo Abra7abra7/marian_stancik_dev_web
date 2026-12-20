@@ -54,6 +54,11 @@ DEFAULT_LANGS = 'sk,en,cs,de,pl'
 DEFAULT_TRANSLATE_MODEL = 'deepseek/deepseek-v4.1-flash-1017'
 SUFFIX = {'en': '', 'sk': 'Sk', 'cs': 'Cs', 'de': 'De', 'pl': 'Pl'}
 LANG_NAME = {'en': 'English', 'sk': 'Slovak', 'cs': 'Czech', 'de': 'German', 'pl': 'Polish'}
+# EU AI Act Art. 50 (1) — visible label shown next to AI-assisted content
+AI_LABEL = {'en': 'AI-assisted · human-edited', 'sk': 'AI-asistované · upravené človekom',
+            'cs': 'Vytvořeno s asistencí AI · upraveno člověkem', 'de': 'KI-unterstützt · menschlich bearbeitet',
+            'pl': 'Wspierane przez AI · edytowane przez człowieka'}
+AI_DISCLAIMER = {'sk': '/disclaimer-sk', 'en': '/disclaimer', 'cs': '/disclaimer', 'de': '/disclaimer', 'pl': '/disclaimer'}
 
 LANG_META = {
     'en': {'og': 'en_US', 'home': 'Home', 'home_aria': 'Marian Stancik home', 'nav_aria': 'Blog navigation', 'by': 'By Marian Stancik',
@@ -116,19 +121,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       "description": {excerpt_json},
       "datePublished": "{date}",
       "dateModified": "{date}",
-      "author": {{
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
-      }},
-      "publisher": {{
-        "@type": "Person",
-        "name": "Marian Stancik"
-      }},
+      "author": {{"@id": "https://www.marianstancik.dev/#person"}},
+      "publisher": {{"@id": "https://www.marianstancik.dev/#organization"}},
       "mainEntityOfPage": "{url}",
       "keywords": {tags_json},
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "creativeWorkStatus": {{"@type": "DefinedTerm", "name": "AI-generated, human-edited"}}
     }},
     {{
       "@type": "BreadcrumbList",
@@ -212,6 +209,7 @@ footer a:hover{{color:#CD7F32}}
 </div>
 
 <h1>{title}</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">{ai_label} · <a href="{ai_disclaimer}">Disclaimer</a></p>
 
 <div class="post-content">
 {content}
@@ -366,6 +364,7 @@ def render_post(lang, slug, langs, title, excerpt, content, date_iso, disp_date,
         home_label=meta['home'], home_aria=meta['home_aria'], nav_aria=meta['nav_aria'], by_label=meta['by'],
         switcher=build_switcher(slug, langs, lang), date=date_iso, display_date=disp_date, read_time=read_time,
         primary_tag=htmlmod.escape(tags[0] if tags else 'AI & Technology'), tags_json=json.dumps(tags, ensure_ascii=False),
+        ai_label=AI_LABEL[lang], ai_disclaimer=AI_DISCLAIMER[lang],
         content=content, year=year)
 
 

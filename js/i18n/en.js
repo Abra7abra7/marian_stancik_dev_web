@@ -370,5 +370,6 @@ translations["en"] = {
  "heroEyebrow": "Practical AI Agents · No Hype",
  "heroPortraitLocation": "Marian Stancik · AI Agents",
  "heroPortraitStatus": "Building with Hermes Agent & OpenBot",
- "mixTitle": "OpenRouter 12-month model routing (113K requests)"
+ "mixTitle": "OpenRouter 12-month model routing (113K requests)",
+ "aiContentLabel": "AI-assisted · human-edited · <a href=\"/disclaimer\">Disclaimer</a>"
 };

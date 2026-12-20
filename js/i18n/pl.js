@@ -370,5 +370,6 @@ translations["pl"] = {
  "heroEyebrow": "Praktyczni agenci AI · Bez hype’u",
  "heroPortraitLocation": "Marian Stancik · Agenci AI",
  "heroPortraitStatus": "Buduję na Hermes Agent & OpenBot",
- "mixTitle": "Rzeczywisty routing modeli na OpenRouter (12 mies., 113 tys. zapytań)"
+ "mixTitle": "Rzeczywisty routing modeli na OpenRouter (12 mies., 113 tys. zapytań)",
+ "aiContentLabel": "Wspierane przez AI · edytowane przez człowieka · <a href=\"/disclaimer\">Disclaimer</a>"
 };

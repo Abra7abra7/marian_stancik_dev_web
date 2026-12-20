@@ -370,5 +370,6 @@ translations["de"] = {
  "heroEyebrow": "Praktische KI-Agenten · Ohne Hype",
  "heroPortraitLocation": "Marian Stancik · KI-Agenten",
  "heroPortraitStatus": "Entwicklung mit Hermes Agent & OpenBot",
- "mixTitle": "Echtes OpenRouter-Routing (12 Monate, 113 Tsd. Anfragen)"
+ "mixTitle": "Echtes OpenRouter-Routing (12 Monate, 113 Tsd. Anfragen)",
+ "aiContentLabel": "KI-unterstützt · menschlich bearbeitet · <a href=\"/disclaimer\">Disclaimer</a>"
 };

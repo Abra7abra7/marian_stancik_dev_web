@@ -54,19 +54,11 @@
       "description": "Levný agent, který tiše selže, stojí víc než drahý, který se zastaví. Pět nudných kontrol, které provádím, než předám skutečný úkol.",
       "datePublished": "2026-11-25",
       "dateModified": "2026-11-25",
-      "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
-      },
-      "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
-      },
+      "author":{"@id":"https://www.marianstancik.dev/#person"},
+      "publisher":{"@id":"https://www.marianstancik.dev/#organization"},
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/cs/2026-11-25-five-tests-i-run-before-an-ai-agent-touches-real-work",
       "keywords": ["AI Agents", "Open Source", "Practical AI", "Testing", "Automation"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "creativeWorkStatus":{"@type":"DefinedTerm","name":"AI-generated, human-edited"}
     },
     {
       "@type": "BreadcrumbList",
@@ -154,6 +146,7 @@ footer a:hover{color:#CD7F32}
 </div>
 
 <h1>Pět testů, které spouštím, než se AI agent dotkne skutečné práce</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">Vytvořeno s asistencí AI · upraveno člověkem · <a href="/disclaimer">Disclaimer</a></p>
 
 <div class="post-content">
 <p>Pět kontrol. Tak dlouho mi trvá rozhodnout, zda AI agent získá přístup ke skutečné práci, nebo zůstane v sandboxu. Žádné benchmarky, žádné snímky obrazovky z žebříčků — pět nudných testů, které stojí pár dolarů a jedno odpoledne.</p>
