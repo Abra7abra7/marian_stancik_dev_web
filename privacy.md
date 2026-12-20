@@ -40,7 +40,7 @@ This website sells no products or services and collects personal data voluntaril
 
 ### 2.3 Direct contact (WhatsApp, Agent-Managed E-mail & Google Calendar/Meet)
 
-If you contact the Operator voluntarily via WhatsApp (`+421 940 377 855`), e-mail (`marianstancik@agentmail.to` or `info@marianstancik.dev`, which forwards to `marianstancik@agentmail.to`), or book a 20-minute call via Google Calendar/Meet, your message and contact details are processed strictly to answer your inquiry (Art. 6(1)(b) or Art. 6(1)(f) GDPR) and retained only as long as needed for the conversation. Incoming e-mails to `marianstancik@agentmail.to` (via AgentMail) are triaged and drafted by an AI agent (via OpenRouter API) under human-in-the-loop oversight; do not send sensitive personal data (Art. 9 GDPR) by e-mail.
+If you contact the Operator voluntarily via WhatsApp (`+421 940 377 855`), e-mail (`marianstancik@agentmail.to` or `info@marianstancik.dev`, which forwards to `marianstancik@agentmail.to`), or book a 20-minute call via Google Calendar/Meet, your message and contact details are processed strictly to answer your inquiry (Art. 6(1)(b) or Art. 6(1)(f) GDPR) and retained only as long as needed for the conversation. Incoming e-mails to `marianstancik@agentmail.to` (via AgentMail) are triaged and drafted by an AI agent (via OpenRouter API) under human-in-the-loop oversight; do not send sensitive personal data (Art. 9 GDPR) by e-mail. If you contact our mailbox, a reply may be drafted by an AI system (Article 50(1) of Regulation (EU) 2024/1689).
 
 ### 2.4 What we DO NOT process
 

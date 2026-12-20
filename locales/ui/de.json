@@ -371,5 +371,7 @@
   "heroPortraitLocation": "Marian Stancik · KI-Agenten",
   "heroPortraitStatus": "Entwicklung mit Hermes Agent & OpenBot",
   "mixTitle": "Echtes OpenRouter-Routing (12 Monate, 113 Tsd. Anfragen)",
-  "aiContentLabel": "KI-unterstützt · menschlich bearbeitet · <a href=\"/disclaimer\">Disclaimer</a>"
+  "aiContentLabel": "KI-unterstützt · menschlich bearbeitet · <a href=\"/disclaimer\">Disclaimer</a>",
+  "blogJsonLdName": "Blog — KI-Agenten, Token-Ökonomie & EU AI Act",
+  "blogJsonLdDesc": "Praktische Notizen zu autonomen KI-Agenten (Hermes Agent, OpenBot), realer Token-Ökonomie, Guardrails und EU AI Act & DSGVO."
 }

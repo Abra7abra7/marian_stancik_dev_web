@@ -307,6 +307,60 @@ def set_meta(soup, name=None, prop=None, value=None):
         el['content'] = value
 
 
+def localize_jsonld(soup, page, lang, posts, d):
+    """Rewrite JSON-LD for the generated locale: swap the /en/ path segment in
+    @id/url/item URLs for /{lang}/, set inLanguage, and rebuild the blog index
+    ItemList (titles + URLs) from blog/posts.json for the correct language."""
+    def fix(v):
+        if isinstance(v, str):
+            return v.replace(SITE + '/en/', SITE + '/' + lang + '/')
+        if isinstance(v, list):
+            return [fix(x) for x in v]
+        if isinstance(v, dict):
+            return {k: fix(x) for k, x in v.items()}
+        return v
+
+    def set_lang(v):
+        if isinstance(v, list):
+            for x in v:
+                set_lang(x)
+        elif isinstance(v, dict):
+            if isinstance(v.get('inLanguage'), str):
+                v['inLanguage'] = lang
+            for x in v.values():
+                set_lang(x)
+
+    for script in soup.find_all('script', attrs={'type': 'application/ld+json'}):
+        raw = script.string if script.string is not None else script.get_text()
+        if not raw or not raw.strip():
+            continue
+        try:
+            data = json.loads(raw)
+        except Exception:
+            continue
+        data = fix(data)
+        set_lang(data)
+        if page['id'] == 'blog':
+            for node in data.get('@graph', [data]):
+                if node.get('@type') != 'Blog':
+                    continue
+                if d.get('blogJsonLdName'):
+                    node['name'] = d['blogJsonLdName']
+                if d.get('blogJsonLdDesc'):
+                    node['description'] = d['blogJsonLdDesc']
+                me = node.get('mainEntity')
+                if isinstance(me, dict) and me.get('@type') == 'ItemList':
+                    for it in me.get('itemListElement', []):
+                        slug = (it.get('url', '') or '').rstrip('/').rsplit('/', 1)[-1]
+                        post = next((p for p in posts if p['slug'] == slug), None)
+                        if not post:
+                            continue
+                        show = lang if post_exists(lang, slug) else CONTENT_FALLBACK.get(lang, 'en')
+                        it['name'] = post.get('title' + LANG_FIELD[show]) or post.get('title')
+                        it['url'] = SITE + '/' + post_rel(show, slug)
+        script.string = json.dumps(data, ensure_ascii=False, indent=2)
+
+
 def render_page(page, lang, strings, posts):
     if isinstance(page['src'], dict):
         # dict sources cover a language subset; other languages use the default (EN) template
@@ -374,6 +428,7 @@ def render_page(page, lang, strings, posts):
             main.append(c)
 
     head_tags(soup, page, lang, alt_langs, indexable)
+    localize_jsonld(soup, page, lang, posts, d)
     rewrite_links(soup, lang)
     build_switcher(soup, page, lang)
     out = str(soup)

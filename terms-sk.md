@@ -42,7 +42,7 @@ Tieto Podmienky upravujú bezplatné používanie:
 
 5.1 Bezplatné nástroje a obsah sú poskytované „také, aké sú“ (AS-IS), bez záruk akéhokoľvek druhu v rozsahu dovolenom právom.
 
-5.2 Zodpovednosť sa riadi zákonom č. 40/1964 Zb. (OZ): zodpovednosť za škodu spôsobenú **úmyslom alebo hrubou nedbanlivosťou sa nevylučuje ani neobmedzuje** (§ 424 OZ); zodpovednosť za inú škodu je vymedzená § 420 – § 422 OZ. Vo vzťahu k podnikateľom sa použijú ust. Obchodného zákonníka (č. 513/1991 Zb.), ak sa ich dotknú.
+5.2 Vo vzťahoch s podnikateľmi nemožno vopred vylúčiť ani obmedziť zodpovednosť za škodu spôsobenú **úmyselne alebo hrubou nedbanlivosťou** (§ 386 ods. 1 Obchodného zákonníka). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení). Samostatne zodpovedá aj ten, kto škodu spôsobil úmyselným konaním proti dobrým mravom (§ 424 OZ). Zodpovednosť za inú škodu je vymedzená § 420 – § 422 OZ.
 
 5.3 Prevádzkovateľ nezodpovedá za obsah externých odkazov a za služby tretích strán (Cloudflare, e-mail provider), ani za občasné prerušenia dostupnosti.
 

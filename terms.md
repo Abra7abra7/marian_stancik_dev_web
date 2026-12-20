@@ -42,7 +42,7 @@ These Terms govern free use of:
 
 5.1 The free tools and content are provided “as is”, without warranties of any kind to the extent permitted by law.
 
-5.2 Liability is governed by Act No. 40/1964 Coll. (Civil Code): liability for damage caused **intentionally or by gross negligence cannot be excluded or limited** (§ 424 of the Civil Code); liability for other damage is governed by §§ 420–422. In relations with businesses, Act No. 513/1991 Coll. (Commercial Code) applies where relevant.
+5.2 In relations with businesses, liability for damage caused **intentionally or by gross negligence cannot be excluded or limited in advance** (§ 386(1) of the Commercial Code, Act No. 513/1991 Coll.). In relations with consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply. Independently, a person who causes damage by an intentional act contrary to good morals is also liable (§ 424 of the Civil Code). Liability for other damage is governed by §§ 420–422 of the Civil Code.
 
 5.3 The Operator is not responsible for the content of external links, for third-party services (Cloudflare, e-mail provider), or for occasional unavailability.
 

@@ -371,5 +371,7 @@ translations["cs"] = {
  "heroPortraitLocation": "Marian Stancik · AI agenti",
  "heroPortraitStatus": "Stavím na Hermes Agent & OpenBot",
  "mixTitle": "Reálné směrování modelů na OpenRouter (12 měsíců, 113 tis. požadavků)",
- "aiContentLabel": "Vytvořeno s asistencí AI · upraveno člověkem · <a href=\"/disclaimer\">Disclaimer</a>"
+ "aiContentLabel": "Vytvořeno s asistencí AI · upraveno člověkem · <a href=\"/disclaimer\">Disclaimer</a>",
+ "blogJsonLdName": "Blog — AI agenti, tokenová ekonomika a AI Act",
+ "blogJsonLdDesc": "Praktické poznámky o autonomních AI agentech (Hermes Agent, OpenBot), reálné tokenové ekonomice, guardrails a AI Act & GDPR."
 };

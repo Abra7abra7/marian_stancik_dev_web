@@ -149,6 +149,19 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           "item": "{url}"
         }}
       ]
+    }},
+    {{
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    }},
+    {{
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }}
   ]
 }}

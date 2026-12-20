@@ -14,7 +14,7 @@ This website (marianstancik.dev) is the personal and business website of Marian 
 
 ## 2. AI-Generated Content & Autonomous Operations
 
-Part of the content is generated or assisted by autonomous AI systems. Pursuant to **Article 50 of Regulation (EU) 2024/1689 (AI Act, applicable from 2 August 2026)**, AI-generated content is published with labeling and subject to human editorial review (human-in-the-loop) before or promptly upon release. Final editorial responsibility rests with Marian Stancik as the operator.
+Part of the content is generated or assisted by autonomous AI systems. Pursuant to **Article 50 of Regulation (EU) 2024/1689 (AI Act, applicable from 2 August 2026)**, AI-generated content is published with labeling and subject to human editorial review (human-in-the-loop) before or promptly upon release. Final editorial responsibility rests with Marian Stancik as the operator. If you contact our mailbox, a reply may be drafted by an AI system (Article 50(1) of Regulation (EU) 2024/1689).
 
 ## 3. Informational Purpose Only — No Professional Advice
 
@@ -29,7 +29,7 @@ All content (blog posts, benchmarks, code snippets, analyses) is informational a
 
 4.1 Content is provided “AS-IS”, without warranties to the extent permitted by law.
 
-4.2 Liability for damage caused intentionally or by gross negligence cannot be excluded or limited (§ 424 of the Civil Code, Act No. 40/1964 Coll.).
+4.2 In relations with businesses, liability for damage caused intentionally or by gross negligence cannot be excluded or limited in advance (§ 386(1) of the Commercial Code, Act No. 513/1991 Coll.). In relations with consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply. Independently, a person who causes damage by an intentional act contrary to good morals is also liable (§ 424 of the Civil Code).
 
 4.3 In relations with businesses (Commercial Code, Act No. 513/1991 Coll.), statutory liability rules apply; nothing here limits contractual protection agreed in an individual contract.
 

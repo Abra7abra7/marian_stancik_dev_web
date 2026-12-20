@@ -40,7 +40,7 @@ Táto stránka nepredáva výrobky ani služby a spracúva osobné údaje dobrov
 
 ### 2.3 Priamy kontakt (WhatsApp, agentom spravovaný e-mail a Google Calendar/Meet)
 
-Ak prevádzkovateľa dobrovoľne kontaktujete cez WhatsApp (`+421 940 377 855`), e-mailom (`marianstancik@agentmail.to` alebo `info@marianstancik.dev`, ktorý sa preposiela do `marianstancik@agentmail.to`) alebo si rezervujete 20-minútový hovor cez Google Calendar/Meet, vašu správu a kontaktné údaje spracúvame výhradne na vybavenie podnetu (čl. 6 ods. 1 písm. b) alebo f) GDPR) len po nevyhnutný čas komunikácie. Prichádzajúce e-maily na `marianstancik@agentmail.to` (cez službu AgentMail) triedi a navrhuje odpovede AI agent (cez OpenRouter API) pod ľudským dohľadom (human-in-the-loop); e-mailom neposielajte osobitné kategórie osobných údajov (čl. 9 GDPR).
+Ak prevádzkovateľa dobrovoľne kontaktujete cez WhatsApp (`+421 940 377 855`), e-mailom (`marianstancik@agentmail.to` alebo `info@marianstancik.dev`, ktorý sa preposiela do `marianstancik@agentmail.to`) alebo si rezervujete 20-minútový hovor cez Google Calendar/Meet, vašu správu a kontaktné údaje spracúvame výhradne na vybavenie podnetu (čl. 6 ods. 1 písm. b) alebo f) GDPR) len po nevyhnutný čas komunikácie. Prichádzajúce e-maily na `marianstancik@agentmail.to` (cez službu AgentMail) triedi a navrhuje odpovede AI agent (cez OpenRouter API) pod ľudským dohľadom (human-in-the-loop); e-mailom neposielajte osobitné kategórie osobných údajov (čl. 9 GDPR). Ak komunikujete s našou schránkou, odpoveď môže byť navrhnutá AI systémom (článok 50 ods. 1 nariadenia (EÚ) 2024/1689).
 
 ### 2.4 Čo NESPRACÚVAME
 
