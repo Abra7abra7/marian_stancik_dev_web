@@ -42,7 +42,7 @@ Tieto Podmienky upravujú bezplatné používanie:
 
 5.1 Bezplatné nástroje a obsah sú poskytované „také, aké sú“ (AS-IS), bez záruk akéhokoľvek druhu v rozsahu dovolenom právom.
 
-5.2 Vo vzťahoch s podnikateľmi nemožno vopred vylúčiť ani obmedziť zodpovednosť za škodu spôsobenú **úmyselne alebo hrubou nedbanlivosťou** (§ 386 ods. 1 Obchodného zákonníka). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení). Samostatne zodpovedá aj ten, kto škodu spôsobil úmyselným konaním proti dobrým mravom (§ 424 OZ). Zodpovednosť za inú škodu je vymedzená § 420 – § 422 OZ.
+5.2 Vo vzťahoch s podnikateľmi sa rozsah náhrady škody riadi zákonom č. 513/1991 Zb. (Obchodný zákonník); nahrádza sa skutočná škoda a ušlý zisk, avšak nenahrádza sa škoda presahujúca škodu, ktorú povinná strana v čase vzniku záväzkového vzťahu predvídala alebo mohla predvídať (§ 379 Obchodného zákonníka). Dohoda, ktorou by sa niekto vopred vzdal práv, ktoré môžu vzniknúť až v budúcnosti, je neplatná (§ 574 ods. 2 OZ); preto zodpovednosť za škodu spôsobenú úmyselným konaním proti dobrým mravom nemožno vylúčiť — za takto spôsobenú škodu zodpovedá ten, kto ju spôsobil (§ 424 OZ, zákon č. 40/1964 Zb.). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení); zodpovednosť za inú škodu je vymedzená § 420 – § 422 OZ. Zmluvnou pokutou možno náhradu škody obmedziť len v rozsahu podľa § 545 ods. 2 OZ.
 
 5.3 Prevádzkovateľ nezodpovedá za obsah externých odkazov a za služby tretích strán (Cloudflare, e-mail provider), ani za občasné prerušenia dostupnosti.
 

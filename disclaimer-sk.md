@@ -29,7 +29,7 @@ Všetok obsah (blogy, benchmarky, ukážky kódu, analýzy) je výlučne informa
 
 4.1 Obsah je poskytovaný „taký, aký je“ (AS-IS), bez záruk v rozsahu dovolenom právom.
 
-4.2 Vo vzťahoch s podnikateľmi nemožno vopred vylúčiť ani obmedziť zodpovednosť za škodu spôsobenú úmyselne alebo hrubou nedbanlivosťou (§ 386 ods. 1 Obchodného zákonníka). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení). Samostatne zodpovedá aj ten, kto škodu spôsobil úmyselným konaním proti dobrým mravom (§ 424 OZ).
+4.2 Vo vzťahoch s podnikateľmi sa rozsah náhrady škody riadi zákonom č. 513/1991 Zb. (Obchodný zákonník); nahrádza sa skutočná škoda a ušlý zisk, avšak nenahrádza sa škoda presahujúca škodu, ktorú povinná strana v čase vzniku záväzkového vzťahu predvídala alebo mohla predvídať (§ 379 Obchodného zákonníka). Zodpovednosť za škodu spôsobenú úmyselným konaním proti dobrým mravom nemožno vylúčiť ani obmedziť — za takto spôsobenú škodu zodpovedá ten, kto ju spôsobil (§ 424 OZ, zákon č. 40/1964 Zb.; predbežné vzdanie sa budúcich práv je neplatné podľa § 574 ods. 2 OZ). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení).
 
 4.3 Vo vzťahoch s podnikateľmi (ObchZ, č. 513/1991 Zb.) sa použijú zákonné pravidlá zodpovednosti; nič tu neobmedzuje zmluvnú ochranu dohodnutú v individuálnej zmluve.
 

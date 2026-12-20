@@ -29,7 +29,7 @@ All content (blog posts, benchmarks, code snippets, analyses) is informational a
 
 4.1 The content is provided "as is", without warranties of any kind to the extent permitted by law.
 
-4.2 In dealings with businesses, liability for damage caused intentionally or by gross negligence cannot be excluded or limited in advance (§ 386(1) of the Commercial Code, Act No. 513/1991 Coll.). In relation to consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply. Independently, a person who causes damage by an intentional act contrary to good morals is also liable (§ 424 of the Civil Code).
+4.2 In dealings with businesses, the scope of damages is governed by Act No. 513/1991 Coll. (Commercial Code); actual damage and lost profit are recoverable, but damage exceeding the amount that the liable party foresaw or could have foreseen at the time the contractual relationship arose is not recoverable (§ 379 of the Commercial Code). Liability for damage caused by an intentional act contrary to good morals cannot be excluded or limited — a person who causes such damage is liable for it (§ 424 of the Civil Code, Act No. 40/1964 Coll.; waiving future rights in advance is invalid under § 574(2) of the Civil Code). In relation to consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply.
 
 4.3 In dealings with businesses (Commercial Code, Act No. 513/1991 Coll.), statutory liability rules apply; nothing here limits the contractual protection agreed in an individual contract.
 
