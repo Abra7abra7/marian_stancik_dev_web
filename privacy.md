@@ -88,5 +88,5 @@ We inform about material changes on this page; for processing based on consent, 
 
 **Applicable law:** Regulation (EU) 2016/679 (GDPR) — effective from 25 May 2018; Act No. 18/2018 Coll. as amended; § 109 of Act No. 452/2021 Coll. (storage on end devices, see the Cookie Policy); Regulation (EU) 2024/1689 (AI Act), Art. 50 — applicable from 2 August 2026 (AI content transparency).
 
-© 2026 Marian Stancik · All rights reserved · Effective 4 December 2026
-Privacy (EN) · Terms · Disclaimer · Cookies · Impressum
+© 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+[Privacy (SK)](/privacy-sk) · [Terms](/terms) · [Disclaimer](/disclaimer) · [Cookies](/cookie-en) · [Impressum](/impressum-en)

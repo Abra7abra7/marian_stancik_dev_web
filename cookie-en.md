@@ -43,5 +43,5 @@ You can delete LocalStorage and cookies at any time in your browser (Settings �
 
 **Source:** § 109(8) of Act No. 452/2021 Coll., current wording (verified via Slov-Lex on 1 November 2026, version effective from 18 August 2026).
 
-© 2026 Marian Stancik · All rights reserved · Effective 4 December 2026
-Cookies (EN) · Privacy · Terms · Disclaimer · Impressum
+© 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+[Cookies (SK)](/cookie) · [Privacy](/privacy) · [Terms](/terms) · [Disclaimer](/disclaimer) · [Impressum](/impressum-en)

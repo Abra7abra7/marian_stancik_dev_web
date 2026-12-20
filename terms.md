@@ -66,5 +66,5 @@ These Terms govern the free use of:
 
 **Citation sources:** § 39, § 40, § 87 et seq. of Act No. 185/2015 Coll.; §§ 420–424 of Act No. 40/1964 Coll.; §§ 19–20 of Act No. 108/2024 Coll.; Art. 50 of Regulation (EU) 2024/1689 (applicable from 2 August 2026). All citations in force as of 4 December 2026 (verified via Slov-Lex/EUR-Lex).
 
-© 2026 Marian Stancik · All rights reserved · Effective 4 December 2026
-Terms (EN) · Privacy · Disclaimer · Cookies · Impressum
+© 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+[Podmienky (SK)](/terms-sk) · [Privacy](/privacy) · [Disclaimer](/disclaimer) · [Cookies](/cookie-en) · [Impressum](/impressum-en)

@@ -47,6 +47,6 @@ The operator is not responsible for the content of third-party websites to which
 
 This is governed by the law of the Slovak Republic; disputes fall under the jurisdiction of the competent courts of the Slovak Republic.
 
-The Slovak version is available at marianstancik.dev/disclaimer-sk.
+The Slovak version is available at [marianstancik.dev/disclaimer-sk](/disclaimer-sk).
 
-Privacy · Terms · Cookies · Impressum
+[Privacy](/privacy) · [Terms](/terms) · [Cookies](/cookie-en) · [Impressum](/impressum-en)

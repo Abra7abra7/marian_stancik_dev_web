@@ -42,5 +42,5 @@ Office for Personal Data Protection of the Slovak Republic, Hraničná 12, 820 0
 
 Privacy Policy · Cookie & Storage Policy · Terms of Use · Disclaimer.
 
-© 2026 Marian Stancik · All rights reserved · Effective 4 December 2026
-Impressum (SK) · Privacy · Terms · Disclaimer · Cookies
+© 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+[Impressum (SK)](/impressum) · [Privacy](/privacy) · [Terms](/terms) · [Disclaimer](/disclaimer) · [Cookies](/cookie-en)
