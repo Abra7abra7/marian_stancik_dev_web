@@ -65,9 +65,9 @@ a:hover { color: #E8B86D; }
 <p>For website https://marianstancik.dev</p>
 
 <h2>1. Legal Basis (ePrivacy)</h2>
-<p>Pursuant to § 109(8) of Act No. 452/2021 Coll. on Electronic Communications (transposing Art. 5(3) of Directive 2002/58/EC), storing or accessing information on a user&rsquo;s device requires <strong>prior consent</strong>, except for strictly necessary technical storage required to transmit a communication or provide a service explicitly requested by the user.</p>
+<p>Pursuant to § 109(8) of Act No. 452/2021 Coll. (as amended; transposing Art. 5(3) of Directive 2002/58/EC), anyone who stores or accesses information stored on a user&rsquo;s end device may do so only with the user&rsquo;s consent. This does not prevent technical storage of, or access to, data whose sole purpose is to transmit or facilitate the transmission of a message, or which is strictly necessary to provide an information society service explicitly requested by the user (the strictly necessary storage exemption).</p>
 
-<h2>2. What This Website Actually Uses</h2>
+<h2>2. What This Website Actually Uses (verified in the implementation)</h2>
 <h3>A. Strictly necessary storage (no consent required — § 109(8) exemption)</h3>
 <table>
 <thead>
@@ -79,23 +79,23 @@ a:hover { color: #E8B86D; }
 </thead>
 <tbody>
 <tr>
-<td>LocalStorage: <code>ms_lang</code></td>
-<td>Remembers your chosen interface language (EN/SK/CS/DE/PL)</td>
-<td>Until cleared by user</td>
+<td>LocalStorage: <code>ms_lang</code> — the selected language (EN/SK/CS/DE/PL)</td>
+<td>Storing the chosen preferences</td>
+<td>Until deleted by the user</td>
 </tr>
 <tr>
 <td>LocalStorage: <code>ms_consent_analytics</code></td>
-<td>Remembers your analytics consent choice (Accept / Reject)</td>
+<td>Remembering your analytics-cookie choice</td>
 <td>12 months</td>
 </tr>
 <tr>
 <td>Session storage / token: <strong>Cloudflare Turnstile</strong> (when enabled)</td>
-<td>Optional anti-bot verification on <code>#leadForm</code> (no tracking, no marketing)</td>
+<td>Optional anti-spam/anti-bot protection of the <code>#leadForm</code> (no tracking, no marketing; enabled only when the operator switches the key on)</td>
 <td>Short-lived, during form submission</td>
 </tr>
 <tr>
-<td>Honeypot spam protection</td>
-<td>Filters automated form bots</td>
+<td>Anti-spam protection (honeypot fields)</td>
+<td>Filtering bots</td>
 <td>Not stored in the browser</td>
 </tr>
 </tbody>
@@ -103,32 +103,29 @@ a:hover { color: #E8B86D; }
 
 <h3>B. Analytics — <strong>opt-in consent only</strong></h3>
 <ul>
-<li>Only after you click &ldquo;Accept&rdquo; in the Cookies &amp; analytics banner does the site load <strong>PostHog EU Cloud (Frankfurt, Germany)</strong> with <code>localStorage+cookie</code> persistence (creating <code>ph_*</code> entries in <code>localStorage</code>, <code>sessionStorage</code>, and cookies) to measure page views and tool usage.</li>
-<li><strong>Without consent, PostHog is not loaded at all</strong> — zero network requests to PostHog and zero <code>ph_*</code> cookies or localStorage entries.</li>
-<li>No cross-site tracking, remarketing, or advertising pixels are used.</li>
-<li>You can change or withdraw your consent at any time via &ldquo;Cookie settings&rdquo; in the footer.</li>
+<li>After you click &ldquo;Accept&rdquo; (the &ldquo;Analytics cookies&rdquo; dialog in the footer), PostHog EU Cloud (Frankfurt, Germany) loads with <code>localStorage</code> + cookie persistence (including <code>ph_*</code> keys in <code>localStorage</code>, <code>sessionStorage</code> and cookies) and starts recording traffic (page views, tool-usage events).</li>
+<li>Without consent, nothing is stored and no request is sent to PostHog (verified in <code>js/posthog.js</code>: before opt-in, no <code>ph_*</code> cookie or <code>localStorage</code> entry is created).</li>
+<li>No cross-site tracking between websites and no remarketing.</li>
+<li>You can change your consent at any time via &ldquo;Cookie settings&rdquo; (opting out stops further recording).</li>
 </ul>
 
-<h3>C. What We Do NOT Use</h3>
+<h3>C. What the website DOES NOT USE</h3>
 <ul>
-<li>No third-party advertising, remarketing, or tracking pixels (Meta Pixel, Google Ads, etc.).</li>
-<li>No newsletter cookies; e-mail signup relies on explicit double opt-in consent (see <a href="/privacy">Privacy Policy</a>).</li>
+<li>No third-party advertising, remarketing or tracking cookies (Meta Pixel, Google Ads, etc.).</li>
+<li>No newsletter cookies; subscription is based on e-mail consent (see the <a href="/privacy">Privacy Policy</a>), not on cookies.</li>
 </ul>
 
-<h2>3. Consent Banner Summary</h2>
+<h2>3. Conclusion for the Banner</h2>
 <ul>
-<li>Strictly necessary storage does not require prior consent under § 109(8) of Act No. 452/2021 Coll.</li>
-<li>Analytics (PostHog) is strictly <strong>opt-in</strong> with equal &ldquo;Accept&rdquo; and &ldquo;Reject&rdquo; choices; no passive (&ldquo;by continuing you agree&rdquo;) banner is used.</li>
-<li>If default-cookie analytics or marketing tools are ever introduced in the future, this policy and the consent flow will be updated first.</li>
+<li>Strictly necessary storage does not fall under the consent requirement &rarr; no banner is needed for this category.</li>
+<li>Analytics (PostHog) is implemented as opt-in &rarr; it meets the active-consent requirement; a passive banner (&ldquo;by continuing you agree&rdquo;) is not used.</li>
+<li>If, in the future, analytics with default cookies or marketing tools were added, an amendment of this policy and of consent would be required.</li>
 </ul>
 
-<h2>4. Managing or Clearing Stored Data</h2>
-<p>You can clear cookies and localStorage in your browser settings at any time, or change your analytics choice via &ldquo;Cookie settings&rdquo; in the website footer.</p>
-<hr>
-<p><em>Source: § 109(8) of Act No. 452/2021 Coll. on Electronic Communications, as amended (verified via Slov-Lex, version effective 18 August 2026).</em></p>
-
-<hr>
-<footer>
+<h2>4. How to Clear Stored Data</h2>
+<p>You can delete LocalStorage and cookies at any time in your browser (Settings &rarr; Privacy and security &rarr; Clear browsing data), or via &ldquo;Cookie settings&rdquo; in the website footer.</p>
+<hr />
+<p><em>Source: § 109(8) of Act No. 452/2021 Coll., current wording (verified via Slov-Lex on 1 November 2026, version effective from 18 August 2026).</em></p>\1
 <p style="font-size:0.8rem; color:#7A6A5A; text-align:center;">
   © 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
 </p>

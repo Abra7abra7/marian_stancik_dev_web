@@ -4,10 +4,10 @@
 
 ## 1. Website Operator & Information Society Service Provider
 
-Pursuant to § 4 of Act No. 22/2004 Coll. on Electronic Commerce (as amended; transposition of Art. 5 of Directive 2000/31/EC) and § 3a of Act No. 513/1991 Coll. (Commercial Code):
+Pursuant to § 4 of Act No. 22/2004 Coll. on Electronic Commerce (as amended; transposing Art. 5 of Directive 2000/31/EC) and § 3a of Act No. 513/1991 Coll. (Commercial Code):
 
 - **Name:** Marian Stancik
-- **Legal form:** Sole Proprietor (fyzická osoba – podnikateľ)
+- **Legal form:** Sole Proprietor (natural person – entrepreneur)
 - **Place of business:** Černákova 2046/8, 977 01 Brezno, Slovak Republic
 - **Business ID (IČO):** 57 068 917
 - **Tax ID (DIČ):** 1082585075
@@ -16,34 +16,31 @@ Pursuant to § 4 of Act No. 22/2004 Coll. on Electronic Commerce (as amended; tr
 
 ## 2. Contact
 
-- **E-mail (agent-managed):** marianstancik@agentmail.to (electronic contact point)
-- **Domain e-mail (transactional & inbound):** info@marianstancik.dev (forwards to `marianstancik@agentmail.to`)
+- **E-mail (agent-managed):** marianstancik@agentmail.to (electronic point of contact)
+- **Domain e-mail (transactional & inbound):** info@marianstancik.dev (forwards to marianstancik@agentmail.to)
 - **WhatsApp (direct contact):** +421 940 377 855
 - **Web:** https://www.marianstancik.dev
 
 ## 3. Hosting & Technical Operation
 
 - **Hosting/CDN:** Cloudflare Pages (Cloudflare, Inc.)
-- **E-mail delivery & inbound:** Resend (EU region, Ireland `eu-west-1`, no tracking pixels)
-- **Analytics:** PostHog EU (Frankfurt) — only after opt-in consent (see Cookie & Storage Policy)
+- **E-mail operation (transactional & inbound):** Resend (EU region, Ireland eu-west-1, no tracking pixels)
+- **Analytics:** PostHog EU (Frankfurt) — only after opt-in consent (see the Cookie & Storage Policy)
 
 ## 4. Nature of the Service
 
-The website **does not sell** goods or services, accepts no payments or orders. The details below are provided for operator transparency and consumer information:
+This website does not sell goods or services and accepts no payments or orders. The details below are provided for the sake of the operator's transparency, for any consumer information purposes:
 
-- **Consumer protection supervisory authority:** Slovak Trade Inspection (SOI), Inspectorate for the Banská Bystrica Region, Dolná 46, 974 00 Banská Bystrica 1, https://www.soi.sk
-- **Alternative dispute resolution (ADR):** in a consumer dispute, a petition may be filed under Act No. 391/2015 Coll. with the SOI *(informational — the website does not sell; note that the EU ODR platform was discontinued on 20 July 2025 under Regulation (EU) 2024/3228)*
+- **Consumer protection supervisory authority:** Slovak Trade Inspection (SOI), Inspectorate for the Banská Bystrica Region, Dolná 46, 974 00 Banská Bystrica 1, https://www.soi.sk (submissions: https://www.soi.sk/sk/Podavanie-podnetov-staznosti-navrhov-a-ziadosti.soi)
+- **Alternative dispute resolution (ADR):** in a consumer dispute, a petition may be filed under Act No. 391/2015 Coll. with the SOI (informational only — the website does not sell; note: the EU ODR platform was permanently discontinued as of 20 July 2025 by Regulation (EU) 2024/3228)
 
 ## 5. Data Protection Supervisory Authority
 
-**Office for Personal Data Protection of the Slovak Republic**, Hraničná 12, 820 07 Bratislava 27, https://dataprotection.gov.sk
+Office for Personal Data Protection of the Slovak Republic, Hraničná 12, 820 07 Bratislava 27, https://dataprotection.gov.sk
 
 ## 6. Related Documents
 
-[Privacy Policy](/privacy) · [Cookie & Storage Policy](/cookie-en) · [Terms of Use](/terms) · [Disclaimer](/disclaimer).
+Privacy Policy · Cookie & Storage Policy · Terms of Use · Disclaimer.
 
----
-
-© 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
-
-[Impressum (SK)](/impressum) · [Privacy](/privacy) · [Terms](/terms) · [Cookies](/cookie-en)
+© 2026 Marian Stancik · All rights reserved · Effective 4 December 2026
+Impressum (SK) · Privacy · Terms · Disclaimer · Cookies
