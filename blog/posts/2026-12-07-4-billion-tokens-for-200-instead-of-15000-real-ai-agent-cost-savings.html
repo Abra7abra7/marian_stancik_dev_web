@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings — Marian Stancik</title>
-<meta name="description" content="Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.">
+<title>Routing Routine Agent Work to DeepSeek: A 98% Cost Cut — Marian Stancik</title>
+<meta name="description" content="Why I route routine agent work to DeepSeek via OpenRouter, how it cut cost by ~98%, and how I verify the output still holds up.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://www.marianstancik.dev/blog/posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings">
 <link rel="alternate" hreflang="en" href="https://www.marianstancik.dev/blog/posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings">
@@ -22,14 +22,14 @@
 <meta name="theme-color" content="#08080F">
 
 <!-- Open Graph -->
-<meta property="og:title" content="4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings — Marian Stancik">
-<meta property="og:description" content="Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.">
+<meta property="og:title" content="Routing Routine Agent Work to DeepSeek: A 98% Cost Cut — Marian Stancik">
+<meta property="og:description" content="Why I route routine agent work to DeepSeek via OpenRouter, how it cut cost by ~98%, and how I verify the output still holds up.">
 <meta property="og:url" content="https://www.marianstancik.dev/blog/posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://www.marianstancik.dev/og-image.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings">
+<meta property="og:image:alt" content="Routing Routine Agent Work to DeepSeek: A 98% Cost Cut">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="sk_SK">
 <meta property="og:locale:alternate" content="cs_CZ">
@@ -50,23 +50,28 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings",
-      "description": "Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.",
+      "headline": "Routing Routine Agent Work to DeepSeek: A 98% Cost Cut",
+      "description": "Why I route routine agent work to DeepSeek via OpenRouter, how it cut cost by ~98%, and how I verify the output still holds up.",
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-07",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings",
-      "keywords": ["AI Agents", "Token Economics", "DeepSeek", "OpenRouter", "Cost Control"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "AI Agents",
+        "Token Economics",
+        "DeepSeek",
+        "OpenRouter",
+        "Cost Control"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -86,10 +91,23 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings",
+          "name": "Routing Routine Agent Work to DeepSeek: A 98% Cost Cut",
           "item": "https://www.marianstancik.dev/blog/posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -153,7 +171,8 @@ footer a:hover{color:#CD7F32}
   <span>By Marian Stancik</span>
 </div>
 
-<h1>4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings</h1>
+<h1>Routing Routine Agent Work to DeepSeek: A 98% Cost Cut</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-assisted · human-edited · <a href="/disclaimer">Disclaimer</a></p>
 
 <div class="post-content">
 <p>Four billion tokens cost me about 200 USD on DeepSeek through OpenRouter. The same four billion tokens on the most expensive frontier models would have landed somewhere around 15 000 USD. Same tasks, same output on the routine work — roughly a 98% difference on the invoice.</p><p>That is not a trick. It is routing, caching and measuring. Here is the breakdown.</p><h2>Where the money actually disappears</h2><p>Most people I talk to do the same thing. They pick the smartest model they can find, plug it into every step of their agent, and never look at the bill until it hurts. A chat window is one request. An agent is a loop: it plans, calls a tool, reads the result, retries, summarizes, calls another tool. A single "small" task is easily 15–40 model calls.</p><p>Then come the silent multipliers:</p><ul><li><strong>Retries.</strong> A failed tool call gets retried with the full context again. You pay twice for the same mistake.</li><li><strong>Context bloat.</strong> Long system prompts, full conversation history and pasted documents get resent on every single call.</li><li><strong>No cache.</strong> If the prompt changes at the top (a timestamp, a user name), the provider cannot reuse anything and you pay full price every time.</li><li><strong>No per-task accounting.</strong> Most setups can tell you the monthly total. Almost none can tell you what one finished task costs.</li></ul><p>That last point is the real problem. If you do not know the cost per finished task, you cannot make a decision — you can only react to the invoice.</p><h2>How I route it</h2><p>I run two open-source agent frameworks, Hermes Agent and OpenBot, both pointed at OpenRouter. OpenRouter matters because it lets me switch models per request without rewriting anything.</p><p>The routing is boring on purpose:</p><ul><li><strong>Routine work (about 80–85% of calls):</strong> classification, extraction, formatting, short summaries, translations, simple tool-call loops. This goes to DeepSeek V4 Flash. It is fast, cheap and good enough.</li><li><strong>Harder work (about 10%):</strong> longer reasoning, planning steps, code that actually has to run. GLM Flash or a mid-tier model.</li><li><strong>Frontier models (a few percent):</strong> only for genuinely hard cases and for a final review pass where a mistake would be expensive.</li></ul><p>Then caching. I keep system prompts stable, put static context first and dynamic data last, and avoid timestamps at the top of the prompt. That is the whole trick behind an 86.1% cache hit rate.</p><p>And measurement. Every request gets logged with model, input tokens, output tokens, cached tokens, cost and a task ID. At the end of the month I do not look at total spend first — I look at cost per finished task, and at how many tasks needed a retry.</p><p>Real numbers from the last twelve months: <strong>11.5 billion tokens</strong> across <strong>113 000 requests</strong> for <strong>416.19 USD</strong>. That is about <strong>0.04 USD per million blended tokens</strong>, with an <strong>86.1% cache hit rate</strong>. DeepSeek V4/V4.1 Flash handled roughly 82%, GLM Flash about 10%. Hermes Agent accounted for 6.67 billion tokens, OpenBot for 4.67 billion.</p><h2>Where it breaks</h2><p>Cheap models are not magic either. They fail on long multi-step reasoning, on subtle instruction following, and on edge cases in code. If you route everything to the cheapest model, you will spend the savings on debugging.</p><p>Routing also adds complexity. You need fallbacks, retries with backoff, and a way to detect that the cheap model produced garbage. Without that, a "cheap" pipeline that needs three attempts can cost more than one clean call to an expensive model.</p><p>Caching is fragile. One timestamp in the wrong place and the hit rate collapses. I have broken this myself more than once.</p><p>And the honest limit: cost optimization only makes sense once you know what a finished task is worth. Saving 98% on a task that produces nothing valuable is still a 100% loss.</p><p>One note on regulation, since this touches logging and data: anything I write about GDPR or the EU AI Act is a subjective note from a third-year law student, not legal advice. For anything binding, talk to a lawyer.</p><h2>Bottom line</h2><p>Four billion tokens for 200 USD instead of 15 000 USD is not about finding a secret model. It is about sending routine work to a cheap model, keeping prompts cacheable, and knowing your cost per finished task. The expensive model is still there — it just does not get invited to every meeting.</p><p>If you want to go through your own setup, message me on WhatsApp at +421 940 377 855. Free tools and prompts are at /en/tools/. This article was prepared with AI agents and a human final check — the numbers are mine, the mistakes are mine too.</p>

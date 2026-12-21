@@ -6,47 +6,42 @@ For website https://marianstancik.dev
 
 ## 1. Legal Basis (ePrivacy)
 
-Pursuant to § 109(8) of Act No. 452/2021 Coll. on Electronic Communications (transposing Art. 5(3) of Directive 2002/58/EC), storing or accessing information on a user’s device requires **prior consent**, except for strictly necessary technical storage required to transmit a communication or provide a service explicitly requested by the user.
+Pursuant to § 109(8) of Act No. 452/2021 Coll. (as amended; transposing Art. 5(3) of Directive 2002/58/EC), anyone who stores or accesses information stored on a user's end device may do so only with the user's consent. This does not prevent technical storage of, or access to, data whose sole purpose is to transmit or facilitate the transmission of a message, or which is strictly necessary to provide an information society service explicitly requested by the user (the strictly necessary storage exemption).
 
-## 2. What This Website Actually Uses
+## 2. What This Website Actually Uses (verified in the implementation)
 
 ### A. Strictly necessary storage (no consent required — § 109(8) exemption)
 
 | Storage | Purpose | Duration |
-| --- | --- | --- |
-| LocalStorage: `ms_lang` | Remembers your chosen interface language (EN/SK/CS/DE/PL) | Until cleared by user |
-| LocalStorage: `ms_consent_analytics` | Remembers your analytics consent choice (Accept / Reject) | 12 months |
-| Session storage / token: **Cloudflare Turnstile** (when enabled) | Optional anti-bot verification on `#leadForm` (no tracking, no marketing) | Short-lived, during form submission |
-| Honeypot spam protection | Filters automated form bots | Not stored in the browser |
+|---|---|---|
+| LocalStorage: ms_lang — the selected language (EN/SK/CS/DE/PL) | Storing the chosen preferences | Until deleted by the user |
+| LocalStorage: ms_consent_analytics | Remembering your analytics-cookie choice | 12 months |
+| Session storage / token: Cloudflare Turnstile (when enabled) | Optional anti-spam/anti-bot protection of the #leadForm (no tracking, no marketing; enabled only when the operator switches the key on) | Short-lived, during form submission |
+| Anti-spam protection (honeypot fields) | Filtering bots | Not stored in the browser |
 
-### B. Analytics — **opt-in consent only**
+### B. Analytics — opt-in consent only
 
-- Only after you click “Accept” in the Cookies & analytics banner does the site load **PostHog EU Cloud (Frankfurt, Germany)** with `localStorage+cookie` persistence (creating `ph_*` entries in `localStorage`, `sessionStorage`, and cookies) to measure page views and tool usage.
-- **Without consent, PostHog is not loaded at all** — zero network requests to PostHog and zero `ph_*` cookies or localStorage entries.
-- No cross-site tracking, remarketing, or advertising pixels are used.
-- You can change or withdraw your consent at any time via “Cookie settings” in the footer.
+- After you click "Accept" (the "Analytics cookies" dialog in the footer), PostHog EU Cloud (Frankfurt, Germany) loads with localStorage + cookie persistence (including ph_* keys in localStorage, sessionStorage and cookies) and starts recording traffic (page views, tool-usage events).
+- Without consent, nothing is stored and no request is sent to PostHog (verified in js/posthog.js: before opt-in, no ph_* cookie or localStorage entry is created).
+- No cross-site tracking between websites and no remarketing.
+- You can change your consent at any time via "Cookie settings" (opting out stops further recording).
 
-### C. What We Do NOT Use
+### C. What the website DOES NOT USE
 
-- No third-party advertising, remarketing, or tracking pixels (Meta Pixel, Google Ads, etc.).
-- No newsletter cookies; e-mail signup relies on explicit double opt-in consent (see [Privacy Policy](/privacy)).
+- No third-party advertising, remarketing or tracking cookies (Meta Pixel, Google Ads, etc.).
+- No newsletter cookies; subscription is based on e-mail consent (see the Privacy Policy), not on cookies.
 
-## 3. Consent Banner Summary
+## 3. Conclusion for the Banner
 
-- Strictly necessary storage does not require prior consent under § 109(8) of Act No. 452/2021 Coll.
-- Analytics (PostHog) is strictly **opt-in** with equal “Accept” and “Reject” choices; no passive (“by continuing you agree”) banner is used.
-- If default-cookie analytics or marketing tools are ever introduced in the future, this policy and the consent flow will be updated first.
+- Strictly necessary storage does not fall under the consent requirement → no banner is needed for this category.
+- Analytics (PostHog) is implemented as opt-in → it meets the active-consent requirement; a passive banner ("by continuing you agree") is not used.
+- If, in the future, analytics with default cookies or marketing tools were added, an amendment of this policy and of consent would be required.
 
-## 4. Managing or Clearing Stored Data
+## 4. How to Clear Stored Data
 
-You can clear cookies and localStorage in your browser settings at any time, or change your analytics choice via “Cookie settings” in the website footer.
+You can delete LocalStorage and cookies at any time in your browser (Settings → Privacy and security → Clear browsing data), or via "Cookie settings" in the website footer.
 
----
-
-*Source: § 109(8) of Act No. 452/2021 Coll. on Electronic Communications, as amended (verified via Slov-Lex, version effective 18 August 2026).*
-
----
+**Source:** § 109(8) of Act No. 452/2021 Coll., current wording (verified via Slov-Lex on 1 November 2026, version effective from 18 August 2026).
 
 © 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
-
-[Cookies (SK)](/cookie) · [Privacy](/privacy) · [Terms](/terms) · [Impressum](/impressum-en)
+[Cookies (SK)](/cookie) · [Privacy](/privacy) · [Terms](/terms) · [Disclaimer](/disclaimer) · [Impressum](/impressum-en)

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control — Marian Stancik</title>
-<meta name="description" content="Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.">
+<title>How I Control AI Agent Token Spend (Model-Routing Setup) — Marian Stancik</title>
+<meta name="description" content="The exact model-routing setup behind a 98% lower token bill: task tiers, prompts, and the metrics I watch to keep AI agent spend under control.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://www.marianstancik.dev/blog/posts/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
 <link rel="alternate" hreflang="en" href="https://www.marianstancik.dev/blog/posts/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
@@ -22,14 +22,14 @@
 <meta name="theme-color" content="#08080F">
 
 <!-- Open Graph -->
-<meta property="og:title" content="4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control — Marian Stancik">
-<meta property="og:description" content="Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.">
+<meta property="og:title" content="How I Control AI Agent Token Spend (Model-Routing Setup) — Marian Stancik">
+<meta property="og:description" content="The exact model-routing setup behind a 98% lower token bill: task tiers, prompts, and the metrics I watch to keep AI agent spend under control.">
 <meta property="og:url" content="https://www.marianstancik.dev/blog/posts/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://www.marianstancik.dev/og-image.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control">
+<meta property="og:image:alt" content="How I Control AI Agent Token Spend (Model-Routing Setup)">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="sk_SK">
 <meta property="og:locale:alternate" content="cs_CZ">
@@ -50,23 +50,28 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control",
-      "description": "Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.",
+      "headline": "How I Control AI Agent Token Spend (Model-Routing Setup)",
+      "description": "The exact model-routing setup behind a 98% lower token bill: task tiers, prompts, and the metrics I watch to keep AI agent spend under control.",
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control",
-      "keywords": ["AI Agents", "Token Economics", "DeepSeek", "OpenRouter", "Cost Control"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "AI Agents",
+        "Token Economics",
+        "DeepSeek",
+        "OpenRouter",
+        "Cost Control"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -86,10 +91,23 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control",
+          "name": "How I Control AI Agent Token Spend (Model-Routing Setup)",
           "item": "https://www.marianstancik.dev/blog/posts/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -153,7 +171,8 @@ footer a:hover{color:#CD7F32}
   <span>By Marian Stancik</span>
 </div>
 
-<h1>4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control</h1>
+<h1>How I Control AI Agent Token Spend (Model-Routing Setup)</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-assisted · human-edited · <a href="/disclaimer">Disclaimer</a></p>
 
 <div class="post-content">
 <p>Last quarter I pushed roughly <strong>4 billion tokens</strong> through my AI agents for about <strong>$200</strong>. The same workload on the most expensive frontier models would have landed near <strong>$15,000</strong>. That is not a discount code. It is routing, caching, and actually measuring what each task costs.</p>

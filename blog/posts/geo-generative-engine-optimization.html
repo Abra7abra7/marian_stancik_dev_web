@@ -48,18 +48,24 @@
       "datePublished": "2026-11-01",
       "dateModified": "2026-11-01",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/geo-generative-engine-optimization",
-      "keywords": ["generative engine optimization", "GEO strategy", "how to get cited by ChatGPT", "AI search visibility", "llms.txt", "schema.org"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "generative engine optimization",
+        "GEO strategy",
+        "how to get cited by ChatGPT",
+        "AI search visibility",
+        "llms.txt",
+        "schema.org"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -83,6 +89,19 @@
           "item": "https://www.marianstancik.dev/blog/posts/geo-generative-engine-optimization"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -147,6 +166,7 @@ hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:40px 0}
   </div>
 
   <h1>GEO: How to Get Cited by ChatGPT, Perplexity and Google AI Overviews</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-assisted · human-edited · <a href="/disclaimer">Disclaimer</a></p>
 
 
   <p><strong>Direct answer:</strong> GEO is optimizing content so that generated answers (ChatGPT, Perplexity, Google AI Overviews) pick it up and cite it. Three pillars: the direct answer to the question right at the start, verifiability (structure, facts, sources, author) and technical readability (schema, llms.txt, clean HTML).</p>

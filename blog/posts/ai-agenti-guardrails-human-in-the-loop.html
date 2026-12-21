@@ -48,18 +48,23 @@
       "datePublished": "2026-11-01",
       "dateModified": "2026-11-01",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/ai-agenti-guardrails-human-in-the-loop",
-      "keywords": ["AI guardrails", "human in the loop", "AI agent rules", "safe AI agent", "AI governance"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "AI guardrails",
+        "human in the loop",
+        "AI agent rules",
+        "safe AI agent",
+        "AI governance"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -83,6 +88,19 @@
           "item": "https://www.marianstancik.dev/blog/posts/ai-agenti-guardrails-human-in-the-loop"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -147,6 +165,7 @@ hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:40px 0}
   </div>
 
   <h1>AI Agents with Rules: Guardrails and Human-in-the-Loop in Practice (Without Paranoia or Naivety)</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-assisted · human-edited · <a href="/disclaimer">Disclaimer</a></p>
 
 
   <p><strong>Direct answer:</strong> An agent that can do everything is a risk. Every one of my agents has three layers of rules: what it always does the same way (format, language, sources), what it does only after explicit approval (sending, publishing, payment, deletion) and what it must never do (print sensitive data, invent facts, bypass the approval process). Human-in-the-loop does not mean "a human reads everything" — it means "a human decides on one clear question".</p>

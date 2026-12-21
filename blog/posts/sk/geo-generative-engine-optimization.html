@@ -48,18 +48,25 @@
       "datePublished": "2026-11-01",
       "dateModified": "2026-11-01",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/sk/geo-generative-engine-optimization",
-      "keywords": ["GEO", "generative engine optimization", "viditeľnosť v AI", "ChatGPT citácie", "AI Overviews", "llms.txt", "schema.org"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "GEO",
+        "generative engine optimization",
+        "viditeľnosť v AI",
+        "ChatGPT citácie",
+        "AI Overviews",
+        "llms.txt",
+        "schema.org"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -83,6 +90,19 @@
           "item": "https://www.marianstancik.dev/blog/posts/sk/geo-generative-engine-optimization"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -147,6 +167,7 @@ hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:40px 0}
     </div>
 
   <h1>GEO: Ako sa dostať do odpovedí ChatGPT, Perplexity a Google AI Overviews</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-asistované · upravené človekom · <a href="/disclaimer-sk">Disclaimer</a></p>
 
 
   <p><strong>Priama odpoveď:</strong> GEO je optimalizácia obsahu na to, aby ho generované odpovede (ChatGPT, Perplexity, Google AI Overviews) vybrali a citovali. Tri piliere: priama odpoveď na otázku hneď na začiatku, overiteľnosť (štruktúra, fakty, zdroje, autor) a technická čitateľnosť (schema, llms.txt, čistý HTML).</p>

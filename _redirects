@@ -44,6 +44,13 @@
 /de/expertise /de/ 301
 /pl/expertise /pl/ 301
 
+# --- Soft-404 fix: /{lang}/blog/posts/<slug> served the homepage; redirect to the canonical post ---
+/en/blog/posts/:slug /blog/posts/:slug 301
+/sk/blog/posts/:slug /blog/posts/sk/:slug 301
+/cs/blog/posts/:slug /blog/posts/cs/:slug 301
+/de/blog/posts/:slug /blog/posts/de/:slug 301
+/pl/blog/posts/:slug /blog/posts/pl/:slug 301
+
 # --- Existing rules ---
 /posts/:slug /blog/posts/:slug 301
 /posts/:slug.html /blog/posts/:slug 301

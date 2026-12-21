@@ -53,18 +53,22 @@
       "datePublished": "2026-09-08",
       "dateModified": "2026-09-08",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/2026-09-08-autonomous-multi-agent-systems-on-european-cloud",
-      "keywords": ["Autonomous Agents", "Cloud", "Security", "EU AI Act"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "Autonomous Agents",
+        "Cloud",
+        "Security",
+        "EU AI Act"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -88,6 +92,19 @@
           "item": "https://www.marianstancik.dev/blog/posts/2026-09-08-autonomous-multi-agent-systems-on-european-cloud"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -154,6 +171,7 @@ footer a:hover{color:#CD7F32}
 </div>
 
 <h1>Autonomous Multi-Agent Systems on European Cloud</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-assisted · human-edited · <a href="/disclaimer">Disclaimer</a></p>
 
 <div class="post-content">
 <p>Deploying autonomous AI agents requires dedicated, reliable European cloud infrastructure to ensure compliance with GDPR, NIS2, and the EU AI Act while maintaining sub-second latency for real-time tool orchestration.</p><h2>1. Infrastructure & Sovereignty</h2><p>Running agents on dedicated European VPS servers provides deterministic execution, isolated memory spaces, and persistent local storage without vendor lock-in.</p>

@@ -370,5 +370,8 @@ translations["en"] = {
  "heroEyebrow": "Practical AI Agents · No Hype",
  "heroPortraitLocation": "Marian Stancik · AI Agents",
  "heroPortraitStatus": "Building with Hermes Agent & OpenBot",
- "mixTitle": "OpenRouter 12-month model routing (113K requests)"
+ "mixTitle": "OpenRouter 12-month model routing (113K requests)",
+ "aiContentLabel": "AI-assisted · human-edited · <a href=\"/disclaimer\">Disclaimer</a>",
+ "blogJsonLdName": "Blog — AI Agents, Token Economics & EU AI Act",
+ "blogJsonLdDesc": "Practical notes on autonomous AI agents (Hermes Agent, OpenBot), real token economics, guardrails, and EU AI Act & GDPR reflections."
 };

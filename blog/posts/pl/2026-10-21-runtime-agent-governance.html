@@ -48,18 +48,26 @@
       "datePublished": "2026-10-21",
       "dateModified": "2026-10-21",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/2026-10-21-runtime-agent-governance",
-      "keywords": ["AI Governance", "Runtime Governance", "ServiceNow", "AI Passport", "MCP", "Autonomous Agents", "AI Safety", "Hermes Agent"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "AI Governance",
+        "Runtime Governance",
+        "ServiceNow",
+        "AI Passport",
+        "MCP",
+        "Autonomous Agents",
+        "AI Safety",
+        "Hermes Agent"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -83,6 +91,19 @@
           "item": "https://www.marianstancik.dev/blog/posts/2026-10-21-runtime-agent-governance"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -144,6 +165,7 @@ hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:40px 0}
   </div>
 
   <h1>Zarządzanie czasem wykonania agentów AI: Dlaczego każdy agent produkcyjny potrzebuje paszportu</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">Wspierane przez AI · edytowane przez człowieka · <a href="/disclaimer">Disclaimer</a></p>
 
   <p>On October 14, 2026, <strong>Netzilo AI Edge</strong> shipped Drift Control — System One models that verify at runtime whether an agent is still doing the job it was built for. On October 15, <strong>ServiceNow AI Passport</strong> launched — cryptographically signed credentials that agents carry into every tool call, enforced by a Super Intelligence Control Tower. In the same week, <strong>RSA Agent ID</strong> hit the market — treating AI agents as named identities with risk tiers, access reviews, and lifecycle automation.</p>
 

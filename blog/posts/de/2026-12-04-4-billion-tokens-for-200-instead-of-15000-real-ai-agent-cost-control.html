@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Kostenkontrolle für KI-Agenten — Marian Stancik</title>
+<title>Wie ich die Token-Kosten meines KI-Agenten steuere (Model-Routing-Setup) — Marian Stancik</title>
 <meta name="description" content="Das Routing routinemäßiger Agentenarbeit zu DeepSeek über OpenRouter hat meine Token-Rechnung um rund 98 % gesenkt. Hier ist die Aufschlüsselung, die echten Zahlen und wo es an seine Grenzen stößt.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://www.marianstancik.dev/blog/posts/de/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
@@ -22,14 +22,14 @@
 <meta name="theme-color" content="#08080F">
 
 <!-- Open Graph -->
-<meta property="og:title" content="4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Kostenkontrolle für KI-Agenten — Marian Stancik">
+<meta property="og:title" content="Wie ich die Token-Kosten meines KI-Agenten steuere (Model-Routing-Setup) — Marian Stancik">
 <meta property="og:description" content="Das Routing routinemäßiger Agentenarbeit zu DeepSeek über OpenRouter hat meine Token-Rechnung um rund 98 % gesenkt. Hier ist die Aufschlüsselung, die echten Zahlen und wo es an seine Grenzen stößt.">
 <meta property="og:url" content="https://www.marianstancik.dev/blog/posts/de/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://www.marianstancik.dev/og-image.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Kostenkontrolle für KI-Agenten">
+<meta property="og:image:alt" content="Wie ich die Token-Kosten meines KI-Agenten steuere (Model-Routing-Setup)">
 <meta property="og:locale" content="de_DE">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="sk_SK">
@@ -50,23 +50,28 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Kostenkontrolle für KI-Agenten",
+      "headline": "Wie ich die Token-Kosten meines KI-Agenten steuere (Model-Routing-Setup)",
       "description": "Das Routing routinemäßiger Agentenarbeit zu DeepSeek über OpenRouter hat meine Token-Rechnung um rund 98 % gesenkt. Hier ist die Aufschlüsselung, die echten Zahlen und wo es an seine Grenzen stößt.",
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/de/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control",
-      "keywords": ["AI Agents", "Token Economics", "DeepSeek", "OpenRouter", "Cost Control"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "AI Agents",
+        "Token Economics",
+        "DeepSeek",
+        "OpenRouter",
+        "Cost Control"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -86,10 +91,23 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Kostenkontrolle für KI-Agenten",
+          "name": "Wie ich die Token-Kosten meines KI-Agenten steuere (Model-Routing-Setup)",
           "item": "https://www.marianstancik.dev/blog/posts/de/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -153,7 +171,8 @@ footer a:hover{color:#CD7F32}
   <span>Von Marian Stancik</span>
 </div>
 
-<h1>4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Kostenkontrolle für KI-Agenten</h1>
+<h1>Wie ich die Token-Kosten meines KI-Agenten steuere (Model-Routing-Setup)</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">KI-unterstützt · menschlich bearbeitet · <a href="/disclaimer">Disclaimer</a></p>
 
 <div class="post-content">
 <p>Im letzten Quartal habe ich rund <strong>4 Milliarden Tokens</strong> durch meine KI-Agenten geschickt – für etwa <strong>200 $</strong>. Dieselbe Arbeitslast auf den teuersten Frontier-Modellen wäre bei nahezu <strong>15,000 $</strong> gelandet. Das ist kein Rabattcode. Es ist Routing, Caching und tatsächliches Messen, was jede Aufgabe kostet.</p>

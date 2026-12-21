@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>4 miliardy tokenů za $200 místo $15,000: Skutečná kontrola nákladů AI agenta — Marian Stancik</title>
+<title>Jak řídím výdaje na tokeny AI agenta (nastavení model routingu) — Marian Stancik</title>
 <meta name="description" content="Směrování rutinní práce agentů do DeepSeek přes OpenRouter mi snížilo účet za tokeny zhruba o 98 %. Zde je rozpis, skutečná čísla a místa, kde to selhává.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="https://www.marianstancik.dev/blog/posts/cs/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
@@ -22,14 +22,14 @@
 <meta name="theme-color" content="#08080F">
 
 <!-- Open Graph -->
-<meta property="og:title" content="4 miliardy tokenů za $200 místo $15,000: Skutečná kontrola nákladů AI agenta — Marian Stancik">
+<meta property="og:title" content="Jak řídím výdaje na tokeny AI agenta (nastavení model routingu) — Marian Stancik">
 <meta property="og:description" content="Směrování rutinní práce agentů do DeepSeek přes OpenRouter mi snížilo účet za tokeny zhruba o 98 %. Zde je rozpis, skutečná čísla a místa, kde to selhává.">
 <meta property="og:url" content="https://www.marianstancik.dev/blog/posts/cs/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://www.marianstancik.dev/og-image.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="4 miliardy tokenů za $200 místo $15,000: Skutečná kontrola nákladů AI agenta">
+<meta property="og:image:alt" content="Jak řídím výdaje na tokeny AI agenta (nastavení model routingu)">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="sk_SK">
@@ -50,23 +50,28 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "4 miliardy tokenů za $200 místo $15,000: Skutečná kontrola nákladů AI agenta",
+      "headline": "Jak řídím výdaje na tokeny AI agenta (nastavení model routingu)",
       "description": "Směrování rutinní práce agentů do DeepSeek přes OpenRouter mi snížilo účet za tokeny zhruba o 98 %. Zde je rozpis, skutečná čísla a místa, kde to selhává.",
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/cs/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control",
-      "keywords": ["AI Agents", "Token Economics", "DeepSeek", "OpenRouter", "Cost Control"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "AI Agents",
+        "Token Economics",
+        "DeepSeek",
+        "OpenRouter",
+        "Cost Control"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -86,10 +91,23 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "4 miliardy tokenů za $200 místo $15,000: Skutečná kontrola nákladů AI agenta",
+          "name": "Jak řídím výdaje na tokeny AI agenta (nastavení model routingu)",
           "item": "https://www.marianstancik.dev/blog/posts/cs/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -153,7 +171,8 @@ footer a:hover{color:#CD7F32}
   <span>Marian Stancik</span>
 </div>
 
-<h1>4 miliardy tokenů za $200 místo $15,000: Skutečná kontrola nákladů AI agenta</h1>
+<h1>Jak řídím výdaje na tokeny AI agenta (nastavení model routingu)</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">Vytvořeno s asistencí AI · upraveno člověkem · <a href="/disclaimer">Disclaimer</a></p>
 
 <div class="post-content">
 <p>Minulé čtvrtletí jsem protlačil přibližně <strong>4 miliardy tokenů</strong> přes své AI agenty za přibližně <strong>$200</strong>. Stejná zátěž na nejdražších frontier modelech by se vyšplhala k přibližně <strong>$15,000</strong>. To není slevový kód. Je to směrování, cachování a skutečné měření toho, co každý úkol stojí.</p>

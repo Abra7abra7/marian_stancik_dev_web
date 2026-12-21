@@ -51,18 +51,22 @@
       "datePublished": "2026-09-08",
       "dateModified": "2026-09-08",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/sk/2026-09-08-autonomous-multi-agent-systems-on-european-cloud",
-      "keywords": ["Autonomous Agents", "Cloud", "Security", "EU AI Act"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "Autonomous Agents",
+        "Cloud",
+        "Security",
+        "EU AI Act"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -86,6 +90,19 @@
           "item": "https://www.marianstancik.dev/blog/posts/sk/2026-09-08-autonomous-multi-agent-systems-on-european-cloud"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -153,6 +170,7 @@ footer a:hover{color:#CD7F32}
 </div>
 
 <h1>Autonómne multi-agentné systémy na európskom cloude</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-asistované · upravené človekom · <a href="/disclaimer-sk">Disclaimer</a></p>
 
 <div class="post-content">
 <p>Nasadenie autonómnych AI agentov vyžaduje dedikovanú a spoľahlivú európsku cloudovú infraštruktúru, ktorá zabezpečuje súlad s GDPR, NIS2 a EU AI Act, pričom udržiava minimálnu latenciu pri volaní externých nástrojov a MCP serverov.</p><h2>1. Infraštruktúra a dátová suverenita</h2><p>Prevádzka agentov na dedikovaných európskych VPS serveroch prináša deterministické vykonávanie, izolované pamäťové vrstvy a lokálnu perzistenciu bez vendor lock-in.</p>

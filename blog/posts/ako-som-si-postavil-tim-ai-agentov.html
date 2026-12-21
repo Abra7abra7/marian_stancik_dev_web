@@ -48,18 +48,24 @@
       "datePublished": "2026-11-01",
       "dateModified": "2026-11-01",
       "author": {
-        "@type": "Person",
-        "name": "Marian Stancik",
-        "url": "https://www.marianstancik.dev"
+        "@id": "https://www.marianstancik.dev/#person"
       },
       "publisher": {
-        "@type": "Person",
-        "name": "Marian Stancik"
+        "@id": "https://www.marianstancik.dev/#organization"
       },
       "mainEntityOfPage": "https://www.marianstancik.dev/blog/posts/ako-som-si-postavil-tim-ai-agentov",
-      "keywords": ["AI agent team", "multi-agent system", "AI agent orchestration", "specialized AI agents", "Chief of Staff AI", "Hermes Agent"],
-      "isBasedOn": "https://schema.org/AIGeneratedContent",
-      "creativeWorkStatus": "AIGenerated"
+      "keywords": [
+        "AI agent team",
+        "multi-agent system",
+        "AI agent orchestration",
+        "specialized AI agents",
+        "Chief of Staff AI",
+        "Hermes Agent"
+      ],
+      "creativeWorkStatus": {
+        "@type": "DefinedTerm",
+        "name": "AI-generated, human-edited"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -83,6 +89,19 @@
           "item": "https://www.marianstancik.dev/blog/posts/ako-som-si-postavil-tim-ai-agentov"
         }
       ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp"
     }
   ]
 }
@@ -148,6 +167,7 @@ hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:40px 0}
   </div>
 
   <h1>How I Built My Team of 14 Specialized AI Agents (and Why One Universal Assistant Was Not Enough)</h1>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-assisted · human-edited · <a href="/disclaimer">Disclaimer</a></p>
 
 
   <p><strong>Direct answer:</strong> One universal AI assistant handles tasks, but not work. I do not run one prompt — I run a team of 14 specialized agents with clearly divided roles: research, legal, finance, calendar, writing — and above them an orchestrator (Chief of Staff) who splits the work, quality-controls it and merges it into one answer. This article breaks down how the team is set up and the three rules that hold it together.</p>

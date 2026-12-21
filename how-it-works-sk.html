@@ -31,11 +31,45 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "AboutPage",
-  "name": "How it works — the story of a 14-agent AI team",
-  "url": "https://www.marianstancik.dev/how-it-works",
-  "about": {"@id": "https://www.marianstancik.dev/#person"},
-  "publisher": {"@id": "https://www.marianstancik.dev/#organization"}
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.marianstancik.dev/#organization",
+      "name": "Marian Stancik — AI Agent Builder",
+      "legalName": "Marián Stančík",
+      "url": "https://www.marianstancik.dev",
+      "logo": "https://www.marianstancik.dev/og-image.webp",
+      "image": "https://www.marianstancik.dev/og-image.webp",
+      "founder": {"@id": "https://www.marianstancik.dev/#person"},
+      "areaServed": "EU",
+      "knowsAbout": ["AI Agents", "Hermes Agent", "OpenBot", "OpenRouter", "DeepSeek", "EU AI Act"],
+      "sameAs": [
+        "https://x.com/marian_s_ai",
+        "https://www.youtube.com/@marian_ai",
+        "https://github.com/Abra7abra7",
+        "https://www.linkedin.com/in/marian-stancik-924b41298/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "marianstancik@agentmail.to",
+        "availableLanguage": ["en", "sk", "cs", "de", "pl"]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.marianstancik.dev/#person",
+      "name": "Marian Stancik",
+      "url": "https://www.marianstancik.dev"
+    },
+    {
+      "@type": "AboutPage",
+      "name": "How it works — the story of a 14-agent AI team",
+      "url": "https://www.marianstancik.dev/how-it-works",
+      "about": {"@id": "https://www.marianstancik.dev/#person"},
+      "publisher": {"@id": "https://www.marianstancik.dev/#organization"}
+    }
+  ]
 }
 </script>
 <script defer src="/js/posthog.min.js?v=consent2"></script>
