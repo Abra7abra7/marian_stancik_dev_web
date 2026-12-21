@@ -22,6 +22,8 @@ Autor Marian Stancik
 
 ### Tvoj AI agent potrebuje zamestnanecké ID: Prečo je governančný model SK Telecomu chýbajúcou vrstvou produkčných agentov
 
+AI-asistované · upravené človekom · Disclaimer
+
   
 
 26. októbra 2026 zverejnil SK Telecom svoju prvú správu o AI Governance. Skrytá vo firemnom PDF bola informácia, ktorá by mala komunitu agentic AI prinútiť zbystriť pozornosť: operátor oznámil, že prideľuje zamestnanecké ID čísla svojim interným AI agentom.

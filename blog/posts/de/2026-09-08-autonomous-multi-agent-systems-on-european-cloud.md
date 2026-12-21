@@ -15,6 +15,8 @@ By Marian Stancik
 
 ### Autonome Multi-Agenten-Systeme auf europäischer Cloud
 
+KI-unterstützt · menschlich bearbeitet · Disclaimer
+
 Die Bereitstellung autonomer KI-Agenten erfordert eine dedizierte europäische Cloud-Infrastruktur, um die Einhaltung der DSGVO, NIS2 und des EU AI Acts bei minimaler Latenz sicherzustellen.
 
 ### 1. Infrastruktur und Datensouveränität

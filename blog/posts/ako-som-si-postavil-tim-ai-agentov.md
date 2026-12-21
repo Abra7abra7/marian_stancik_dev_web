@@ -22,6 +22,8 @@ By Marian Stancik
 
 ### How I Built My Team of 14 Specialized AI Agents (and Why One Universal Assistant Was Not Enough)
 
+AI-assisted · human-edited · Disclaimer
+
   
 
 Direct answer: One universal AI assistant handles tasks, but not work. I do not run one prompt — I run a team of 14 specialized agents with clearly divided roles: research, legal, finance, calendar, writing — and above them an orchestrator (Chief of Staff) who splits the work, quality-controls it and merges it into one answer. This article breaks down how the team is set up and the three rules that hold it together.

@@ -20,6 +20,8 @@ October 21, 2026
 
 ### Zarządzanie czasem wykonania agentów AI: Dlaczego każdy agent produkcyjny potrzebuje paszportu
 
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
+
   
 
 On October 14, 2026, Netzilo AI Edge shipped Drift Control — System One models that verify at runtime whether an agent is still doing the job it was built for. On October 15, ServiceNow AI Passport launched — cryptographically signed credentials that agents carry into every tool call, enforced by a Super Intelligence Control Tower. In the same week, RSA Agent ID hit the market — treating AI agents as named identities with risk tiers, access reviews, and lifecycle automation.

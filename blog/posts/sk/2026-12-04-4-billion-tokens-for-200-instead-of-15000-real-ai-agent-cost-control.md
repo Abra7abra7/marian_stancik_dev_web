@@ -1,4 +1,4 @@
-# 4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako šetriť na agentoch
+# Ako kontrolujem výdavky na tokeny AI agenta (nastavenie model routingu)
 
 > **Published:** 2026-12-04  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min čítania
   Marian Stancik
 
-### 4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako šetriť na agentoch
+### Ako kontrolujem výdavky na tokeny AI agenta (nastavenie model routingu)
+
+AI-asistované · upravené človekom · Disclaimer
 
 Za posledný kvartál prešlo mojimi AI agentmi približne 4 miliardy tokenov a stálo ma to okolo 200 USD. Rovnaká práca na najdrahších frontier modeloch by vyšla na 15 000 USD. Nie je to zľavový kupón. Je to routing, cache a meranie toho, čo ktorá úloha naozaj stojí.
 

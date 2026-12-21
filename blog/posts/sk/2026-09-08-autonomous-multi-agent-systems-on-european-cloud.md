@@ -15,6 +15,8 @@ Autor Marian Stancik
 
 ### Autonómne multi-agentné systémy na európskom cloude
 
+AI-asistované · upravené človekom · Disclaimer
+
 Nasadenie autonómnych AI agentov vyžaduje dedikovanú a spoľahlivú európsku cloudovú infraštruktúru, ktorá zabezpečuje súlad s GDPR, NIS2 a EU AI Act, pričom udržiava minimálnu latenciu pri volaní externých nástrojov a MCP serverov.
 
 ### 1. Infraštruktúra a dátová suverenita

@@ -16,6 +16,8 @@ Autor Marian Stancik
 
 ### Optimalizácia výkonu webu: Ako som znížil veľkosť stránok o 61 % AI-generované
 
+AI-asistované · upravené človekom · Disclaimer
+
 Ešte včera bolo skóre Lighthouse priemerné. Každá stránka prenášala 86 KB inline kódu. Po jednom popoludní systematickej optimalizácie — externalizácii CSS a JS, prechode na WebP, neblokujúcej WebGL architektúre a preconnect hlavičkách — veľkosť stránok klesla na 13–34 KB a skóre dosiahlo 100. Tu je presný návod, ako som to spravil pre marianstancik.dev.
 
 ### Predtým: Problém s inline monolitom

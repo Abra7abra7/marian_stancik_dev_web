@@ -19,6 +19,8 @@ Autor Marian Stancik
 
 ### Cisco AgenticOps Report: 51% enterprisek už beží na autonómnych AI agentoch v produkcii
 
+AI-asistované · upravené človekom · Disclaimer
+
 23. septembra 2026 Cisco publikovalo The Impact of Agentic AI on Network Operations — výskumný report s headline číslom ktoré stopovalo môj scroll: 51% enterprisek už beží agentic AI systemy ktoré agujú v produkcii dnes. Nie v sandboxe, nie v pilote, nie "evaluujeme technologiu." V produkcii. Agujú na infraštruktúre.
 
 Toto je dáta point ktorý hľadal od mája 2026, keď postavil prvý autonómny cron job do produkcie. Otázka nikdy nebola "či enterprise adoptujú autonómne agenty?" — bola "ako rýchlo a ktorá architektúra prežije tranzičiu?" Cisco výskum odpovedá na prvú časť decisívne a dava silné signály na druhú.

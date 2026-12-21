@@ -1,4 +1,4 @@
-# 4 miliardy tokenów za 200 USD zamiast 15 000 USD: rzeczywista kontrola kosztów agenta AI
+# Barierki budżetowe agenta: tanie zadania kieruj tanio, drogie trzymaj drogo
 
 > **Published:** 2026-11-30  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min czytania
   Marian Stancik
 
-### 4 miliardy tokenów za 200 USD zamiast 15 000 USD: rzeczywista kontrola kosztów agenta AI
+### Barierki budżetowe agenta: tanie zadania kieruj tanio, drogie trzymaj drogo
+
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
 
 W zeszłym miesiącu moi agenci przetworzyli około 4 miliardów tokenów. Rachunek OpenRouter wyniósł około $200. Ten sam wolumen na najdroższych modelach frontier kosztowałby gdzieś w okolicach $15,000. Te same zadania, ten sam użyteczny wynik — różnica około 98%, która wynika z routingu, a nie z sekretnego promptu.
 

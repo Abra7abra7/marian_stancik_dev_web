@@ -1,5 +1,53 @@
 [
   {
+    "slug": "2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "date": "2026-12-21",
+    "tags": [
+      "Hermes Agent",
+      "OpenBot",
+      "Open Source",
+      "AI Agents",
+      "Orchestration"
+    ],
+    "langs": [
+      "en",
+      "sk",
+      "cs",
+      "de",
+      "pl"
+    ],
+    "url": "blog/posts/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "blogUrl": "posts/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "displayDate": "December 21, 2026",
+    "title": "Hermes Agent and OpenBot: Why I Left Closed Bots for Open Source",
+    "excerpt": "A practical comparison of closed vs open-source agent frameworks after 12 months: 11.5B tokens for $416, 86% cache hits, and no vendor holding my workflows.",
+    "readTime": "6 min read",
+    "urlSk": "blog/posts/sk/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "blogUrlSk": "posts/sk/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "displayDateSk": "21. december 2026",
+    "titleSk": "Hermes Agent a OpenBot: prečo som vymenil uzavreté boty za open source",
+    "excerptSk": "Reálne porovnanie uzavretých a open-source agentov po 12 mesiacoch: 11,5 miliardy tokenov za 416 dolárov, 86 % cache hit a kontrola nad vlastnými dátami.",
+    "readTimeSk": "6 min čítania",
+    "urlCs": "blog/posts/cs/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "blogUrlCs": "posts/cs/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "displayDateCs": "21. prosince 2026",
+    "titleCs": "Hermes Agent a OpenBot: Proč jsem opustil uzavřené boty a přešel k open source",
+    "excerptCs": "Praktické srovnání uzavřených a open-source frameworků pro agenty po 12 měsících: 11,5 mld. tokenů za 416 USD, 86% cache hitů a žádný dodavatel, který by mi držel pracovní postupy.",
+    "readTimeCs": "6 min čtení",
+    "urlDe": "blog/posts/de/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "blogUrlDe": "posts/de/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "displayDateDe": "21. Dezember 2026",
+    "titleDe": "Hermes Agent und OpenBot: Warum ich geschlossene Bots zugunsten von Open Source verlassen habe",
+    "excerptDe": "Ein praktischer Vergleich von geschlossenen vs. Open-Source-Agent-Frameworks nach 12 Monaten: 11.5B Tokens für $416, 86% Cache-Hits und kein Anbieter, der meine Workflows kontrolliert.",
+    "readTimeDe": "6 Min. Lesezeit",
+    "urlPl": "blog/posts/pl/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "blogUrlPl": "posts/pl/2026-12-21-hermes-agent-and-openbot-why-i-left-closed-bots-for-open-source",
+    "displayDatePl": "21 grudnia 2026",
+    "titlePl": "Hermes Agent i OpenBot: dlaczego porzuciłem zamknięte boty na rzecz open source",
+    "excerptPl": "Praktyczne porównanie zamkniętych i otwartoźródłowych frameworków agentowych po 12 miesiącach: 11.5B tokenów za $416, 86% trafień w cache i żaden dostawca nie trzyma moich workflow.",
+    "readTimePl": "6 min czytania"
+  },
+  {
     "slug": "2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents",
     "date": "2026-12-11",
     "tags": [

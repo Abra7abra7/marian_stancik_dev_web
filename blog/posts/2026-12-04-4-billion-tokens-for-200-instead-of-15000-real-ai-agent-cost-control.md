@@ -1,8 +1,8 @@
-# 4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control
+# How I Control AI Agent Token Spend (Model-Routing Setup)
 
 > **Published:** 2026-12-04  
 > **Author:** Marian Stancik  
-> **Summary:** Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.
+> **Summary:** The exact model-routing setup behind a 98% lower token bill: task tiers, prompts, and the metrics I watch to keep AI agent spend under control.
 
 ---
 
@@ -11,7 +11,9 @@ December 04, 2026
   6 min read
   By Marian Stancik
 
-### 4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control
+### How I Control AI Agent Token Spend (Model-Routing Setup)
+
+AI-assisted · human-edited · Disclaimer
 
 Last quarter I pushed roughly 4 billion tokens through my AI agents for about $200. The same workload on the most expensive frontier models would have landed near $15,000. That is not a discount code. It is routing, caching, and actually measuring what each task costs.
 

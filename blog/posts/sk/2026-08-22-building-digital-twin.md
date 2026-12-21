@@ -10,6 +10,8 @@ AI Agenti & Autonómia
 
 ### Stavba digitálneho dvojčaťa, ktoré publikuje 9× denne AI-generované
 
+AI-asistované · upravené človekom · Disclaimer
+
 Autor Marian Stancik
 ·
 22. august 2026

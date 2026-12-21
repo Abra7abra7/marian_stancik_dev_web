@@ -1,4 +1,4 @@
-# 4 miliardy tokenů za 200 USD místo 15 000 USD: Skutečné úspory u AI agentů
+# Kolik skutečně stojí 4 miliardy tokenů napříč dvěma úrovněmi modelů
 
 > **Published:** 2026-11-26  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min čtení
   Marian Stancik
 
-### 4 miliardy tokenů za 200 USD místo 15 000 USD: Skutečné úspory u AI agentů
+### Kolik skutečně stojí 4 miliardy tokenů napříč dvěma úrovněmi modelů
+
+Vytvořeno s asistencí AI · upraveno člověkem · Disclaimer
 
 V loňském roce moji agenti zpracovali přibližně 4 miliardy tokenů. Účet byl asi 200 USD. Stejná zátěž na špičkovém frontier modelu by se vyšplhala někam k 15,000 USD. Není to žádný chytrý hack — je to jedno rozhodnutí o směrování, učiněné jednou a poté dvanáct měsíců měřené.
 

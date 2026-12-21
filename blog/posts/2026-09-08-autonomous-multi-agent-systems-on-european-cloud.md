@@ -15,6 +15,8 @@ By Marian Stancik
 
 ### Autonomous Multi-Agent Systems on European Cloud
 
+AI-assisted · human-edited · Disclaimer
+
 Deploying autonomous AI agents requires dedicated, reliable European cloud infrastructure to ensure compliance with GDPR, NIS2, and the EU AI Act while maintaining sub-second latency for real-time tool orchestration.
 
 ### 1. Infrastructure & Sovereignty

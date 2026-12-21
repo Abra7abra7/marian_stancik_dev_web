@@ -17,6 +17,8 @@ Autor Marian Stancik
 
 ### 10 000 agentov, 88 hodín, problém za 1 milión dolárov: Čo znamená prielom Navier-Stokes pre multi-agentnú architektúru
 
+AI-asistované · upravené človekom · Disclaimer
+
 8. septembra 2026 OpenAI oznámilo, že roj približne 10 000 autonómnych agentov, bežiacich na internom reasoning modeli, vytvoril kľúčové dôkazové myšlienky na vyvrátenie Navier-Stokes existencie a hladkosti konjektúry — jedného zo siedmich Milléniových problémov Clay Mathematics Institute, ktorý ostal nevyriešený od roku 1934 a nesie odmenu 1 milión dolárov.
 
 Agenti dokončili úlohu za 88 hodín, vymenili si 2,7 milióna správ a spotrebovali približne 130 miliárd výstupných tokenov. Záverečný dôkaz formalizoval v Lean GPT-6 Astra za ďalších 17 hodín. Pre kontext: tento problém stál 92 rokov. Bol považovaný za jeden z najťažších v celej matematike, vedľa Riemannovej hypotézy a P vs NP.

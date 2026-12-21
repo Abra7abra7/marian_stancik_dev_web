@@ -1,4 +1,4 @@
-# 4 miliardy tokenů za 200 $ místo 15 000 $: Skutečné úspory u AI agentů
+# Náklady na tokeny AI agenta: 4 mld tokenů za 200 $ místo 15 000 $
 
 > **Published:** 2026-12-11  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min čtení
   Marian Stancik
 
-### 4 miliardy tokenů za 200 $ místo 15 000 $: Skutečné úspory u AI agentů
+### Náklady na tokeny AI agenta: 4 mld tokenů za 200 $ místo 15 000 $
+
+Vytvořeno s asistencí AI · upraveno člověkem · Disclaimer
 
 Čtyři miliardy tokenů přes DeepSeek na OpenRouter mě stály přibližně 200 USD. Stejný objem na nejdražších frontier modelech se vyšplhá téměř na 15 000 USD. Stejné úkoly, stejná kvalita výstupu u rutinní většiny práce — jediné, co se změnilo, bylo, kam požadavky směřovaly.
 

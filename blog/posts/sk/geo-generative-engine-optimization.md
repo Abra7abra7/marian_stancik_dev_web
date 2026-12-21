@@ -21,6 +21,8 @@ Autor Marian Stancik
 
 ### GEO: Ako sa dostať do odpovedí ChatGPT, Perplexity a Google AI Overviews
 
+AI-asistované · upravené človekom · Disclaimer
+
   
 
 Priama odpoveď: GEO je optimalizácia obsahu na to, aby ho generované odpovede (ChatGPT, Perplexity, Google AI Overviews) vybrali a citovali. Tri piliere: priama odpoveď na otázku hneď na začiatku, overiteľnosť (štruktúra, fakty, zdroje, autor) a technická čitateľnosť (schema, llms.txt, čistý HTML).

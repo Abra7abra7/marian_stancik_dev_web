@@ -1,4 +1,4 @@
-# 4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Kostenkontrolle für KI-Agenten
+# Wie ich die Token-Kosten meines KI-Agenten steuere (Model-Routing-Setup)
 
 > **Published:** 2026-12-04  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 Min. Lesezeit
   Von Marian Stancik
 
-### 4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Kostenkontrolle für KI-Agenten
+### Wie ich die Token-Kosten meines KI-Agenten steuere (Model-Routing-Setup)
+
+KI-unterstützt · menschlich bearbeitet · Disclaimer
 
 Im letzten Quartal habe ich rund 4 Milliarden Tokens durch meine KI-Agenten geschickt – für etwa 200 $. Dieselbe Arbeitslast auf den teuersten Frontier-Modellen wäre bei nahezu 15,000 $ gelandet. Das ist kein Rabattcode. Es ist Routing, Caching und tatsächliches Messen, was jede Aufgabe kostet.
 

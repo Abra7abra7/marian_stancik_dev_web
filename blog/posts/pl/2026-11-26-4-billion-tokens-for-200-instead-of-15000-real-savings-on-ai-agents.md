@@ -1,4 +1,4 @@
-# 4 miliardy tokenów za 200 dolarów zamiast 15 000 dolarów: realne oszczędności na agentach AI
+# Ile naprawdę kosztują 4 miliardy tokenów w dwóch tierach modeli
 
 > **Published:** 2026-11-26  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min czytania
   Marian Stancik
 
-### 4 miliardy tokenów za 200 dolarów zamiast 15 000 dolarów: realne oszczędności na agentach AI
+### Ile naprawdę kosztują 4 miliardy tokenów w dwóch tierach modeli
+
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
 
 W zeszłym roku moje agenty przetworzyły około 4 miliardów tokenów. Rachunek wyniósł około 200 USD. To samo obciążenie na modelu frontier najwyższej klasy wyniosłoby gdzieś około 15,000 USD. To nie jest sprytny hack — to jedna decyzja o routingu, podjęta raz, a potem mierzona przez dwanaście miesięcy.
 

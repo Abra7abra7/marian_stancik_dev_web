@@ -21,6 +21,8 @@ By Marian Stancik
 
 ### GEO: How to Get Cited by ChatGPT, Perplexity and Google AI Overviews
 
+AI-assisted · human-edited · Disclaimer
+
   
 
 Direct answer: GEO is optimizing content so that generated answers (ChatGPT, Perplexity, Google AI Overviews) pick it up and cite it. Three pillars: the direct answer to the question right at the start, verifiability (structure, facts, sources, author) and technical readability (schema, llms.txt, clean HTML).

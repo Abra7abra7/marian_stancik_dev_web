@@ -16,6 +16,8 @@ By Marian Stancik
 
 ### Web-Performance-Optimierung: Wie ich die Seitengröße um 61 % reduzierte
 
+KI-unterstützt · menschlich bearbeitet · Disclaimer
+
 Yesterday my Lighthouse score was mediocre. Pages were 86KB of inline everything. After one afternoon of systematic optimization — externalizing CSS and JS, WebP conversion, preconnect hints — every page dropped to 13-34KB. Here's exactly how I did it for marianstancik.dev.
 
 ### Before: The Inline Spaghetti Problem

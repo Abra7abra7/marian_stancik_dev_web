@@ -1,4 +1,4 @@
-# 4 miliardy tokenov za 200 USD namiesto 15 000: ako reálne šetriť na agentoch
+# Rutinnú prácu agenta smerujem na DeepSeek: 98 % úspora
 
 > **Published:** 2026-12-07  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min čítania
   Marian Stancik
 
-### 4 miliardy tokenov za 200 USD namiesto 15 000: ako reálne šetriť na agentoch
+### Rutinnú prácu agenta smerujem na DeepSeek: 98 % úspora
+
+AI-asistované · upravené človekom · Disclaimer
 
 Štyri miliardy tokenov ma na DeepSeeku cez OpenRouter stáli približne 200 USD. Na najdrahších frontier modeloch by tých istých štyri miliardy tokenov vyšli okolo 15 000 USD. Rovnaké úlohy, rovnaký výsledok pri rutine — zhruba 98% rozdiel na faktúre.
 

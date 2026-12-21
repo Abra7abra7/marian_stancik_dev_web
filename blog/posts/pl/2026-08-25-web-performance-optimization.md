@@ -16,6 +16,8 @@ By Marian Stancik
 
 ### Optymalizacja wydajności strony: Jak zmniejszyłem rozmiar o 61%
 
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
+
 Yesterday my Lighthouse score was mediocre. Pages were 86KB of inline everything. After one afternoon of systematic optimization — externalizing CSS and JS, WebP conversion, preconnect hints — every page dropped to 13-34KB. Here's exactly how I did it for marianstancik.dev.
 
 ### Before: The Inline Spaghetti Problem

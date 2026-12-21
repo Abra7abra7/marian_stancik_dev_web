@@ -10,6 +10,8 @@ AI Agents & Autonomy
 
 ### Budowa cyfrowego bliźniaka publikującego 9 razy dziennie
 
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
+
 By Marian Stancik
 ·
 August 22, 2026

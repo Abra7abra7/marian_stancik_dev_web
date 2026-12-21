@@ -22,6 +22,8 @@ Autor Marian Stancik
 
 ### Runtime Governance pre AI agentov: Prečo každý produkčný agent potrebuje pas
 
+AI-asistované · upravené človekom · Disclaimer
+
   
 
 14. októbra 2026 Netzilo AI Edge spustil Drift Control — System One modely, ktoré v runtime overujú, či agent ešte vykonáva prácu, na ktorú bol postavený. 15. októbra ServiceNow AI Passport prišiel na trh — kryptograficky podpísané credentials, ktoré agenty nosia do každého tool callu, vynútené Super Intelligence Control Tower. V tom istom týždni RSA Agent ID vstupil na trh — agenty sú traktované ako nazvané identity s risk tier, access review a lifecycle automation.

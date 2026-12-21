@@ -19,6 +19,8 @@ Autor Marian Stancik
 
 ### OpenAI Dots a architektúra vždy-zapnutých agentov: Čo znamená cloudový počítač pre autonómne systémy
 
+AI-asistované · upravené človekom · Disclaimer
+
 29. septembra 2026 na DevDay v San Franciscu OpenAI predstavilo produkt, ktorý na prvý pohľad vyzerá ako nástroj produktivity: Dots — vždy-zapnuté autonómne agenty poháňané GPT-6 Astra, ktoré dostanú vlastný cloudový počítač a webový prehliadač, pripájajú sa k 4 000+ aplikáciám cez štandardizovaný protokol a pracujú na pozadí nepretržite — nie v cykloch požiadavka-odpoveď, ale ako perzistentné procesy s pamäťou, stavom a vlastnou agendou.
 
 Pod vybrúseným UX sa skrýva niečo zásadne odlišné od chatbotovej funkcie. OpenAI vydalo agent runtime architektúru — cloudovú platformu, kde každý agent beží ako vlastný proces, vlastní svoj súborový systém a reláciu prehliadača, plánuje si vlastné úlohy a komunikuje s externými nástrojmi cez protokol navrhnutý na skladanie nástrojov. A Codex harness, ktorý poháňa celý systém, je open source na GitHub-e.

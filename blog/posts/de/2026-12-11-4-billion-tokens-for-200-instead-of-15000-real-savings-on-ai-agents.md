@@ -1,4 +1,4 @@
-# 4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Einsparungen bei KI-Agenten
+# Token-Kosten von KI-Agenten: 4 Mrd. Tokens für 200 $ statt 15.000 $
 
 > **Published:** 2026-12-11  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 Min. Lesezeit
   Von Marian Stancik
 
-### 4 Milliarden Tokens für 200 $ statt 15.000 $: Echte Einsparungen bei KI-Agenten
+### Token-Kosten von KI-Agenten: 4 Mrd. Tokens für 200 $ statt 15.000 $
+
+KI-unterstützt · menschlich bearbeitet · Disclaimer
 
 Vier Milliarden Tokens über DeepSeek auf OpenRouter kosteten mich rund 200 USD. Dasselbe Volumen auf den teuersten Frontier-Modellen landet bei nahezu 15,000 USD. Gleiche Aufgaben, gleiche Ausgabequalität für die routinemäßige Mehrheit der Arbeit — das Einzige, was sich änderte, war, wohin die Anfragen gingen.
 

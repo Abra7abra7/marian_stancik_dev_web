@@ -22,6 +22,8 @@ Autor Marian Stancik
 
 ### Ako som si postavil tím 14 špecializovaných AI agentov (a prečo jeden univerzálny asistent nestačil)
 
+AI-asistované · upravené človekom · Disclaimer
+
   
 
 Priama odpoveď: Jeden univerzálny AI asistent zvládne úlohy, ale nie prácu. Ja nevediem jeden prompt, ale tím 14 špecializovaných agentov s jasne delenými rolami — výskum, právo, financie, kalendár, písanie textov — a nad nimi orkestrátora (Chief of Staff), ktorý úlohy rozdelí, skontroluje a spojí do jednej odpovede. V tomto článku rozpíšem, ako je tím postavený a aké tri pravidlá ho držia pokope.

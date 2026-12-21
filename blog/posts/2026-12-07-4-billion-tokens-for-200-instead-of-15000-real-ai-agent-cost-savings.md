@@ -1,8 +1,8 @@
-# 4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings
+# Routing Routine Agent Work to DeepSeek: A 98% Cost Cut
 
 > **Published:** 2026-12-07  
 > **Author:** Marian Stancik  
-> **Summary:** Routing routine agent work to DeepSeek via OpenRouter cut my token bill by roughly 98%. Here is the breakdown, the real numbers, and where it breaks.
+> **Summary:** Why I route routine agent work to DeepSeek via OpenRouter, how it cut cost by ~98%, and how I verify the output still holds up.
 
 ---
 
@@ -11,7 +11,9 @@ December 07, 2026
   6 min read
   By Marian Stancik
 
-### 4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Savings
+### Routing Routine Agent Work to DeepSeek: A 98% Cost Cut
+
+AI-assisted · human-edited · Disclaimer
 
 Four billion tokens cost me about 200 USD on DeepSeek through OpenRouter. The same four billion tokens on the most expensive frontier models would have landed somewhere around 15 000 USD. Same tasks, same output on the routine work — roughly a 98% difference on the invoice.
 

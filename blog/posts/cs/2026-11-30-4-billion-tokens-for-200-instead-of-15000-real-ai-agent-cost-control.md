@@ -1,4 +1,4 @@
-# 4 miliardy tokenů za 200 $ místo 15 000 $: Skutečná kontrola nákladů u AI agentů
+# Rozpočtové mantinely agenta: levné úkoly směruj levně, drahé drž draho
 
 > **Published:** 2026-11-30  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min čtení
   Marian Stancik
 
-### 4 miliardy tokenů za 200 $ místo 15 000 $: Skutečná kontrola nákladů u AI agentů
+### Rozpočtové mantinely agenta: levné úkoly směruj levně, drahé drž draho
+
+Vytvořeno s asistencí AI · upraveno člověkem · Disclaimer
 
 Minulý měsíc moji agenti zpracovali přibližně 4 miliardy tokenů. Účet OpenRouter byl zhruba $200. Stejný objem na nejdražších frontier modelech by se vyšplhal někam k $15,000. Stejné úkoly, stejný užitečný výstup — rozdíl přibližně 98 %, který vzniká routingem, ne tajným promptem.
 

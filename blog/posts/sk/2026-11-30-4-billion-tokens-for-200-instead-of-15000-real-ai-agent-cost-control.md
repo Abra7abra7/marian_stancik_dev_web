@@ -1,4 +1,4 @@
-# 4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť na AI agentoch
+# Rozpočtové mantinely agenta: lacné úlohy smeruj lacno, drahé drž draho
 
 > **Published:** 2026-11-30  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min čítania
   Marian Stancik
 
-### 4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť na AI agentoch
+### Rozpočtové mantinely agenta: lacné úlohy smeruj lacno, drahé drž draho
+
+AI-asistované · upravené človekom · Disclaimer
 
 Minulý mesiac moji agenti spracovali približne 4 miliardy tokenov. Účet na OpenRouteri bol okolo 200 USD. Rovnaký objem na najdrahších modeloch by vyšiel zhruba na 15 000 USD. Tie isté úlohy, ten istý použiteľný výsledok — rozdiel asi 98 %, ktorý nevzniká tajným promptom, ale routingom.
 

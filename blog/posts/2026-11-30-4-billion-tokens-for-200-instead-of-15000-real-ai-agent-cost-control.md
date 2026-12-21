@@ -1,8 +1,8 @@
-# 4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control
+# Agent Budget Guardrails: Route Cheap Tasks, Keep Expensive Ones
 
 > **Published:** 2026-11-30  
 > **Author:** Marian Stancik  
-> **Summary:** Running every agent task on a frontier model is how budgets vanish. Here is the routing setup that cut my token bill by ~98% — and how I measure if it pays off.
+> **Summary:** The budget guardrails I run on my agents: route cheap tasks to cheap models, keep expensive ones for decisions, and cap spend before it runs away.
 
 ---
 
@@ -11,7 +11,9 @@ November 30, 2026
   6 min read
   By Marian Stancik
 
-### 4 Billion Tokens for $200 Instead of $15,000: Real AI Agent Cost Control
+### Agent Budget Guardrails: Route Cheap Tasks, Keep Expensive Ones
+
+AI-assisted · human-edited · Disclaimer
 
 Last month my agents processed about 4 billion tokens. The OpenRouter bill was roughly $200. The same volume on the most expensive frontier models would have landed somewhere near $15,000. Same tasks, same useful output — a gap of about 98% that comes from routing, not from a secret prompt.
 

@@ -1,4 +1,4 @@
-# 4 miliardy tokenów za 200 USD zamiast 15 000 USD: rzeczywista kontrola kosztów agenta AI
+# Jak kontroluję wydatki na tokeny agenta AI (konfiguracja model routingu)
 
 > **Published:** 2026-12-04  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min czytania
   Marian Stancik
 
-### 4 miliardy tokenów za 200 USD zamiast 15 000 USD: rzeczywista kontrola kosztów agenta AI
+### Jak kontroluję wydatki na tokeny agenta AI (konfiguracja model routingu)
+
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
 
 W ostatnim kwartale przepchnąłem przez moje agenty AI około 4 miliardy tokenów za około $200. Ten sam wolumen na najdroższych modelach frontier wyniósłby blisko $15,000. To nie kod rabatowy. To routing, cache'owanie i faktyczne mierzenie, ile kosztuje każde zadanie.
 

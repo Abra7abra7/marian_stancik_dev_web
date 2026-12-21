@@ -21,6 +21,8 @@ By Marian Stancik
 
 ### Ruflo, 74K Stars in 24 Hours: What Queen-Led Agent Swarms Mean for Production Multi-Agent Architecture
 
+AI-assisted · human-edited · Disclaimer
+
   
 
 On October 13, 2026, Cognitum One released the latest version of Ruflo, an open-source AI agent meta-harness and multi-agent orchestration platform. Within 24 hours, the repository accumulated over 74,000 GitHub stars and 8,800 forks. The Ruflo ecosystem has recorded 12.5 million npm downloads over the past twelve months. The release also powers agent coordination inside ruOS, Cognitum One's enterprise agent computer platform.
