@@ -22,6 +22,8 @@ By Marian Stancik
 
 ### Your AI Agent Needs an Employee ID: Why SK Telecom's Governance Blueprint Is the Missing Layer for Every Production Agent System
 
+AI-assisted · human-edited · Disclaimer
+
   
 
 On October 26, 2026, SK Telecom published its first AI Governance Report. Buried in the corporate PDF was something the agentic AI community should have paid more attention to: the carrier announced it is assigning employee ID numbers to its in-house AI agents.

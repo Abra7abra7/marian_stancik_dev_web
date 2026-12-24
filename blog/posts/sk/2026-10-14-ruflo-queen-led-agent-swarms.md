@@ -21,6 +21,8 @@ Autor Marian Stancik
 
 ### Ruflo, 74 000 hviezd za 24 hodín: Čo znamenajú queen-led roje agentov pre produkčnú multi-agentnú architektúru
 
+AI-asistované · upravené človekom · Disclaimer
+
   
 
 13. októbra 2026 Cognitum One vydalo najnovšiu verziu Ruflo — open-source meta-harness a multi-agentnú orchestráciu pre Claude Code, Codex a ďalších MCP klientov. Do 24 hodín repozitár nazbieral viac ako 74 000 GitHub hviezd a 8 800 fork-ov. Ekosystém Ruflo zaznamenal 12,5 milióna npm stiahnutí za posledných dvanásť mesiacov. Táto verzia tiež poháňa koordináciu agentov v rámci ruOS, Cognitum One podnikovej agentovej platformy.

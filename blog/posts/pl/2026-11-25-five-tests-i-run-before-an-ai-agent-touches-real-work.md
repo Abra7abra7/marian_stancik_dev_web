@@ -13,6 +13,8 @@
 
 ### Pięć testów, które przeprowadzam, zanim agent AI dotknie prawdziwej pracy
 
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
+
 Pięć testów. Tyle zajmuje mi podjęcie decyzji, czy agent AI dostanie dostęp do prawdziwych zadań, czy zostanie w sandboxie. Żadnych benchmarków, żadnych zrzutów ekranu z rankingów — pięć nudnych testów, które kosztują kilka dolarów i jedno popołudnie.
 
 ### Dlaczego większość ludzi testuje agentów w niewłaściwy sposób

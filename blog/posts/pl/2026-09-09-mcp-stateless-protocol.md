@@ -16,6 +16,8 @@ By Marian Stancik
 
 ### MCP przechodzi na stan bezstanowy: Co specyfikacja 2026-07-28 oznacza dla autonomicznych agentów
 
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
+
 On July 28, 2026, the Model Context Protocol shipped its largest revision since launch. The headline change is one sentence: MCP is no longer a connection protocol — it is a request protocol. The 
 ```
 initialize

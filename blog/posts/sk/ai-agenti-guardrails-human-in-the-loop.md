@@ -21,6 +21,8 @@ Autor Marian Stancik
 
 ### AI agenti s pravidlami: guardrails a human-in-the-loop v praxi (bez paranoie aj bez naivity)
 
+AI-asistované · upravené človekom · Disclaimer
+
   
 
 Priama odpoveď: Agent, ktorý môže všetko, je riziko. Každý môj agent má tri vrstvy pravidiel: čo robí vždy rovnako (formát, jazyk, zdroje), čo robí len po výslovnom schválení (odoslanie, publikovanie, platba, zmazanie) a čo nesmie nikdy (vypisovať senzitívne údaje, vymýšľať fakty, obísť schvaľovací proces). Human-in-the-loop neznamená „človek číta všetko“, ale „človek rozhoduje o jednej jasnej otázke“.

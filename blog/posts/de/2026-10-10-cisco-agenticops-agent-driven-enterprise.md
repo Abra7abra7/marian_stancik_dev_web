@@ -19,6 +19,8 @@ By Marian Stancik
 
 ### Cisco AgenticOps-Report: 51 % der Unternehmen betreiben bereits autonome KI-Agenten in der Produktion
 
+KI-unterstützt · menschlich bearbeitet · Disclaimer
+
 On September 23, 2026, Cisco published The Impact of Agentic AI on Network Operations — a research report with a headline number that stopped me mid-scroll: 51% of enterprises already run agentic AI systems that act in production today. Not in a sandbox, not in a pilot, not "evaluating the technology." In production. Acting on infrastructure.
 
 This is the data point I have been looking for since I put my first autonomous cron job into production in May 2026. The question was never "will enterprises adopt autonomous agents?" — it was "how fast, and what architecture will survive the transition?" Cisco's research answers the first part decisively and provides strong signals for the second.

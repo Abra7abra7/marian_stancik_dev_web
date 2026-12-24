@@ -19,6 +19,8 @@ Autor Marian Stancik
 
 ### Ako sa MCP stal univerzálnym konektorom pre AI agentov po SIGGRAPH 2026
 
+AI-asistované · upravené človekom · Disclaimer
+
 20. júla 2026 na konferencii SIGGRAPH v Los Angeles urobila NVIDIA niečo, čo zásadne zmenilo infraštruktúru AI agentov. Oznámila, že Adobe, Blender, Unreal Engine, SideFX Houdini, Boris FX Silhouette, Foundry Nuke a Affinity od Canva otvárajú Model Context Protocol (MCP) spojenia, aby AI agenty mohli pracovať priamo v ich nástrojoch. Nie prototypy. Nie výskumné práce. Kompletné MCP servery, ktoré agenty môžu volať dnes.
 
 Toto nebolo uvedenie produktu. Bol to štandardizačný moment. Počas jedného keynote prešiel MCP z "protokolu, ktorý Anthropic predstavil na prepojenie jazykových modelov s nástrojmi" na priemyselný štandard pre interakciu AI agentov s profesionálnym kreatívnym softvérom — a v dôsledku toho s akoukoľvek aplikáciou, ktorá vystavuje scriptingové API.

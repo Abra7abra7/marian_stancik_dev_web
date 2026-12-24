@@ -1,4 +1,4 @@
-# 4 miliardy tokenów za 200 dolarów zamiast 15 000 dolarów: rzeczywiste oszczędności kosztów agenta AI
+# Rutynową pracę agenta kieruję do DeepSeek: 98 % oszczędności
 
 > **Published:** 2026-12-07  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min czytania
   Marian Stancik
 
-### 4 miliardy tokenów za 200 dolarów zamiast 15 000 dolarów: rzeczywiste oszczędności kosztów agenta AI
+### Rutynową pracę agenta kieruję do DeepSeek: 98 % oszczędności
+
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
 
 Cztery miliardy tokenów kosztowały mnie około 200 USD na DeepSeek przez OpenRouter. Te same cztery miliardy tokenów na najdroższych modelach frontier wyniosłyby gdzieś około 15 000 USD. Te same zadania, ten sam wynik przy pracy rutynowej — około 98% różnicy na fakturze.
 

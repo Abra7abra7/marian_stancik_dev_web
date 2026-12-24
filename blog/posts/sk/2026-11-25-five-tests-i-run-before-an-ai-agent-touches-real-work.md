@@ -13,6 +13,8 @@
 
 ### Päť testov, ktoré robím, kým agent dostane reálnu prácu
 
+AI-asistované · upravené človekom · Disclaimer
+
 Päť testov. Presne toľko mi stačí na to, aby som sa rozhodol, či AI agent dostane prístup k reálnej práci, alebo zostane v pieskovisku. Žiadne benchmarky, žiadne screenshoty z rebríčkov — päť nudných testov, ktoré stoja pár dolárov a jedno popoludnie.
 
 ### Prečo väčšina ľudí testuje agentov zle

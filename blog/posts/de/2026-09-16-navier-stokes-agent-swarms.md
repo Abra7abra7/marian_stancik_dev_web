@@ -17,6 +17,8 @@ By Marian Stancik
 
 ### 10.000 Agenten, 88 Stunden, ein 1-Million-Dollar-Problem: Was der Navier-Stokes-Durchbruch fur Multi-Agent-Architekturen bedeutet
 
+KI-unterstützt · menschlich bearbeitet · Disclaimer
+
 On September 8, 2026, OpenAI announced that a swarm of approximately 10,000 autonomous agents, running on an internal reasoning model, had produced the core proof ideas to disprove the Navier-Stokes existence and smoothness conjecture — one of the seven Clay Mathematics Institute Millennium Prize Problems, unsolved since 1934 and carrying a \$1M reward.
 
 The agents completed the task in 88 hours, exchanging 2.7 million messages and consuming approximately 130 billion output tokens. The final proof was formalized in Lean by GPT-6 Astra in an additional 17 hours. For context: the problem stood for 92 years. It was considered among the hardest in all of mathematics, alongside the Riemann Hypothesis and the P vs NP problem.

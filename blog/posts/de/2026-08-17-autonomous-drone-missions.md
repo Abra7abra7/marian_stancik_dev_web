@@ -10,6 +10,8 @@ Drones & UAV Engineering
 
 ### Autonome Drohnenmissionen mit ArduPilot & Python
 
+KI-unterstützt · menschlich bearbeitet · Disclaimer
+
 By Marian Stancik
 ·
 August 17, 2026

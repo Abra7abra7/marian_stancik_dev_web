@@ -21,6 +21,8 @@ Autor Marian Stancik
 
 ### Špecializovaný agent vs. univerzálny chatbot: kedy sa oplatí ktorý
 
+AI-asistované · upravené človekom · Disclaimer
+
   
 
 Priama odpoveď: Univerzálny chatbot je lepší na jednorazové, rôznorodé úlohy. Špecializovaný agent sa oplatí, keď sa istý typ úlohy opakuje, potrebuje pevný formát výstupu a pravidlá, ktoré nesmú byť prekročené. Rozhoduje opakovanosť, riziko a potreba kontroly — nie technologická móda.

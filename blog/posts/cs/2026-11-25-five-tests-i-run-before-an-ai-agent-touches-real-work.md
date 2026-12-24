@@ -13,6 +13,8 @@
 
 ### Pět testů, které spouštím, než se AI agent dotkne skutečné práce
 
+Vytvořeno s asistencí AI · upraveno člověkem · Disclaimer
+
 Pět kontrol. Tak dlouho mi trvá rozhodnout, zda AI agent získá přístup ke skutečné práci, nebo zůstane v sandboxu. Žádné benchmarky, žádné snímky obrazovky z žebříčků — pět nudných testů, které stojí pár dolarů a jedno odpoledne.
 
 ### Proč většina lidí testuje agenty špatně

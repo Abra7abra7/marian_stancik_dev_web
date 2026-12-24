@@ -1,8 +1,8 @@
-# 4 Billion Tokens for $200 Instead of $15,000: Real Savings on AI Agents
+# AI Agent Token Costs: 4B Tokens for $200 Instead of $15,000
 
 > **Published:** 2026-12-11  
 > **Author:** Marian Stancik  
-> **Summary:** Same agent work, same output, 98% lower bill. Here is how routing routine tasks to DeepSeek via OpenRouter works — and where it breaks.
+> **Summary:** Same agent work, same output, a bill of $200 instead of $15,000. The routing setup that did it — and where it breaks.
 
 ---
 
@@ -11,7 +11,9 @@ December 11, 2026
   6 min read
   By Marian Stancik
 
-### 4 Billion Tokens for $200 Instead of $15,000: Real Savings on AI Agents
+### AI Agent Token Costs: 4B Tokens for $200 Instead of $15,000
+
+AI-assisted · human-edited · Disclaimer
 
 Four billion tokens through DeepSeek on OpenRouter cost me roughly 200 USD. The same volume on the most expensive frontier models lands near 15,000 USD. Same tasks, same output quality for the routine majority of the work — the only thing that changed was where the requests went.
 

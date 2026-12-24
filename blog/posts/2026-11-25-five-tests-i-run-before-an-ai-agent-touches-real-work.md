@@ -13,6 +13,8 @@ November 25, 2026
 
 ### Five Tests I Run Before an AI Agent Touches Real Work
 
+AI-assisted · human-edited · Disclaimer
+
 Five checks. That is how long it takes me to decide whether an AI agent gets access to real work or stays in a sandbox. No benchmarks, no leaderboard screenshots — five boring tests that cost a few dollars and one afternoon.
 
 ### Why most people test agents the wrong way

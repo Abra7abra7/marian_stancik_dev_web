@@ -17,6 +17,8 @@ By Marian Stancik
 
 ### AI Agents Consume 5x More Tokens Than Humans — How to Optimize Your Autonomous Agent Infrastructure
 
+AI-assisted · human-edited · Disclaimer
+
 A single autonomous AI agent can burn through five times as many LLM tokens as a human user doing the same task. That is not a theoretical projection — it is a measured observation from Andreessen Horowitz's analysis of OpenRouter traffic in August 2026, and it explains why enterprise inference spend is projected to hit $23 billion this year while training spend drops to $19 billion.
 
 The reason is architectural. A human submits a prompt, reads a response, and stops. An autonomous agent loops: it plans, retrieves, invokes tools, evaluates intermediate results, corrects itself, and retries. A single task like "analyze sales data and generate a report" can quietly become dozens of sequential model calls. When you run 19+ autonomous cron jobs 24/7 — as I do on my Hetzner VPS — token consumption is not a metric you check once a month. It is your primary operational cost.

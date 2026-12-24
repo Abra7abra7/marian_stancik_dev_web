@@ -16,6 +16,8 @@ Autor Marian Stancik
 
 ### MCP prechádza na stateless: Čo znamená špecifikácia 2026-07-28 pre autonómne agenty
 
+AI-asistované · upravené človekom · Disclaimer
+
 28. júla 2026 vyšla najväčšia revízia Model Context Protocol od jeho spustenia. Hlavná zmena sa dá zhrnúť do jednej vety: MCP už nie je spojovací protokol — je to request protokol. Handshake 
 ```
 initialize

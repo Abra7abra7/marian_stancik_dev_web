@@ -19,6 +19,8 @@ By Marian Stancik
 
 ### OpenAI Dots i środowisko Always-On Agent Runtime: Co architektura komputera chmurowego oznacza dla systemów autonomicznych
 
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
+
 On September 29, 2026, at DevDay in San Francisco, OpenAI launched a product that, on its surface, looks like a productivity tool: Dots, always-on autonomous agents powered by GPT-6 Astra that get their own cloud computer and web browser, plug into 4,000+ apps through a standardised tool protocol, and work in the background continuously — not in request-response cycles, but as persistent processes with memory, state, and agency.
 
 Beneath the polished UX, what OpenAI shipped is not a chatbot feature. It is an agent runtime architecture — a cloud-native platform where each agent runs as its own process, owns its own filesystem and browser session, schedules its own tasks, and communicates with external tools through a protocol designed for tool composition. And the Codex harness that powers the whole thing is open source on GitHub.

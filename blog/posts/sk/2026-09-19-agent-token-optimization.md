@@ -17,6 +17,8 @@ Autor Marian Stancik
 
 ### AI agenty spotrebúvajú 5× viac tokenov ako ľudia — Ako optimalizovať autonómnu agentovú infraštruktúru
 
+AI-asistované · upravené človekom · Disclaimer
+
 Jeden autonómny AI agent dokáže spáliť päťkrát viac LLM tokenov ako človek pri rovnakej úlohe. Toto nie je teoretická projekcia — je to nameraný fakt z analýzy Andreessen Horowitz, ktorá v auguste 2026 skúmala OpenRouter prevádzku. A vysvetľuje, prečo firemné výdavky na inferenciu podľa Gartnera tento rok dosiahnu 23 miliárd dolárov, zatiaľ čo výdavky na tréning klesli na 19 miliárd.
 
 Dôvod je architektonický. Človek odošle prompt, prečíta odpoveď a skončí. Autonómny agent cyklí: plánuje, vyhľadáva, volá nástroje, vyhodnocuje medzivýsledky, opravuje sa a skúša znova. Jedna úloha ako "analyzuj predajné dáta a vygeneruj report" sa ticho rozrastie na desiatky sekvenčných volaní modelu. Keď prevádzkujete 19+ autonómnych cron jobov 24/7 — ako ja na svojom Hetzner VPS — spotreba tokenov nie je metrika, ktorú kontrolujete raz mesačne. Je to váš primárny prevádzkový náklad.

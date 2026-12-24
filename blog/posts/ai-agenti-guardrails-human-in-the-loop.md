@@ -21,6 +21,8 @@ By Marian Stancik
 
 ### AI Agents with Rules: Guardrails and Human-in-the-Loop in Practice (Without Paranoia or Naivety)
 
+AI-assisted · human-edited · Disclaimer
+
   
 
 Direct answer: An agent that can do everything is a risk. Every one of my agents has three layers of rules: what it always does the same way (format, language, sources), what it does only after explicit approval (sending, publishing, payment, deletion) and what it must never do (print sensitive data, invent facts, bypass the approval process). Human-in-the-loop does not mean "a human reads everything" — it means "a human decides on one clear question".

@@ -10,6 +10,8 @@ Law & AI Compliance
 
 ### AI Act Compliance for Small AI Companies & Startups AI-generated
 
+AI-assisted · human-edited · Disclaimer
+
 By Marian Stancik
 ·
 August 20, 2026

@@ -15,6 +15,8 @@ By Marian Stancik
 
 ### Autonomiczne systemy wieloagentowe w europejskiej chmurze
 
+Wspierane przez AI · edytowane przez człowieka · Disclaimer
+
 Wdrażanie autonomicznych agentów AI wymaga dedykowanej europejskiej infrastruktury chmurowej, zapewniającej zgodność z RODO, NIS2 i aktem EU AI Act przy minimalnych opóźnieniach.
 
 ### 1. Infrastruktura i suwerenność danych

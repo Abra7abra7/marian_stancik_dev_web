@@ -1,4 +1,4 @@
-# 4 miliardy tokenů za $200 místo $15,000: Skutečná kontrola nákladů AI agenta
+# Jak řídím výdaje na tokeny AI agenta (nastavení model routingu)
 
 > **Published:** 2026-12-04  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min čtení
   Marian Stancik
 
-### 4 miliardy tokenů za $200 místo $15,000: Skutečná kontrola nákladů AI agenta
+### Jak řídím výdaje na tokeny AI agenta (nastavení model routingu)
+
+Vytvořeno s asistencí AI · upraveno člověkem · Disclaimer
 
 Minulé čtvrtletí jsem protlačil přibližně 4 miliardy tokenů přes své AI agenty za přibližně $200. Stejná zátěž na nejdražších frontier modelech by se vyšplhala k přibližně $15,000. To není slevový kód. Je to směrování, cachování a skutečné měření toho, co každý úkol stojí.
 

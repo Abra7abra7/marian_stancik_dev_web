@@ -1,8 +1,8 @@
-# 4 Billion Tokens for $200 Instead of $15,000: Real Savings on AI Agents
+# What 4 Billion Tokens Actually Cost Across Two Model Tiers
 
 > **Published:** 2026-11-26  
 > **Author:** Marian Stancik  
-> **Summary:** Running every agent task on a frontier model is how budgets quietly disappear. Here is how routing routine work to DeepSeek via OpenRouter cut my token bill by roughly 98%.
+> **Summary:** A breakdown of what 4 billion tokens cost across a cheap and a frontier model tier — with real OpenRouter numbers and where the routing breaks.
 
 ---
 
@@ -11,7 +11,9 @@ November 26, 2026
   6 min read
   By Marian Stancik
 
-### 4 Billion Tokens for $200 Instead of $15,000: Real Savings on AI Agents
+### What 4 Billion Tokens Actually Cost Across Two Model Tiers
+
+AI-assisted · human-edited · Disclaimer
 
 Last year my agents processed around 4 billion tokens. The bill was about 200 USD. The same workload on a top-tier frontier model would have landed somewhere near 15,000 USD. That is not a clever hack — it is one routing decision, made once and then measured for twelve months.
 

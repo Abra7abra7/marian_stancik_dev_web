@@ -10,6 +10,8 @@ Drones & UAV Engineering
 
 ### Autonomous Drone Missions with ArduPilot & Python AI-generated
 
+AI-assisted · human-edited · Disclaimer
+
 By Marian Stancik
 ·
 August 17, 2026

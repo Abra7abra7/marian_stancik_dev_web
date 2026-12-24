@@ -1,4 +1,4 @@
-# 4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť
+# Koľko naozaj stoja 4 miliardy tokenov naprieč dvoma modelovými úrovňami
 
 > **Published:** 2026-11-26  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 min čítania
   Marian Stancik
 
-### 4 miliardy tokenov za 200 USD namiesto 15 000 USD: ako reálne šetriť
+### Koľko naozaj stoja 4 miliardy tokenov naprieč dvoma modelovými úrovňami
+
+AI-asistované · upravené človekom · Disclaimer
 
 Za posledný rok moji agenti spracovali približne 4 miliardy tokenov. Účet bol okolo 200 USD. Rovnaká práca na najdrahšom frontier modeli by vyšla zhruba na 15 000 USD. Nie je to žiadny trik — je to jedno rozhodnutie o routingu, ktoré som urobil raz a potom dvanásť mesiacov meral.
 

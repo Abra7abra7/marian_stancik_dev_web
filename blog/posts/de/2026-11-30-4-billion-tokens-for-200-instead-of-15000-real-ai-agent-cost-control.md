@@ -1,4 +1,4 @@
-# 4 Milliarden Tokens für $200 statt $15,000: Echte Kostenkontrolle für KI-Agenten
+# Budget-Leitplanken für Agenten: billige Aufgaben günstig routen, teure teuer halten
 
 > **Published:** 2026-11-30  
 > **Author:** Marian Stancik  
@@ -11,7 +11,9 @@
   6 Min. Lesezeit
   Von Marian Stancik
 
-### 4 Milliarden Tokens für $200 statt $15,000: Echte Kostenkontrolle für KI-Agenten
+### Budget-Leitplanken für Agenten: billige Aufgaben günstig routen, teure teuer halten
+
+KI-unterstützt · menschlich bearbeitet · Disclaimer
 
 Letzten Monat haben meine Agenten etwa 4 Milliarden Tokens verarbeitet. Die OpenRouter-Rechnung lag bei ungefähr $200. Dasselbe Volumen auf den teuersten Frontier-Modellen wäre irgendwo bei $15,000 gelandet. Gleiche Aufgaben, gleiche nützliche Ausgabe — eine Lücke von etwa 98%, die aus dem Routing kommt, nicht aus einem geheimen Prompt.
 

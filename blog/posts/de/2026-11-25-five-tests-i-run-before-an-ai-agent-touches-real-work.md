@@ -13,6 +13,8 @@
 
 ### Fünf Tests, die ich durchführe, bevor ein KI-Agent echte Arbeit anfasst
 
+KI-unterstützt · menschlich bearbeitet · Disclaimer
+
 Fünf Prüfungen. So lange brauche ich, um zu entscheiden, ob ein KI-Agent Zugriff auf echte Arbeit bekommt oder in einer Sandbox bleibt. Keine Benchmarks, keine Leaderboard-Screenshots — fünf langweilige Tests, die ein paar Dollar und einen Nachmittag kosten.
 
 ### Warum die meisten Menschen Agenten falsch testen

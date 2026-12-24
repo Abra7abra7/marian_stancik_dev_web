@@ -10,6 +10,8 @@ AI Agents & Autonomy
 
 ### From Solo Founder to Agent-Driven Company with 19 Autonomous Cron Jobs AI-generated
 
+AI-assisted · human-edited · Disclaimer
+
 By Marian Stancik
 ·
 August 26, 2026
