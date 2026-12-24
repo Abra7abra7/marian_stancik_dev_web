@@ -1,19 +1,19 @@
 # Zásady ochrany osobných údajov (Privacy Policy)
 
-*Verzia 3.2 · Účinnosť od 4. decembra 2026*
+*Verzia 3.3 · Účinnosť od 24. decembra 2026*
 
-Pre webovú stránku https://marianstancik.dev
+Pre webovú stránku https://www.marianstancik.dev
 
 ## 1. Prevádzkovateľ (správca osobných údajov)
 
 Správcom osobných údajov podľa čl. 4 bodu 7 nariadenia (EÚ) 2016/679 (GDPR) a § 5 písm. o) zákona č. 18/2018 Z. z. o ochrane osobných údajov je:
 
-- **Prevádzkovateľ:** Marian Stancik — fyzická osoba – podnikateľ (živnostník)
+- **Prevádzkovateľ:** Marián Stančík — fyzická osoba – podnikateľ (živnostník)
 - **Miesto podnikania:** Černákova 2046/8, 977 01 Brezno, Slovenská republika
 - **IČO:** 57068917 | **DIČ:** 1082585075 | neplatiteľ DPH
 - **Živnostenský register:** Okresný úrad Brezno, č. 630-22847
 - **Kontakt na GDPR:** marianstancik@agentmail.to (agentom spravovaný) · info@marianstancik.dev (doménový odosielací/prichádzajúci)
-- **Web:** https://marianstancik.dev
+- **Web:** https://www.marianstancik.dev
 
 ## 2. Aké osobné údaje spracúvame a na aký účel
 
@@ -30,7 +30,7 @@ Táto stránka nepredáva výrobky ani služby a spracúva osobné údaje dobrov
 | Stav záznamu | Retencia |
 | --- | --- |
 | **Pending** (e-mail odoslaný, opt-in nepotvrdený) | **30 dní** (platnosť potvrdzovacieho tokenu; po uplynutí lehoty sa e-mailová notifikácia maže) |
-| **Confirmed** (dvojitý opt-in potvrdený) | Do odvolania súhlasu (odpoveďou na e-mail alebo žiadosťou na `marianstancik@agentmail.to`; po odoslaní Starter Kitu sa ďalšie hromadné e-maily neposielajú) + najviac 6 mesiacov evidencie súhlasu na preukázanie splnenia povinností podľa čl. 5 ods. 2 GDPR |
+| **Confirmed** (dvojitý opt-in potvrdený) | Pri zdroji `starter-kit` (`/tools/`, `/tools/starter-kit`) ide len o **2 automatické e-maily** (potvrdzovací odkaz + odkaz na stiahnutie Starter Kitu `.md`) bez ďalších hromadných e-mailov; pri zdroji `homepage-newsletter` (`/`) aj prípadné občasné novinky o AI agentoch a bezplatných nástrojoch. Súhlas možno kedykoľvek odvolať **1 klikom cez odkaz v e-maile** (`/api/unsubscribe`, hlavička RFC 8058 `List-Unsubscribe`), odpoveďou alebo žiadosťou na `marianstancik@agentmail.to`. Evidencia súhlasu sa uchováva najviac 6 mesiacov po odvolaní na preukázanie splnenia povinností podľa čl. 5 ods. 2 GDPR |
 
 ### 2.2 Prevádzkové a bezpečnostné logy
 
@@ -55,7 +55,7 @@ Ak prevádzkovateľa dobrovoľne kontaktujete cez WhatsApp (`+421 940 377 855`),
 | --- | --- | --- |
 | **Cloudflare, Inc.** | Hosting (Cloudflare Pages), CDN, bezpečnostné hlavičky, overenie formulára (Turnstile) | USA — certifikovaný v EU-US Data Privacy Framework + SCC |
 | **Resend (Plus Five Five, Inc.)** — región EÚ, Írsko (`eu-west-1`) | Odosielanie transakčných e-mailov (potvrdenie double opt-in, zaslanie Starter Kitu) a príjem/preposielanie e-mailov pre doménu `marianstancik.dev` (bez sledovacích pixelov / open-tracking vypnutý) | Írsko (EÚ) / USA (DPA + SCC) |
-| **Google Workspace / Google Ireland Ltd.** (Gmail, Calendar, Meet) | Rezervácia dobrovoľných 20-minútových hovorov a príjem preposlaných správ/notifikácií. Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF). | Írsko (EÚ) / USA (DPF + SCC) |
+| **Google Workspace / Google Ireland Ltd.** (Calendar, Meet) | Rezervácia dobrovoľných 20-minútových hovorov cez Google Calendar/Meet (doménové a transakčné e-maily bežia výhradne cez Resend EU a AgentMail). Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF). | Írsko (EÚ) / USA (DPF + SCC) |
 | **PostHog, Inc.** (EU Cloud, Frankfurt) | Analytika návštevnosti **výhradne po opt-in súhlase** | Hosting: Nemecko (EÚ); poskytovateľ: USA (DPA + SCC), bez marketingových cookies |
 | **Meta Platforms Ireland Ltd.** (WhatsApp) | Dobrovoľný priamy kontakt cez WhatsApp (`+421 940 377 855`) | Írsko (EÚ) / USA (DPF + SCC) |
 | **AgentMail** (`agentmail.to`) | Prijímanie a správa e-mailovej schránky `marianstancik@agentmail.to` | USA — SCC / zmluvné záruky |
@@ -92,6 +92,6 @@ O podstatných zmenách informujeme na tejto stránke; pri spracúvaní založen
 
 ---
 
-© 2026 Marian Stancik · Všetky práva vyhradené · Účinnosť od 4. decembra 2026
+© 2026 Marián Stančík · Všetky práva vyhradené · Účinnosť od 24. decembra 2026
 
 [Privacy (EN)](/privacy) · [Podmienky](/terms-sk) · [Cookies](/cookie) · [Impressum](/impressum)

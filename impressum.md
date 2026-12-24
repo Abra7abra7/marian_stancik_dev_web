@@ -1,12 +1,12 @@
 # Impressum — Prevádzkovateľ webu
 
-*Verzia 3.2 · Účinnosť od 4. decembra 2026*
+*Verzia 3.3 · Účinnosť od 24. decembra 2026*
 
 ## 1. Prevádzkovateľ webovej stránky a poskytovateľ služieb informačnej spoločnosti
 
 Podľa § 4 zákona č. 22/2004 Z. z. o elektronickom obchode (v platnom znení; transpozícia čl. 5 smernice 2000/31/ES) a § 3a zákona č. 513/1991 Zb. (Obchodný zákonník):
 
-- **Meno a priezvisko:** Marian Stancik
+- **Meno a priezvisko:** Marián Stančík
 - **Právna forma:** fyzická osoba – podnikateľ (živnostník)
 - **Miesto podnikania:** Černákova 2046/8, 977 01 Brezno, Slovenská republika
 - **IČO:** 57 068 917
@@ -44,6 +44,6 @@ Webová stránka **nepredáva** tovary ani služby, neprijíma platby ani objedn
 
 ---
 
-© 2026 Marian Stancik · Všetky práva vyhradené · Účinnosť od 4. decembra 2026
+© 2026 Marián Stančík · Všetky práva vyhradené · Účinnosť od 24. decembra 2026
 
 [Impressum (EN)](/impressum-en) · [Ochrana údajov](/privacy-sk) · [Podmienky](/terms-sk) · [Cookies](/cookie)

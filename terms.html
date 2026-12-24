@@ -34,6 +34,9 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
 <style>
+html { color-scheme: dark; }
+.skip-link { position: absolute; top: -100px; left: 16px; background: #A88A62; color: #0D1520; padding: 10px 16px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none; z-index: 9999; }
+.skip-link:focus { top: 16px; outline: 2px solid #D1B27F; outline-offset: 2px; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 2rem 1.25rem; color: #F4F7FB; background: radial-gradient(ellipse 90% 55% at 50% 0%, #18253A 0%, #0D1520 45%, #090F18 100%) no-repeat fixed; background-color: #0D1520; color: #F4F7FB; }
 h1, h2, h3 { color: #A88A62; }
 h1 { font-size: 2rem; border-bottom: 2px solid #A88A62; padding-bottom: 0.5rem; }
@@ -53,26 +56,26 @@ a:hover { color: #B79970; }
 .back-link:hover { color: #A88A62; }
 @media (max-width: 480px) { body { padding: 1.5rem 1rem; } h1 { font-size: 1.5rem; } table, th, td { font-size: 0.78rem; padding: 6px 4px; } }
 </style>
-<script defer src="/js/posthog.min.js?v=consent6"></script>
+<script defer src="/js/posthog.min.js?v=consent7"></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 
 <a href="/en/" class="back-link">← Back to marianstancik.dev</a>
 
 <h1>Terms of Use (Website &amp; Free Tools)</h1>
-<p><em>Version 3.2 · Effective from 4 December 2026</em></p>
-<p>For website https://marianstancik.dev</p>
+<p><em>Version 3.3 · Effective from 24 December 2026</em></p>
+<p>For website https://www.marianstancik.dev</p>
 <h2>1. Provider &amp; Operator</h2>
 <ul>
-<li><strong>Operator:</strong> Marian Stancik — Sole Proprietor (natural person – entrepreneur)</li>
+<li><strong>Operator:</strong> Marián Stančík (Marian Stancik) — Sole Proprietor (natural person – entrepreneur)</li>
 <li><strong>Place of business:</strong> Černákova 2046/8, 977 01 Brezno, Slovak Republic</li>
 <li><strong>Business ID (IČO):</strong> 57068917 | <strong>Tax ID (DIČ):</strong> 1082585075 | Non-VAT payer</li>
 <li><strong>Trade Register:</strong> District Office Brezno, No. 630-22847</li>
 <li><strong>Contact:</strong> marianstancik@agentmail.to (agent-managed) · info@marianstancik.dev (domain outbound/inbound)</li>
-<li><strong>Web:</strong> https://marianstancik.dev (hosting: Cloudflare Pages)</li>
+<li><strong>Web:</strong> https://www.marianstancik.dev (hosting: Cloudflare Pages)</li>
 </ul>
 <p>The website does not sell goods or services and accepts no payments or orders; no purchase or other paid contract is concluded here.</p>
 <h2>2. Scope and Subject Matter</h2>
@@ -92,7 +95,7 @@ a:hover { color: #B79970; }
 <p>4.2 The outputs are technical and informational only. The operator is a 3rd-year law student, not a licensed attorney (Act No. 586/2003 Coll.), and does not provide legal, tax, financial or medical advice. All legal and regulatory notes are strictly subjective.</p>
 <h2>5. Exclusion of / Limitation of Liability</h2>
 <p>5.1 The free tools and content are provided &ldquo;as is&rdquo;, without warranties of any kind to the extent permitted by law.</p>
-<p>5.2 In dealings with businesses, the scope of damages is governed by Act No. 513/1991 Coll. (Commercial Code); actual damage and lost profit are recoverable, but damage exceeding the amount that the liable party foresaw or could have foreseen at the time the contractual relationship arose is not recoverable (§ 379 of the Commercial Code). An agreement by which a person waives in advance rights that may arise only in the future is invalid (§ 574(2) of the Civil Code); therefore liability for damage caused by an intentional act contrary to good morals cannot be excluded — a person who causes such damage is liable for it (§ 424 of the Civil Code, Act No. 40/1964 Coll.). In relation to consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply; liability for other damage is defined by §§ 420–422 of the Civil Code. Damages may be limited by a contractual penalty only to the extent set out in § 545(2) of the Civil Code.</p>
+<p>5.2 In dealings with businesses, the scope of damages is governed by Act No. 513/1991 Coll. (Commercial Code); actual damage and lost profit are recoverable, but damage exceeding the amount that the liable party foresaw or could have foreseen at the time the contractual relationship arose is not recoverable (§ 379 of the Commercial Code). An agreement by which a person waives in advance rights that may arise only in the future is invalid (§ 574(2) of the Civil Code); therefore liability for damage caused by an intentional act contrary to good morals or by gross negligence cannot be excluded — a person who causes such damage is liable for it (§ 424 of the Civil Code, Act No. 40/1964 Coll.). In relation to consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply; liability for other damage is defined by §§ 420–422 of the Civil Code. Damages may be limited by a contractual penalty only to the extent set out in § 545(2) of the Civil Code.</p>
 <p>5.3 The operator is not responsible for the content of external links or for third-party services (Cloudflare, e-mail provider), or for occasional interruptions of availability.</p>
 <p>5.4 Abuse (automated scraping targeted against security, spam, attempts to bypass the form protections) is grounds for blocking access.</p>
 <h2>6. Complaints and Dispute Resolution</h2>
@@ -104,11 +107,11 @@ a:hover { color: #B79970; }
 <p>7.3 The operator may amend these Terms; amendments apply to use after their publication.</p>
 <p>7.4 <strong>Severability:</strong> If any provision of these Terms becomes invalid or unenforceable under mandatory EU or Slovak law, the remaining provisions remain in full force and effect.</p>
 <hr />
-<p><em>Citation sources: § 39, § 40, § 87 et seq. of Act No. 185/2015 Coll.; §§ 420–424 of Act No. 40/1964 Coll.; §§ 19–20 of Act No. 108/2024 Coll.; Art. 50 of Regulation (EU) 2024/1689 (applicable from 2 August 2026). All citations in force as of 4 December 2026 (verified via Slov-Lex/EUR-Lex).</em></p>
+<p><em>Citation sources: § 39, § 40, § 87 et seq. of Act No. 185/2015 Coll.; §§ 420–424 of Act No. 40/1964 Coll.; §§ 19–20 of Act No. 108/2024 Coll.; Art. 50 of Regulation (EU) 2024/1689 (applicable from 2 August 2026). All citations in force as of 24 December 2026 (verified via Slov-Lex/EUR-Lex).</em></p>
 <hr>
 <footer>
 <p style="font-size:0.8rem; color:#7A6A5A; text-align:center;">
-  © 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+  © 2026 Marian Stancik · All rights reserved · Effective from 24 December 2026
 </p>
 <p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/terms-sk">Podmienky (SK)</a> · <a href="/privacy">Privacy</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/cookie-en">Cookies</a> · <a href="/impressum-en">Impressum</a></p>
 </footer>

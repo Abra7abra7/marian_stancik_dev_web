@@ -1,17 +1,17 @@
 # Podmienky používania webu a bezplatných nástrojov
 
-*Verzia 3.2 · Účinnosť od 4. decembra 2026*
+*Verzia 3.3 · Účinnosť od 24. decembra 2026*
 
-Pre webovú stránku https://marianstancik.dev
+Pre webovú stránku https://www.marianstancik.dev
 
 ## 1. Poskytovateľ a prevádzkovateľ
 
-- **Prevádzkovateľ:** Marian Stancik — fyzická osoba – podnikateľ (živnostník)
+- **Prevádzkovateľ:** Marián Stančík — fyzická osoba – podnikateľ (živnostník)
 - **Miesto podnikania:** Černákova 2046/8, 977 01 Brezno, Slovenská republika
 - **IČO:** 57068917 | **DIČ:** 1082585075 | neplatiteľ DPH
 - **Živnostenský register:** Okresný úrad Brezno, č. 630-22847
 - **Kontakt:** marianstancik@agentmail.to (agentom spravovaný) · info@marianstancik.dev (doménový odosielací/prichádzajúci)
-- **Web:** https://marianstancik.dev (hosting: Cloudflare Pages)
+- **Web:** https://www.marianstancik.dev (hosting: Cloudflare Pages)
 
 Web **nepredáva** tovary ani služby, neprijíma platby ani objednávky; neuzatvára sa tu kúpna alebo iná zaplatená zmluva.
 
@@ -42,7 +42,7 @@ Tieto Podmienky upravujú bezplatné používanie:
 
 5.1 Bezplatné nástroje a obsah sú poskytované „také, aké sú“ (AS-IS), bez záruk akéhokoľvek druhu v rozsahu dovolenom právom.
 
-5.2 Vo vzťahoch s podnikateľmi sa rozsah náhrady škody riadi zákonom č. 513/1991 Zb. (Obchodný zákonník); nahrádza sa skutočná škoda a ušlý zisk, avšak nenahrádza sa škoda presahujúca škodu, ktorú povinná strana v čase vzniku záväzkového vzťahu predvídala alebo mohla predvídať (§ 379 Obchodného zákonníka). Dohoda, ktorou by sa niekto vopred vzdal práv, ktoré môžu vzniknúť až v budúcnosti, je neplatná (§ 574 ods. 2 OZ); preto zodpovednosť za škodu spôsobenú úmyselným konaním proti dobrým mravom nemožno vylúčiť — za takto spôsobenú škodu zodpovedá ten, kto ju spôsobil (§ 424 OZ, zákon č. 40/1964 Zb.). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení); zodpovednosť za inú škodu je vymedzená § 420 – § 422 OZ. Zmluvnou pokutou možno náhradu škody obmedziť len v rozsahu podľa § 545 ods. 2 OZ.
+5.2 Vo vzťahoch s podnikateľmi sa rozsah náhrady škody riadi zákonom č. 513/1991 Zb. (Obchodný zákonník); nahrádza sa skutočná škoda a ušlý zisk, avšak nenahrádza sa škoda presahujúca škodu, ktorú povinná strana v čase vzniku záväzkového vzťahu predvídala alebo mohla predvídať (§ 379 Obchodného zákonníka). Dohoda, ktorou by sa niekto vopred vzdal práv, ktoré môžu vzniknúť až v budúcnosti, je neplatná (§ 574 ods. 2 OZ); preto zodpovednosť za škodu spôsobenú úmyselným konaním proti dobrým mravom alebo hrubou nedbanlivosťou nemožno vylúčiť — za takto spôsobenú škodu zodpovedá ten, kto ju spôsobil (§ 424 OZ, zákon č. 40/1964 Zb.). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení); zodpovednosť za inú škodu je vymedzená § 420 – § 422 OZ. Zmluvnou pokutou možno náhradu škody obmedziť len v rozsahu podľa § 545 ods. 2 OZ.
 
 5.3 Prevádzkovateľ nezodpovedá za obsah externých odkazov a za služby tretích strán (Cloudflare, e-mail provider), ani za občasné prerušenia dostupnosti.
 
@@ -70,6 +70,6 @@ Tieto Podmienky upravujú bezplatné používanie:
 
 ---
 
-© 2026 Marian Stancik · Všetky práva vyhradené · Účinnosť od 4. decembra 2026
+© 2026 Marián Stančík · Všetky práva vyhradené · Účinnosť od 24. decembra 2026
 
 [Terms (EN)](/terms) · [Ochrana údajov](/privacy-sk) · [Cookies](/cookie) · [Impressum](/impressum)

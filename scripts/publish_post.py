@@ -198,7 +198,7 @@ footer a:hover{{color:#B79970}}
 .wa-dot{{width:8px;height:8px;border-radius:50%;background:#25D366;display:inline-block}}
 @media(max-width:600px){{article{{padding:32px 0 60px}}}}
 </style>
-<script defer src="/js/posthog.min.js?v=consent6"></script>
+<script defer src="/js/posthog.min.js?v=consent7"></script>
 </head>
 <body>
 

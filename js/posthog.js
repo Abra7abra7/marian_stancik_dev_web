@@ -146,6 +146,7 @@
       capture_pageview: true,
       capture_pageleave: true,
       autocapture: true,
+      mask_all_text: true,
       disable_session_recording: true
     });
     window.posthog.opt_in_capturing();

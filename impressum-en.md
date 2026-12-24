@@ -1,12 +1,12 @@
 # Impressum — Website Operator
 
-*Version 3.2 · Effective from 4 December 2026*
+*Version 3.3 · Effective from 24 December 2026*
 
 ## 1. Website Operator & Information Society Service Provider
 
 Pursuant to § 4 of Act No. 22/2004 Coll. on Electronic Commerce (as amended; transposing Art. 5 of Directive 2000/31/EC) and § 3a of Act No. 513/1991 Coll. (Commercial Code):
 
-- **Name:** Marian Stancik
+- **Name:** Marián Stančík (Marian Stancik)
 - **Legal form:** Sole Proprietor (natural person – entrepreneur)
 - **Place of business:** Černákova 2046/8, 977 01 Brezno, Slovak Republic
 - **Business ID (IČO):** 57 068 917
@@ -42,5 +42,5 @@ Office for Personal Data Protection of the Slovak Republic, Hraničná 12, 820 0
 
 Privacy Policy · Cookie & Storage Policy · Terms of Use · Disclaimer.
 
-© 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+© 2026 Marian Stancik · All rights reserved · Effective from 24 December 2026
 [Impressum (SK)](/impressum) · [Privacy](/privacy) · [Terms](/terms) · [Disclaimer](/disclaimer) · [Cookies](/cookie-en)

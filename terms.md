@@ -1,17 +1,17 @@
 # Terms of Use (Website & Free Tools)
 
-*Version 3.2 · Effective from 4 December 2026*
+*Version 3.3 · Effective from 24 December 2026*
 
-For website https://marianstancik.dev
+For website https://www.marianstancik.dev
 
 ## 1. Provider & Operator
 
-- **Operator:** Marian Stancik — Sole Proprietor (natural person – entrepreneur)
+- **Operator:** Marián Stančík (Marian Stancik) — Sole Proprietor (natural person – entrepreneur)
 - **Place of business:** Černákova 2046/8, 977 01 Brezno, Slovak Republic
 - **Business ID (IČO):** 57068917 | **Tax ID (DIČ):** 1082585075 | Non-VAT payer
 - **Trade Register:** District Office Brezno, No. 630-22847
 - **Contact:** marianstancik@agentmail.to (agent-managed) · info@marianstancik.dev (domain outbound/inbound)
-- **Web:** https://marianstancik.dev (hosting: Cloudflare Pages)
+- **Web:** https://www.marianstancik.dev (hosting: Cloudflare Pages)
 
 The website does not sell goods or services and accepts no payments or orders; no purchase or other paid contract is concluded here.
 
@@ -42,7 +42,7 @@ These Terms govern the free use of:
 
 5.1 The free tools and content are provided "as is", without warranties of any kind to the extent permitted by law.
 
-5.2 In dealings with businesses, the scope of damages is governed by Act No. 513/1991 Coll. (Commercial Code); actual damage and lost profit are recoverable, but damage exceeding the amount that the liable party foresaw or could have foreseen at the time the contractual relationship arose is not recoverable (§ 379 of the Commercial Code). An agreement by which a person waives in advance rights that may arise only in the future is invalid (§ 574(2) of the Civil Code); therefore liability for damage caused by an intentional act contrary to good morals cannot be excluded — a person who causes such damage is liable for it (§ 424 of the Civil Code, Act No. 40/1964 Coll.). In relation to consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply; liability for other damage is defined by §§ 420–422 of the Civil Code. Damages may be limited by a contractual penalty only to the extent set out in § 545(2) of the Civil Code.
+5.2 In dealings with businesses, the scope of damages is governed by Act No. 513/1991 Coll. (Commercial Code); actual damage and lost profit are recoverable, but damage exceeding the amount that the liable party foresaw or could have foreseen at the time the contractual relationship arose is not recoverable (§ 379 of the Commercial Code). An agreement by which a person waives in advance rights that may arise only in the future is invalid (§ 574(2) of the Civil Code); therefore liability for damage caused by an intentional act contrary to good morals or by gross negligence cannot be excluded — a person who causes such damage is liable for it (§ 424 of the Civil Code, Act No. 40/1964 Coll.). In relation to consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply; liability for other damage is defined by §§ 420–422 of the Civil Code. Damages may be limited by a contractual penalty only to the extent set out in § 545(2) of the Civil Code.
 
 5.3 The operator is not responsible for the content of external links or for third-party services (Cloudflare, e-mail provider), or for occasional interruptions of availability.
 
@@ -64,7 +64,7 @@ These Terms govern the free use of:
 
 7.4 Severability: If any provision of these Terms becomes invalid or unenforceable under mandatory EU or Slovak law, the remaining provisions remain in full force and effect.
 
-**Citation sources:** § 39, § 40, § 87 et seq. of Act No. 185/2015 Coll.; §§ 420–424 of Act No. 40/1964 Coll.; §§ 19–20 of Act No. 108/2024 Coll.; Art. 50 of Regulation (EU) 2024/1689 (applicable from 2 August 2026). All citations in force as of 4 December 2026 (verified via Slov-Lex/EUR-Lex).
+**Citation sources:** § 39, § 40, § 87 et seq. of Act No. 185/2015 Coll.; §§ 420–424 of Act No. 40/1964 Coll.; §§ 19–20 of Act No. 108/2024 Coll.; Art. 50 of Regulation (EU) 2024/1689 (applicable from 2 August 2026). All citations in force as of 24 December 2026 (verified via Slov-Lex/EUR-Lex).
 
-© 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+© 2026 Marian Stancik · All rights reserved · Effective from 24 December 2026
 [Podmienky (SK)](/terms-sk) · [Privacy](/privacy) · [Disclaimer](/disclaimer) · [Cookies](/cookie-en) · [Impressum](/impressum-en)

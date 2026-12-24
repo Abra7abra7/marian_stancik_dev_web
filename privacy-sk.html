@@ -34,6 +34,9 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
 <style>
+html { color-scheme: dark; }
+.skip-link { position: absolute; top: -100px; left: 16px; background: #A88A62; color: #0D1520; padding: 10px 16px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none; z-index: 9999; }
+.skip-link:focus { top: 16px; outline: 2px solid #D1B27F; outline-offset: 2px; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 2rem 1.25rem; color: #F4F7FB; background: radial-gradient(ellipse 90% 55% at 50% 0%, #18253A 0%, #0D1520 45%, #090F18 100%) no-repeat fixed; background-color: #0D1520; color: #F4F7FB; }
 h1, h2, h3 { color: #A88A62; }
 h1 { font-size: 2rem; border-bottom: 2px solid #A88A62; padding-bottom: 0.5rem; }
@@ -53,27 +56,27 @@ a:hover { color: #B79970; }
 .back-link:hover { color: #A88A62; }
 @media (max-width: 480px) { body { padding: 1.5rem 1rem; } h1 { font-size: 1.5rem; } table, th, td { font-size: 0.78rem; padding: 6px 4px; } }
 </style>
-<script defer src="/js/posthog.min.js?v=consent6"></script>
+<script defer src="/js/posthog.min.js?v=consent7"></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 
 <a href="/sk/" class="back-link">← Späť na marianstancik.dev</a>
 
 <h1>Zásady ochrany osobných údajov (Privacy Policy)</h1>
-<p><em>Verzia 3.2 · Účinnosť od 4. decembra 2026</em></p>
-<p>Pre webovú stránku https://marianstancik.dev</p>
+<p><em>Verzia 3.3 · Účinnosť od 24. decembra 2026</em></p>
+<p>Pre webovú stránku https://www.marianstancik.dev</p>
 <h2>1. Prevádzkovateľ (správca osobných údajov)</h2>
 <p>Správcom osobných údajov podľa čl. 4 bodu 7 nariadenia (EÚ) 2016/679 (GDPR) a § 5 písm. o) zákona č. 18/2018 Z. z. o ochrane osobných údajov je:</p>
 <ul>
-<li><strong>Prevádzkovateľ:</strong> Marian Stancik — fyzická osoba – podnikateľ (živnostník)</li>
+<li><strong>Prevádzkovateľ:</strong> Marián Stančík — fyzická osoba – podnikateľ (živnostník)</li>
 <li><strong>Miesto podnikania:</strong> Černákova 2046/8, 977 01 Brezno, Slovenská republika</li>
 <li><strong>IČO:</strong> 57068917 | <strong>DIČ:</strong> 1082585075 | neplatiteľ DPH</li>
 <li><strong>Živnostenský register:</strong> Okresný úrad Brezno, č. 630-22847</li>
 <li><strong>Kontakt na GDPR:</strong> marianstancik@agentmail.to (agentom spravovaný) · info@marianstancik.dev (doménový odosielací/prichádzajúci)</li>
-<li><strong>Web:</strong> https://marianstancik.dev</li>
+<li><strong>Web:</strong> https://www.marianstancik.dev</li>
 </ul>
 <h2>2. Aké osobné údaje spracúvame a na aký účel</h2>
 <p>Táto stránka nepredáva výrobky ani služby a spracúva osobné údaje dobrovoľne iba cez prihlasovací formulár (<code>#leadForm</code>) a priame kontaktné kanály (viď nižšie). Blog a knižnica promptov osobné údaje nezhromažďujú.</p>
@@ -111,7 +114,7 @@ a:hover { color: #B79970; }
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Confirmed</strong> (dvojitý opt-in potvrdený)</td>
-<td style="text-align: left;">Do odvolania súhlasu (odpoveďou na e-mail alebo žiadosťou na <code>marianstancik@agentmail.to</code>; po odoslaní Starter Kitu sa ďalšie hromadné e-maily neposielajú) + najviac 6 mesiacov evidencie súhlasu na preukázanie splnenia povinností podľa čl. 5 ods. 2 GDPR</td>
+<td style="text-align: left;">Pri zdroji <code>starter-kit</code> (<code>/tools/</code>, <code>/tools/starter-kit</code>) ide len o <strong>2 automatické e-maily</strong> (potvrdzovací odkaz + odkaz na stiahnutie Starter Kitu <code>.md</code>) bez ďalších hromadných e-mailov; pri zdroji <code>homepage-newsletter</code> (<code>/</code>) aj prípadné občasné novinky o AI agentoch a bezplatných nástrojoch. Súhlas možno kedykoľvek odvolať <strong>1 klikom cez odkaz v e-maile</strong> (<code>/api/unsubscribe</code>, hlavička RFC 8058 <code>List-Unsubscribe</code>), odpoveďou alebo žiadosťou na <code>marianstancik@agentmail.to</code>. Evidencia súhlasu sa uchováva najviac 6 mesiacov po odvolaní na preukázanie splnenia povinností podľa čl. 5 ods. 2 GDPR</td>
 </tr>
 </tbody>
 </table>
@@ -164,8 +167,8 @@ a:hover { color: #B79970; }
 <td style="text-align: left;">Írsko (EÚ) / USA (DPA + SCC)</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Google Workspace / Google Ireland Ltd.</strong> (Gmail, Calendar, Meet)</td>
-<td style="text-align: left;">Rezervácia dobrovoľných 20-minútových hovorov a príjem preposlaných správ/notifikácií. Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF).</td>
+<td style="text-align: left;"><strong>Google Workspace / Google Ireland Ltd.</strong> (Calendar, Meet)</td>
+<td style="text-align: left;">Rezervácia dobrovoľných 20-minútových hovorov cez Google Calendar/Meet (doménové a transakčné e-maily bežia výhradne cez Resend EU a AgentMail). Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF).</td>
 <td style="text-align: left;">Írsko (EÚ) / USA (DPF + SCC)</td>
 </tr>
 <tr>
@@ -213,7 +216,7 @@ a:hover { color: #B79970; }
 <hr>
 <footer>
 <p style="font-size:0.8rem; color:#7A6A5A; text-align:center;">
-  © 2026 Marian Stancik · Všetky práva vyhradené · Účinnosť od 4. decembra 2026
+  © 2026 Marián Stančík · Všetky práva vyhradené · Účinnosť od 24. decembra 2026
 </p>
 
 <p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/privacy">Privacy (EN)</a> · <a href="/terms-sk">Podmienky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/cookie">Cookies</a> · <a href="/impressum">Impressum</a></p>

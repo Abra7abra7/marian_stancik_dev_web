@@ -1,12 +1,12 @@
 # Vyhlásenie o vylúčení zodpovednosti (Disclaimer)
 
-*Verzia 3.2 · Účinnosť od 4. decembra 2026*
+*Verzia 3.3 · Účinnosť od 24. decembra 2026*
 
 ## 1. Povaha webu a prevádzkovateľ
 
 Táto stránka (marianstancik.dev) je osobný a podnikateľský web Mariána Stančíka — developera AI agentov a autonómnych systémov.
 
-- **Prevádzkovateľ:** Marian Stancik — fyzická osoba – podnikateľ
+- **Prevádzkovateľ:** Marián Stančík — fyzická osoba – podnikateľ
 - **Miesto podnikania:** Černákova 2046/8, 977 01 Brezno, Slovenská republika
 - **IČO:** 57068917 | **DIČ:** 1082585075 | neplatiteľ DPH
 - **Živnostenský register:** Okresný úrad Brezno, č. 630-22847
@@ -29,7 +29,7 @@ Všetok obsah (blogy, benchmarky, ukážky kódu, analýzy) je výlučne informa
 
 4.1 Obsah je poskytovaný „taký, aký je“ (AS-IS), bez záruk v rozsahu dovolenom právom.
 
-4.2 Vo vzťahoch s podnikateľmi sa rozsah náhrady škody riadi zákonom č. 513/1991 Zb. (Obchodný zákonník); nahrádza sa skutočná škoda a ušlý zisk, avšak nenahrádza sa škoda presahujúca škodu, ktorú povinná strana v čase vzniku záväzkového vzťahu predvídala alebo mohla predvídať (§ 379 Obchodného zákonníka). Zodpovednosť za škodu spôsobenú úmyselným konaním proti dobrým mravom nemožno vylúčiť ani obmedziť — za takto spôsobenú škodu zodpovedá ten, kto ju spôsobil (§ 424 OZ, zákon č. 40/1964 Zb.; predbežné vzdanie sa budúcich práv je neplatné podľa § 574 ods. 2 OZ). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení).
+4.2 Vo vzťahoch s podnikateľmi sa rozsah náhrady škody riadi zákonom č. 513/1991 Zb. (Obchodný zákonník); nahrádza sa skutočná škoda a ušlý zisk, avšak nenahrádza sa škoda presahujúca škodu, ktorú povinná strana v čase vzniku záväzkového vzťahu predvídala alebo mohla predvídať (§ 379 Obchodného zákonníka). Zodpovednosť za škodu spôsobenú úmyselným konaním proti dobrým mravom alebo hrubou nedbanlivosťou nemožno vylúčiť ani obmedziť — za takto spôsobenú škodu zodpovedá ten, kto ju spôsobil (§ 424 OZ, zákon č. 40/1964 Zb.; predbežné vzdanie sa budúcich práv je neplatné podľa § 574 ods. 2 OZ). Vo vzťahu k spotrebiteľom platia kogentné ustanovenia Občianskeho zákonníka (zák. č. 40/1964 Zb. v platnom znení).
 
 4.3 Vo vzťahoch s podnikateľmi (ObchZ, č. 513/1991 Zb.) sa použijú zákonné pravidlá zodpovednosti; nič tu neobmedzuje zmluvnú ochranu dohodnutú v individuálnej zmluve.
 
@@ -45,8 +45,12 @@ Všetok obsah (blogy, benchmarky, ukážky kódu, analýzy) je výlučne informa
 
 Upravuje právo Slovenskej republiky; spory podliehajú príslušným súdom SR.
 
+**Salvatórna doložka:** Ak sa niektoré ustanovenie tohto vyhlásenia stane neplatným alebo nevymáhateľným podľa kogentných predpisov práva EÚ alebo SR, zostávajú ostatné ustanovenia v plnej platnosti.
+
 ---
 
-Anglické znenie je k dispozícii na [marianstancik.dev/disclaimer](/disclaimer).
+© 2026 Marián Stančík · Všetky práva vyhradené · Účinnosť od 24. decembra 2026
+
+Anglické znenie je k dispozícii na [www.marianstancik.dev/disclaimer](/disclaimer).
 
 [Ochrana údajov](/privacy-sk) · [Podmienky](/terms-sk) · [Cookies](/cookie) · [Impressum](/impressum)
