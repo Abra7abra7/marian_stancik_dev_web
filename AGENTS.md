@@ -43,9 +43,8 @@ Full brand voice & positioning live in [`.agents/product-marketing.md`](.agents/
   - `functions/api/subscribe.js` + `functions/api/confirm.js` + `functions/api/unsubscribe.js` — Strict **GDPR double opt-in** Starter Kit delivery (`.md` bundles in `downloads/`) + **1-click Art. 7(3)/17 consent withdrawal & RFC 8058 `List-Unsubscribe`** with constant-time HMAC-SHA256 verification (`crypto.subtle.verify`), honeypot, server-side `consent === true` check, strict `OPTIN_SECRET` requirement, optional Cloudflare Turnstile (`TURNSTILE_SECRET_KEY`), and EU AI Act Art. 50 footer disclosures.
   - `functions/api/resend-inbound.js` — Verified (`Svix` HMAC-SHA256 + 5-min replay window) `POST /api/resend-inbound` webhook for Resend `email.received` events; fetches full inbound message via Resend Receiving API and forwards to `ADMIN_EMAIL` (`marianstancik@agentmail.to`) with `Reply-To` set to the original sender.
   - Required Cloudflare Pages **Production** Environment Variables (names only — never commit values): `RESEND_API_KEY` (Secret), `RESEND_WEBHOOK_SECRET` (Secret), `OPTIN_SECRET` (Secret), `ADMIN_EMAIL` (Text, e.g. `marianstancik@agentmail.to`). Optional: `EMAIL_FROM`, `EMAIL_REPLY_TO`, `AGENT_FORWARD_EMAIL`, `TURNSTILE_SECRET_KEY`.
-- **Analytics, Monthly Report & DNS:**
-  - **Cloudflare Web Analytics** (cookieless, zero `localStorage` / cookies, no cookie banner needed, Core Web Vitals LCP/INP/CLS) via `static.cloudflareinsights.com/beacon.min.js` on all content, legal, and blog pages.
-  - **Monthly Analytics Email Report:** `.github/workflows/monthly-analytics-report.yml` runs on the last day of each month at **18:00 UTC** (or manually via `workflow_dispatch`), executes `scripts/monthly_analytics_report.py` (stdlib-only Python querying Cloudflare GraphQL Analytics API), and emails the aggregated Slovak report via Resend EU to `REPORT_EMAIL` (default `marianstancik@agentmail.to`). Required GitHub Secrets: `CLOUDFLARE_API_TOKEN` (*Account Analytics: Read* + *Zone Analytics: Read*) and `RESEND_API_KEY`.
+- **Analytics & DNS:**
+  - **Cloudflare Web Analytics** (cookieless, zero `localStorage` / cookies, no cookie banner needed, Core Web Vitals LCP/INP/CLS) via `static.cloudflareinsights.com/beacon.min.js` on all content, legal, and blog pages. Stats are viewed directly in Cloudflare Dashboard.
   - **Cloudflare DNS** (`marianstancik.dev`) — Cloudflare Pages CNAMEs (`@`, `www`), Resend EU Ireland MX/SPF/DKIM/DMARC (`inbound-smtp.eu-west-1.amazonaws.com` + `send.marianstancik.dev`), Google Search Console TXT, and Cloudflare CAA records.
 - **Decommissioned / Removed Services:**
   - **Decommissioned / Removed Services & Legacy Files:** PostHog EU (`js/posthog.js`, `css/consent.css`, cookie consent banner), legacy Hetzner CRM webhook, Umami analytics, legacy Cloudflare Worker (`api.marianstancik.dev`), `/api/geo-check`, `/api/invoice/[id]`, Gmail API fallback (`functions/api/_gmail.js`), `cloudflare/`, `apps-script/`, `images/drone/`, `images/ig/`, legacy root `locales/{en,sk,de,pl}.json`, 26 obsolete scripts, `logo-ascentia.*`, unused favicons/`browserconfig.xml`, Vercel, `app.marianstancik.dev`, `hpi.marianstancik.dev`, and Stripe product pages.
@@ -82,8 +81,8 @@ robots.txt, sitemap.xml, rss.xml # SEO & AI crawler discovery (sitemap.xml exclu
 privacy*.{html,md}, disclaimer*.{html,md}, terms*.{html,md}, cookie*.{html,md}, impressum*.{html,md}  # Legal pages (EN+SK, v3.3, AI Act meta)
 functions/                       # Cloudflare Pages Functions (_middleware.js, api/_email.js, subscribe.js, confirm.js, unsubscribe.js, resend-inbound.js)
 downloads/                       # Downloadable Starter Kit .md bundles (ai-agent-starter-kit-en.md, ai-agent-starter-kit-sk.md)
-scripts/                         # dev_server.py, build_i18n.py, check_i18n.py, verify_site.py, minify_js.mjs, sync_site.py, publish_post.py, generate_blog_draft.py, monthly_analytics_report.py
-.github/workflows/               # auto-blog.yml (Mon/Thu + manual PR generator), indexnow-on-merge.yml (auto Bing/Seznam/Yandex ping), monthly-analytics-report.yml (last day of month Cloudflare -> Resend summary)
+scripts/                         # dev_server.py, build_i18n.py, check_i18n.py, verify_site.py, minify_js.mjs, sync_site.py, publish_post.py, generate_blog_draft.py
+.github/workflows/               # auto-blog.yml (Mon/Thu + manual PR generator), indexnow-on-merge.yml (auto Bing/Seznam/Yandex ping)
 ```
 
 ---

@@ -94,6 +94,8 @@ def test_legacy_dirs_and_scripts_removed():
         "cloudflare", "apps-script", "images/drone", "images/ig",
         "scripts/agency_report.py", "js/posthog.js", "js/posthog.min.js",
         "css/consent.css", "css/consent.min.css",
+        ".github/workflows/monthly-analytics-report.yml",
+        "scripts/monthly_analytics_report.py",
     ):
         assert not (REPO / rel).exists(), f"Decommissioned path still exists: {rel}"
 
@@ -112,9 +114,6 @@ def test_cloudflare_web_analytics_replaces_posthog():
         txt = (REPO / name).read_text(encoding="utf-8")
         assert "Cloudflare Web Analytics" in txt, f"{name} missing Cloudflare Web Analytics"
         assert "posthog" not in txt.lower(), f"{name} still mentions PostHog"
-
-    assert (REPO / ".github" / "workflows" / "monthly-analytics-report.yml").is_file()
-    assert (REPO / "scripts" / "monthly_analytics_report.py").is_file()
 
 
 # --- 5. Legal compliance & no personal Gmail exposure ---

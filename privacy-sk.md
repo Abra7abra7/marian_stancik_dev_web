@@ -37,7 +37,7 @@ Táto stránka nepredáva výrobky ani služby a spracúva osobné údaje dobrov
 | Účel | Kategória údajov | Právny základ | Doba uchovania |
 | --- | --- | --- | --- |
 | Bezpečnosť a ochrana infraštruktúry (Cloudflare) | IP adresa, časová pečiatka, user-agent, HTTP status | Oprávnený záujem — čl. 6 ods. 1 písm. f) GDPR (kybernetická bezpečnosť, ochrana pred zneužitím) | Do 90 dní v rotujúcich logoch |
-| Bez-cookie meranie návštevnosti a výkonu (**Cloudflare Web Analytics**) | Agregované zobrazenia stránok, návštevy, referrer, krajina, typ zariadenia a Core Web Vitals (LCP, INP, CLS) — **bez cookies, localStorage a profilovania jednotlivcov** | Oprávnený záujem — čl. 6 ods. 1 písm. f) GDPR (meranie čítanosti, kvality a rýchlosti webu) | Agregované dáta v Cloudflare; mesačný súhrn e-mailom prevádzkovateľovi bez osobných údajov |
+| Bez-cookie meranie návštevnosti a výkonu (**Cloudflare Web Analytics**) | Agregované zobrazenia stránok, návštevy, referrer, krajina, typ zariadenia a Core Web Vitals (LCP, INP, CLS) — **bez cookies, localStorage a profilovania jednotlivcov** | Oprávnený záujem — čl. 6 ods. 1 písm. f) GDPR (meranie čítanosti, kvality a rýchlosti webu) | Agregované dáta v Cloudflare (bez osobných údajov) |
 
 ### 2.3 Priamy kontakt (WhatsApp, agentom spravovaný e-mail a Google Calendar/Meet)
 

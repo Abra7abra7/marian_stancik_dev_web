@@ -22,7 +22,7 @@ Pursuant to § 109(8) of Act No. 452/2021 Coll. (as amended; transposing Art. 5(
 
 - This website uses **Cloudflare Web Analytics** (`static.cloudflareinsights.com/beacon.min.js`), which sets **no cookies, no localStorage, and no sessionStorage** and does not fingerprint visitors.
 - Only aggregated statistics are collected (page views, visits, referrer, country, device type, browser, and Core Web Vitals: LCP, INP, CLS) under legitimate interest (Art. 6(1)(f) GDPR).
-- No cross-site tracking, profiling, or remarketing. A monthly aggregated summary with zero personal data is emailed to the operator.
+- No cross-site tracking, profiling, or remarketing.
 
 ### C. What the website DOES NOT USE
 
