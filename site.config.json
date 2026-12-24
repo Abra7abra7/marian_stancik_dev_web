@@ -6,8 +6,9 @@
     "email": "marianstancik@agentmail.to",
     "defaultLanguage": "en",
     "languages": [
-      { "code": "en", "name": "English", "dir": "" },
+      { "code": "en", "name": "English", "dir": "en" },
       { "code": "sk", "name": "Slovenčina", "dir": "sk" },
+      { "code": "cs", "name": "Čeština", "dir": "cs" },
       { "code": "de", "name": "Deutsch", "dir": "de" },
       { "code": "pl", "name": "Polski", "dir": "pl" }
     ]
@@ -17,16 +18,18 @@
     "avatar": "/profile.webp",
     "avatarBig": "/profile-big.webp",
     "roles": {
-      "en": "AI Agent Developer & Autonomous Systems Builder",
-      "sk": "Vývojár AI agentov a autonómnych systémov",
-      "de": "KI-Agenten-Entwickler & Autonome Systeme",
-      "pl": "Deweloper Agentów AI i Systemów Autonomicznych"
+      "en": "AI Agent Builder & Orchestrator",
+      "sk": "Tvorca a manažér AI agentov",
+      "cs": "Tvůrce a správce AI agentů",
+      "de": "KI-Agenten-Entwickler & Orchestrator",
+      "pl": "Twórca i opiekun agentów AI"
     },
     "tagline": {
-      "en": "I build AI agents that run your processes.",
-      "sk": "Staviam AI agentov, ktorí riadia vaše procesy.",
-      "de": "Ich baue KI-Agenten, die Ihre Prozesse steuern.",
-      "pl": "Buduję agentów AI, którzy zarządzają Twoimi procesami."
+      "en": "I build AI agents to win back time — and measure the result.",
+      "sk": "Staviam AI agentov, aby si mal viac času — a vedel to zmerať.",
+      "cs": "Stavím AI agenty, abys měl víc času — a uměl to změřit.",
+      "de": "Ich baue KI-Agenten, die Zeit zurückgewinnen — und das Ergebnis messbar machen.",
+      "pl": "Buduję agentów AI, aby odzyskać czas — i zmierzyć realny efekt."
     },
     "socials": {
       "x": "https://x.com/marian_s_ai",
@@ -35,16 +38,8 @@
       "linkedin": "https://www.linkedin.com/in/marian-stancik-924b41298/",
       "threads": "https://www.threads.net/@marian_stancik"
     },
-    "bookingUrl": "https://calendar.app.google/hu1vx3nqLgK65u5C7?utm_source=marianstancik.dev&utm_medium=booking_widget&utm_campaign=contact",
-    "geo": {
-      "city": "Bratislava",
-      "country": "Slovakia",
-      "countryCode": "SK",
-      "coordinates": {
-        "latitude": 48.1486,
-        "longitude": 17.1077
-      }
-    }
+    "whatsapp": "https://wa.me/421940377855",
+    "bookingUrl": "https://calendar.app.google/hu1vx3nqLgK65u5C7"
   },
   "operator": {
     "name": "Marián Stančík",
@@ -60,192 +55,7 @@
     "tradeRegister": "Okresný úrad Brezno, č. ŽR: 630-22847",
     "tradeRegisterDate": "2025-06-27",
     "email": "marianstancik@agentmail.to",
-    "website": "https://marianstancik.dev",
-    "bank": "Tatra banka a.s.",
-    "iban": "SK60 1100 0000 0029 4827 4072",
-    "swift": "TATRSKBX"
+    "website": "https://www.marianstancik.dev"
   },
-  "products": [
-    {
-      "id": "geo-audit",
-      "price": 199,
-      "currency": "EUR",
-      "title": {
-        "en": "AI GEO Audit",
-        "sk": "AI GEO Audit",
-        "de": "KI-GEO-Audit",
-        "pl": "Audyt AI GEO"
-      },
-      "subtitle": {
-        "en": "For Perplexity, ChatGPT, Claude & Google SGE visibility",
-        "sk": "Pre viditeľnosť v Perplexity, ChatGPT, Claude a Google SGE",
-        "de": "Für Sichtbarkeit in Perplexity, ChatGPT, Claude & Google SGE",
-        "pl": "Dla widoczności w Perplexity, ChatGPT, Claude i Google SGE"
-      },
-      "delivery": {
-        "en": "Delivered in 48 hours · PDF Report + Code snippets",
-        "sk": "Doručenie do 48 hodín · PDF report + kódové ukážky",
-        "de": "Lieferung in 48 Stunden · PDF-Bericht + Code-Snippets",
-        "pl": "Dostawa w 48 godzin · Raport PDF + fragmenty kodu"
-      },
-      "stripeTestUrl": "https://buy.stripe.com/test_3cI9AT73SaTmfsKcTE1Fe00",
-      "stripeLiveUrl": "https://buy.stripe.com/test_3cI9AT73SaTmfsKcTE1Fe00"
-    },
-    {
-      "id": "web-readiness",
-      "price": 200,
-      "currency": "EUR",
-      "title": {
-        "en": "AI Web Readiness Scan",
-        "sk": "AI Scan Pripravenosti Webu",
-        "de": "KI-Web-Readiness-Scan",
-        "pl": "Skan Gotowości Sieciowej AI"
-      },
-      "subtitle": {
-        "en": "Technical compliance checklist: GDPR, Terms, AI Act disclosure & Cookies",
-        "sk": "Technický checklist: GDPR, Podmienky, AI Act označenie a Cookies",
-        "de": "Technischer Compliance-Check: DSGVO, AGB, KI-Gesetz & Cookies",
-        "pl": "Techniczna lista kontrolna: RODO, Regulamin, Ustawa o AI i Cookies"
-      },
-      "delivery": {
-        "en": "Delivered in 48 hours · Automated report + Remediation checklist",
-        "sk": "Doručenie do 48 hodín · Automatizovaný report + checklist opráv",
-        "de": "Lieferung in 48 Stunden · Automatisierter Bericht + Checkliste",
-        "pl": "Dostawa w 48 godzin · Zautomatyzovaný raport + lista poprawek"
-      },
-      "stripeTestUrl": "https://buy.stripe.com/test_4gMdR93RG9Pi2FYf1M1Fe01",
-      "stripeLiveUrl": "https://buy.stripe.com/test_4gMdR93RG9Pi2FYf1M1Fe01"
-    },
-    {
-      "id": "full-combo",
-      "price": 300,
-      "currency": "EUR",
-      "featured": true,
-      "title": {
-        "en": "Full Web Audit (GEO + Readiness)",
-        "sk": "Kompletný Web Audit (GEO + Pripravenosť)",
-        "de": "Vollständiges Web-Audit (GEO + Readiness)",
-        "pl": "Pełny Audyt Sieciowy (GEO + Gotowość)"
-      },
-      "subtitle": {
-        "en": "Both audits combined: Complete AI search discoverability + regulatory readiness",
-        "sk": "Kombinácia oboch auditov: Kompletná AI viditeľnosť + technická pripravenosť",
-        "de": "Beide Audits kombiniert: Vollständige KI-Sichtbarkeit + Compliance",
-        "pl": "Połączenie obu audytów: Pełna widoczność AI + gotowość regulacyjna"
-      },
-      "delivery": {
-        "en": "Delivered in 48 hours · Complete dual report + 30-min strategy call",
-        "sk": "Doručenie do 48 hodín · Kompletný duálny report + 30-min konzultácia",
-        "de": "Lieferung in 48 Stunden · Vollständiger Doppelbericht + 30-Min. Call",
-        "pl": "Dostawa w 48 godzin · Kompletny podwójny raport + 30-min rozmowa"
-      },
-      "stripeTestUrl": "https://buy.stripe.com/test_fZu9ATbk8bXq4O6dXI1Fe02",
-      "stripeLiveUrl": "https://buy.stripe.com/test_fZu9ATbk8bXq4O6dXI1Fe02"
-    },
-    {
-      "id": "custom-agent",
-      "price": 500,
-      "currency": "EUR",
-      "isDeposit": true,
-      "title": {
-        "en": "Custom Autonomous Agent",
-        "sk": "Autonómny AI Agent na Mieru",
-        "de": "Individueller Autonomer KI-Agent",
-        "pl": "Dedykowany Autonomiczny Agent AI"
-      },
-      "subtitle": {
-        "en": "Hermes Agent loops, custom MCP tools, cron pipelines & C2 Telegram bridges",
-        "sk": "Hermes Agent slučky, vlastné MCP nástroje, cron pipeline a C2 Telegram mosty",
-        "de": "Hermes-Agent-Schleifen, MCP-Tools, Cron-Pipelines & Telegram-Bridges",
-        "pl": "Pętle Agenta Hermes, narzędzia MCP, potoki cron i integracje Telegram"
-      },
-      "delivery": {
-        "en": "Deposit €500 · 30-min discovery call included · Full spec before development",
-        "sk": "Záloha €500 · V cene 30-min discovery call · Kompletná špecifikácia pred vývojom",
-        "de": "Anzahlung €500 · Inklusive 30-Min. Discovery-Call · Vollständige Spezifikation",
-        "pl": "Zaliczka €500 · W cenie 30-min rozmowa wstępna · Pełna specyfikacja"
-      },
-      "stripeTestUrl": "https://buy.stripe.com/test_eVq5kD0Fu7Ha1BU7zk1Fe03",
-      "stripeLiveUrl": "https://buy.stripe.com/test_eVq5kD0Fu7Ha1BU7zk1Fe03"
-    },
-    {
-      "id": "geo-monitoring",
-      "price": 49,
-      "currency": "EUR",
-      "recurring": "month",
-      "title": {
-        "en": "GEO Monitoring",
-        "sk": "GEO Monitoring",
-        "de": "GEO-Monitoring",
-        "pl": "Monitoring GEO"
-      },
-      "subtitle": {
-        "en": "Weekly automatic GEO re-scans & score drop alerts",
-        "sk": "Týždenné automatické GEO re-scany a upozornenia na pokles skóre",
-        "de": "Wöchentliche automatische GEO-Rescans & Score-Drop-Warnungen",
-        "pl": "Cotygodniowe automatyczne reskany GEO i alerty spadku wyniku"
-      },
-      "delivery": {
-        "en": "Delivered weekly · Automated alerts & score dashboard",
-        "sk": "Týždenné doručenie · Automatické alerty & prehľad skóre",
-        "de": "Wöchentliche Lieferung · Automatische Warnungen & Dashboard",
-        "pl": "Cotygodniowe dostarczanie · Automatyczne alerty i pulpit wyników"
-      },
-      "stripeTestUrl": "https://buy.stripe.com/test_cNi8wPdsg5z2fsK1aW1Fe04",
-      "stripeLiveUrl": "https://buy.stripe.com/test_cNi8wPdsg5z2fsK1aW1Fe04"
-    },
-    {
-      "id": "compliance-watch",
-      "price": 29,
-      "currency": "EUR",
-      "recurring": "month",
-      "title": {
-        "en": "Compliance Watch",
-        "sk": "Compliance Watch",
-        "de": "Compliance Watch",
-        "pl": "Compliance Watch"
-      },
-      "subtitle": {
-        "en": "Daily regulatory tracking: EU AI Act, GDPR & NIS2 changes",
-        "sk": "Denné sledovanie regulácií: zmeny v EU AI Act, GDPR & NIS2",
-        "de": "Tägliche regulatorische Überwachung: EU-KI-Gesetz, DSGVO & NIS2",
-        "pl": "Codzienne monitorowanie regulacji: zmiany w ustawie o AI, RODO i NIS2"
-      },
-      "delivery": {
-        "en": "Delivered monthly · Impact alerts & quarterly summary",
-        "sk": "Mesačné doručenie · Notifikácie o dopade & kvartálny súhrn",
-        "de": "Monatliche Lieferung · Auswirkungen-Warnungen & Quartalsbericht",
-        "pl": "Miesięczne dostarczanie · Alerty o wpływie i podsumowanie kwartalne"
-      },
-      "stripeTestUrl": "https://buy.stripe.com/test_7sYaEXag4d1ugwO7zk1Fe05",
-      "stripeLiveUrl": "https://buy.stripe.com/test_7sYaEXag4d1ugwO7zk1Fe05"
-    },
-    {
-      "id": "full-monitoring-suite",
-      "price": 69,
-      "currency": "EUR",
-      "recurring": "month",
-      "featured": true,
-      "title": {
-        "en": "Full Monitoring Suite",
-        "sk": "Kompletný Monitoring Balík",
-        "de": "Vollständige Monitoring-Suite",
-        "pl": "Pełny Pakiet Monitoringu"
-      },
-      "subtitle": {
-        "en": "GEO Monitoring + Compliance Watch combined with priority support",
-        "sk": "Kombinácia GEO monitoringu a Compliance Watch s prioritnou podporou",
-        "de": "GEO-Monitoring + Compliance Watch kombiniert mit Prioritäts-Support",
-        "pl": "Monitoring GEO + Compliance Watch w połączeniu z priorytetovým wsparciem"
-      },
-      "delivery": {
-        "en": "Weekly & monthly reports · Direct Slack/Telegram channel",
-        "sk": "Týždenné a mesačné reporty · Priamy Slack/Telegram kanál",
-        "de": "Wöchentliche und monatliche Berichte · Direkter Kanal",
-        "pl": "Cotygodniowe i miesięczne raporty · Bezpośredni kanał"
-      },
-      "stripeTestUrl": "https://buy.stripe.com/test_4gM3cv87W3qU80i9Hs1Fe06",
-      "stripeLiveUrl": "https://buy.stripe.com/test_4gM3cv87W3qU80i9Hs1Fe06"
-    }
-  ]
+  "products": []
 }

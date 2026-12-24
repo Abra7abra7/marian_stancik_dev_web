@@ -1,6 +1,27 @@
 # --- Multilingual static URLs (scripts/build_i18n.py) ---
-# Root serves the default language (EN, x-default). 302 so the default can change later without cached 301s.
-/ /en/ 302
+# Permanent 301 from root to default language canonical (/en/).
+/ /en/ 301
+
+# --- Unprefixed source templates -> canonical /{lang}/ URLs (no duplicate 200s) ---
+/how-it-works /en/how-it-works 301
+/how-it-works.html /en/how-it-works 301
+/how-it-works-sk /sk/how-it-works 301
+/how-it-works-sk.html /sk/how-it-works 301
+/contact /en/contact 301
+/contact.html /en/contact 301
+/tools /en/tools/ 301
+/tools/ /en/tools/ 301
+/tools/index.html /en/tools/ 301
+/tools/prompt-library /en/tools/prompt-library 301
+/tools/prompt-library.html /en/tools/prompt-library 301
+/tools/prompt-library-sk /sk/tools/prompt-library 301
+/tools/prompt-library-sk.html /sk/tools/prompt-library 301
+/tools/starter-kit /en/tools/starter-kit 301
+/tools/starter-kit.html /en/tools/starter-kit 301
+/tools/starter-kit-sk /sk/tools/starter-kit 301
+/tools/starter-kit-sk.html /sk/tools/starter-kit 301
+/tools/mission-planner /en/tools/mission-planner 301
+/tools/mission-planner.html /en/tools/mission-planner 301
 
 # --- Deleted pages (redesign 31.10.2026): services, about, drones, skills, expertise, audit-report ---
 # Redirects go directly to canonical /{lang}/ targets (no / -> /en/ redirect chains).
@@ -51,11 +72,34 @@
 /de/blog/posts/:slug /blog/posts/de/:slug 301
 /pl/blog/posts/:slug /blog/posts/pl/:slug 301
 
+# --- Consolidated duplicate "4 billion tokens" posts (canonical: 2026-12-11) ---
+/blog/posts/2026-11-26-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents /blog/posts/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/sk/2026-11-26-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents /blog/posts/sk/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/cs/2026-11-26-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents /blog/posts/cs/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/de/2026-11-26-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents /blog/posts/de/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/pl/2026-11-26-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents /blog/posts/pl/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/sk/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/sk/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/cs/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/cs/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/de/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/de/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/pl/2026-11-30-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/pl/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/sk/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/sk/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/cs/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/cs/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/de/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/de/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/pl/2026-12-04-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-control /blog/posts/pl/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings /blog/posts/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/sk/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings /blog/posts/sk/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/cs/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings /blog/posts/cs/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/de/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings /blog/posts/de/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+/blog/posts/pl/2026-12-07-4-billion-tokens-for-200-instead-of-15000-real-ai-agent-cost-savings /blog/posts/pl/2026-12-11-4-billion-tokens-for-200-instead-of-15000-real-savings-on-ai-agents 301
+
 # --- Existing rules ---
 /posts/:slug /blog/posts/:slug 301
 /posts/:slug.html /blog/posts/:slug 301
 /lead-magnet/* /en/ 301
 /lead-magnet /en/ 301
+/geo/* /en/ 301
 /subscribe /en/tools/starter-kit 302
 /blog /en/blog/ 301
 /blog/ /en/blog/ 301

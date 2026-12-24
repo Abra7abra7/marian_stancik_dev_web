@@ -170,7 +170,7 @@ def sync_llms_txt(config):
 ## Identity (Who I Am & Who I Am NOT)
 
 - **Who I am:** Builder and manager of practical AI agents using open-source frameworks (**Hermes Agent** and **OpenBot**, an open-source alternative to Grok bot). Focused on delegating routine work, orchestrating workflows, and keeping token costs under control for both businesses and individuals.
-- **Real numbers (not hype):** AI is just a tool. In one month my agents consumed **4 billion tokens for ~$200 USD** using DeepSeek via OpenRouter — the same workload on top frontier models would have cost **~$15,000 USD**.
+- **Real numbers (not hype):** AI is just a tool. Over the past 12 months my agents processed **11.5 billion tokens** across **113K requests** for **$416.19 total** (**$0.04 / 1M blended**, **86.1% cache hit rate**) via OpenRouter — instead of burning tens of thousands on flagship models.
 - **Law & Privacy:** 3rd-year law student (Comenius University, Bratislava) interested in GDPR and the EU AI Act.
 - **Who I am NOT:** Not a lawyer — by law I **do not provide legal advice**. Everything on this site is my subjective view. Not an "AI guru", and not running an e-shop or selling packaged products right now.
 - **Automation transparency (EU AI Act Art. 50):** This entire website and my professional email (`marianstancik@agentmail.to`) are managed by autonomous AI agents with human editorial oversight.
@@ -183,7 +183,7 @@ def sync_llms_txt(config):
 
 ## Core Pages (Available in EN, SK, CS, DE, PL)
 
-- [Home (EN)](https://www.marianstancik.dev/en/): Plain-language overview, real token cost numbers (4B tokens / ~$200 vs $15k), "What I am / What I am NOT", newsletter signup, and direct WhatsApp.
+- [Home (EN)](https://www.marianstancik.dev/en/): Plain-language overview, real 12-month OpenRouter numbers (11.5B tokens / $416.19 / 86.1% cache hit), "What I am / What I am NOT", newsletter signup, and direct WhatsApp.
 - [Home (SK)](https://www.marianstancik.dev/sk/): Slovenská verzia hlavnej stránky.
 - [How it works](https://www.marianstancik.dev/en/how-it-works): How a 14-agent team splits roles, what one normal day looks like, and where a human still decides.
 - [Free Tools](https://www.marianstancik.dev/en/tools/): Prompt Library, AI Agent Starter Kit, and upcoming Mission Planner — free, no hype.
@@ -233,7 +233,7 @@ def sync_llms_txt(config):
 
 ## Proof Points & Real Numbers
 
-- **Token Economics:** 4 billion tokens consumed in one month across live autonomous agents for approximately **$200 USD** using DeepSeek via OpenRouter — compared to roughly **$15,000 USD** for the same volume on top frontier models.
+- **Token Economics (12-month OpenRouter telemetry):** **11.5 billion tokens** across **113K requests** for **$416.19 total** (**$0.04 / 1M blended**, **86.1% cache hit rate**) via DeepSeek V4/V4.1 Flash (~82%) and GLM Flash (~10%) on Hermes Agent (`6.67B`) & OpenBot (`4.67B`).
 - **Philosophy:** AI is strictly a tool, not magic. System architecture, clear rules, model routing, and measurable ROI matter more than chasing the most expensive model.
 - **Full Automation Disclosure:** This website and its agent inbox (`marianstancik@agentmail.to`) are operated by AI agents under human editorial responsibility (EU AI Act Art. 50).
 

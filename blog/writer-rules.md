@@ -18,7 +18,7 @@ Môžeš ho kedykoľvek upraviť priamo na GitHube — ďalší vygenerovaný č
 5. **Krátky záver + jemná výzva (`<h2>`):** 2–3 vety zhrnutia a prirodzená zmienka, že ak si chce čitateľ niečo prebrať, môže napísať na WhatsApp (`+421 940 377 855`) alebo vyskúšať bezplatné nástroje na `/sk/tools/`.
 
 ## 3. Povinné fakty a hranice (nikdy neporušovať)
-- **Kritický pohľad na AI:** AI je nástroj, nie mágia. Reálny príklad: **4 miliardy tokenov za ~200 USD** cez DeepSeek na OpenRouter vs. **~15 000 USD** na najdrahších modeloch.
+- **Kritický pohľad na AI:** AI je nástroj, nie mágia. Reálna 12-mesačná telemetria cez OpenRouter: **11,5 miliardy tokenov** v **113 tis. požiadavkách** za celkovo **$416,19** (**$0,04 / 1M tokenov**, **86,1 % cache hit rate**) na DeepSeek V4/V4.1 Flash (~82 %) a GLM Flash (~10 %).
 - **Právna hranica:** Marián je **študent 3. ročníka práva** a **zo zákona neposkytuje právne poradenstvo**. Ak článok spomína GDPR alebo EU AI Act, vždy jasne uveď, že ide len o subjektívne poznámky a na právne veci treba advokáta.
 - **Žiadny predaj ani vymýšľanie:** Nevymýšľaj falošných klientov, recenzie ani ceny. Na webe aktuálne nepredávame žiadne balíčky ani kurzy.
 - **Transparentnosť (EU AI Act čl. 50):** Priznávaj otvorene, že článok aj web pomáhajú pripravovať AI agenti s finálnou ľudskou kontrolou.

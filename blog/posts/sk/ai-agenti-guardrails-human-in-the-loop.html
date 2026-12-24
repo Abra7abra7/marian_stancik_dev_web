@@ -16,7 +16,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#08080F">
+<meta name="theme-color" content="#060E1A">
 
 <!-- Open Graph -->
 <meta property="og:title" content="AI agenti s pravidlami: guardrails a human-in-the-loop v praxi (bez paranoie aj bez naivity) — Marian Stancik">
@@ -108,35 +108,36 @@
 
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#08080F;color:#E8E8F0;line-height:1.8;-webkit-font-smoothing:antialiased}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:radial-gradient(ellipse 90% 55% at 50% 0%,#002147 0%,#060E1A 52%,#040912 100%) no-repeat fixed;background-color:#060E1A;color:#F4F7FB;line-height:1.8;-webkit-font-smoothing:antialiased}
 .container{max-width:740px;margin:0 auto;padding:0 24px}
-nav{padding:16px 24px;border-bottom:1px solid rgba(255,255,255,0.04);background:rgba(8,8,15,0.85);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100}
+nav{padding:16px 24px;border-bottom:1px solid rgba(255,255,255,0.04);background:rgba(6,14,26,0.88);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100}
 .nav-inner{max-width:740px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
-.nav-inner a{color:#8888A0;text-decoration:none;font-size:0.85rem;transition:color 0.3s}
-.nav-inner a:hover{color:#CD7F32}
+.nav-inner a{color:#98A9C0;text-decoration:none;font-size:0.85rem;transition:color 0.3s}
+.nav-inner a:hover{color:#C46835}
 article{padding:48px 0 80px}
-.post-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:32px;font-size:0.78rem;color:#9090A8}
-.post-meta .tag{background:rgba(205,127,50,0.08);color:#E8B86D;padding:3px 10px;border-radius:100px;font-size:0.65rem;border:1px solid rgba(205,127,50,0.15)}
-h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#F0F0F5;line-height:1.25;letter-spacing:-0.02em;margin-bottom:8px}
-h2{font-size:1.3rem;font-weight:600;color:#F0F0F5;margin:36px 0 12px;line-height:1.35}
+.post-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:32px;font-size:0.78rem;color:#8EA0B8}
+.post-meta .tag{background:rgba(196,104,53,0.08);color:#E08B58;padding:3px 10px;border-radius:100px;font-size:0.65rem;border:1px solid rgba(196,104,53,0.15)}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#F4F7FB;line-height:1.25;letter-spacing:-0.02em;margin-bottom:8px}
+h2{font-size:1.3rem;font-weight:600;color:#F4F7FB;margin:36px 0 12px;line-height:1.35}
 h3{font-size:1.05rem;font-weight:600;color:#D0D0E0;margin:24px 0 8px}
-p{color:#B0B0C8;margin-bottom:16px;font-size:0.95rem}
-a{color:#E8B86D;transition:color 0.3s}
-a:hover{color:#CD7F32}
-ul,ol{padding-left:20px;margin-bottom:16px;color:#B0B0C8;font-size:0.95rem}
+p{color:#B4C3D6;margin-bottom:16px;font-size:0.95rem}
+a{color:#E08B58;transition:color 0.3s}
+a:hover{color:#C46835}
+ul,ol{padding-left:20px;margin-bottom:16px;color:#B4C3D6;font-size:0.95rem}
 li{margin-bottom:6px}
-pre{background:rgba(13,13,26,0.80);border:1px solid rgba(205,127,50,0.12);border-radius:10px;padding:16px 20px;overflow-x:auto;font-family:'JetBrains Mono','Consolas',monospace;font-size:0.82rem;color:#D0D0E0;margin-bottom:20px;line-height:1.55}
+pre{background:rgba(13,13,26,0.80);border:1px solid rgba(196,104,53,0.12);border-radius:10px;padding:16px 20px;overflow-x:auto;font-family:'JetBrains Mono','Consolas',monospace;font-size:0.82rem;color:#D0D0E0;margin-bottom:20px;line-height:1.55}
 code{font-family:'JetBrains Mono','Consolas',monospace;font-size:0.82rem}
-p code,li code{background:rgba(205,127,50,0.08);padding:1px 5px;border-radius:3px;color:#E8B86D}
-.callout{background:rgba(13,13,26,0.75);border-left:3px solid #CD7F32;padding:16px 20px;border-radius:6px;margin:20px 0;font-size:0.9rem;color:#C0C0D8}
-.callout strong{color:#E8B86D}
+p code,li code{background:rgba(196,104,53,0.08);padding:1px 5px;border-radius:3px;color:#E08B58}
+.callout{background:rgba(13,13,26,0.75);border-left:3px solid #C46835;padding:16px 20px;border-radius:6px;margin:20px 0;font-size:0.9rem;color:#C0C0D8}
+.callout strong{color:#E08B58}
 .callout-green{background:rgba(46,204,113,0.06);border-left:3px solid #2ECC71;padding:16px 20px;border-radius:6px;margin:20px 0;font-size:0.9rem;color:#C0C0D8}
 .callout-green strong{color:#2ECC71}
 img{max-width:100%;height:auto;border-radius:8px;margin:24px 0}
-blockquote{border-left:2px solid rgba(205,127,50,0.2);padding:8px 20px;margin:20px 0;color:#A0A0B8;font-style:italic;background:rgba(13,13,26,0.4);border-radius:4px}
+blockquote{border-left:2px solid rgba(196,104,53,0.2);padding:8px 20px;margin:20px 0;color:#A0A0B8;font-style:italic;background:rgba(13,13,26,0.4);border-radius:4px}
 hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:40px 0}
-.btn-cta{display:inline-block;background:linear-gradient(135deg,rgba(205,127,50,0.15),rgba(232,184,109,0.08));color:#E8B86D;padding:10px 24px;border-radius:8px;text-decoration:none;border:1px solid rgba(205,127,50,0.25);font-weight:600;transition:all 0.3s}
-.btn-cta:hover{background:rgba(205,127,50,0.25);border-color:rgba(205,127,50,0.5);color:#F0E0C0}
+.btn-cta{display:inline-block;background:linear-gradient(135deg,rgba(196,104,53,0.15),rgba(232,184,109,0.08));color:#E08B58;padding:10px 24px;border-radius:8px;text-decoration:none;border:1px solid rgba(196,104,53,0.25);font-weight:600;transition:all 0.3s}
+.btn-cta:hover{background:rgba(196,104,53,0.25);border-color:rgba(196,104,53,0.5);color:#F0E0C0}
+.wa-float-mini{position:fixed;right:18px;bottom:18px;z-index:200;display:inline-flex;align-items:center;gap:8px;background:#0B192E;border:1px solid rgba(224,139,88,0.50);color:#F4F7FB;text-decoration:none;padding:9px 16px;border-radius:9999px;font-size:0.8rem;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,0.45)}.wa-float-mini:hover{background:#102440;color:#E08B58}.wa-dot{width:8px;height:8px;border-radius:50%;background:#25D366;display:inline-block}
 </style>
 </head>
 <body>
@@ -165,7 +166,7 @@ hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:40px 0}
     </div>
 
   <h1>AI agenti s pravidlami: guardrails a human-in-the-loop v praxi (bez paranoie aj bez naivity)</h1>
-<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-asistované · upravené človekom · <a href="/disclaimer-sk">Disclaimer</a></p>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#8EA0B8;margin:10px 0 0 0;letter-spacing:0.01em;">AI-asistované · upravené človekom · <a href="/disclaimer-sk">Disclaimer</a></p>
 
 
   <p><strong>Priama odpoveď:</strong> Agent, ktorý môže všetko, je riziko. Každý môj agent má tri vrstvy pravidiel: čo robí vždy rovnako (formát, jazyk, zdroje), čo robí len po výslovnom schválení (odoslanie, publikovanie, platba, zmazanie) a čo nesmie nikdy (vypisovať senzitívne údaje, vymýšľať fakty, obísť schvaľovací proces). Human-in-the-loop neznamená „človek číta všetko“, ale „človek rozhoduje o jednej jasnej otázke“.</p>
@@ -204,7 +205,7 @@ hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:40px 0}
  
   <hr>
 
-  <div style="background:rgba(13,13,26,0.75);border:1px solid rgba(205,127,50,0.15);border-radius:10px;padding:24px;margin:32px 0;text-align:center;">
+  <div style="background:rgba(13,13,26,0.75);border:1px solid rgba(196,104,53,0.15);border-radius:10px;padding:24px;margin:32px 0;text-align:center;">
     <p style="font-size:0.95rem;color:#D0D0E0;margin-bottom:16px;">Staviaš vlastných AI agentov? 15 promptov z reálneho tímu 14 agentov, návod na prvého agenta a checklist guardrailov — zadarmo v AI Agent Starter Kite.</p>
     <p style="margin-bottom:0;"><a href="/tools/starter-kit" class="btn-cta">Získať Starter Kit →</a></p>
   </div>

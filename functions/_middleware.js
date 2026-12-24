@@ -24,10 +24,13 @@ export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);
 
-  // Apex domain redirect to www canonical
+  // Apex domain redirect directly to canonical www (single-hop 301 for root -> /en/)
   if (url.hostname === 'marianstancik.dev') {
+    if (url.pathname === '/' || url.pathname === '') {
+      return Response.redirect(`https://www.marianstancik.dev/en/${url.search}`, 301);
+    }
     url.hostname = 'www.marianstancik.dev';
-    return Response.redirect(url.toString(), 308);
+    return Response.redirect(url.toString(), 301);
   }
 
   // Rate-limit form/API POSTs (skips the markdown negotiation below)
@@ -45,10 +48,10 @@ export async function onRequest(context) {
 
   // Markdown content negotiation for AI engines (llmstxt / Accept: text/markdown)
   if (accept.includes('text/markdown')) {
-    if (url.pathname === '/' || url.pathname === '') {
+    if (url.pathname === '/' || url.pathname === '' || url.pathname === '/en' || url.pathname === '/en/') {
       return context.env.ASSETS.fetch(new URL('/index.html.md', request.url));
     }
-    if (url.pathname === '/blog' || url.pathname === '/blog/') {
+    if (url.pathname === '/blog' || url.pathname === '/blog/' || url.pathname === '/en/blog' || url.pathname === '/en/blog/') {
       return context.env.ASSETS.fetch(new URL('/blog/index.html.md', request.url));
     }
     if (url.pathname.startsWith('/blog/posts/')) {

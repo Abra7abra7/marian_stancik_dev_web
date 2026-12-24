@@ -23,9 +23,17 @@ function loadI18nChunk(lang) {
 }
 
 const SUPPORTED_LANGS = ['en', 'sk', 'cs', 'de', 'pl'];
-const STATIC_PAGES = { '': 'index', 'about': 'about', 'skills': 'skills', 'drones': 'drones', 'expertise': 'expertise', 'contact': 'contact', 'services': 'services', 'blog/': 'blog' };
-// services only exists in EN and SK; other languages fall back (cs -> sk, de/pl -> en)
-const PAGE_LANGS = { services: ['en', 'sk'] };
+const STATIC_PAGES = {
+  '': 'index',
+  'how-it-works': 'howitworks',
+  'tools/': 'tools',
+  'tools/prompt-library': 'promptlibrary',
+  'tools/starter-kit': 'starterkit',
+  'tools/mission-planner': 'missionplanner',
+  'contact': 'contact',
+  'blog/': 'blog'
+};
+const PAGE_LANGS = {};
 const LANG_FALLBACK = { cs: 'sk', de: 'en', pl: 'en', sk: 'en', en: 'en' };
 
 let currentLang = 'en';
@@ -61,6 +69,7 @@ function staticUrlFor(lang) {
   if (!m) return null;
   let rest = m[2].replace(/index\.html$/, '').replace(/\.html$/, '');
   if (rest === 'blog') rest = 'blog/';
+  if (rest === 'tools') rest = 'tools/';
   const pageId = STATIC_PAGES[rest];
   if (!pageId) return null;
   let target = lang;

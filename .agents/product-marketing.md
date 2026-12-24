@@ -38,7 +38,7 @@
 ## Objections & Anti-Personas
 | Objection | Response |
 |-----------|----------|
-| „Nie je to len ďalší AI hype?“ | Nie. AI beriem kriticky ako nástroj. Ukazujem reálnu spotrebu (4 mld. tokenov za ~200 USD) aj miesta, kde agenti zlyhávajú. |
+| „Nie je to len ďalší AI hype?“ | Nie. AI beriem kriticky ako nástroj. Ukazujem reálnu 12-mesačnú spotrebu (11,5 mld. tokenov / 113 tis. požiadaviek za $416,19, 86,1 % cache hit) aj miesta, kde agenti zlyhávajú. |
 | „Dáš mi právne posúdenie k EU AI Act / GDPR?“ | Nie. Študujem 3. ročník práva — zo zákona neposkytujem právne poradenstvo. Všetko, čo píšem o práve a súkromí, sú len moje subjektívne poznámky. Na právne veci potrebuješ advokáta. |
 | „Musím si hneď niečo kúpiť?“ | Nie. Nič tu nepredávam. Nástroje a prompty sú zadarmo; ak sa chceš o niečom poradiť alebo prepojiť procesy, napíš mi na WhatsApp. |
 
@@ -56,7 +56,7 @@
 
 ## Proof Points
 **Metrics:**
-- **4 miliardy tokenov / mesiac za ~200 USD** (DeepSeek cez OpenRouter) vs. **~15 000 USD** na najdrahších frontier modeloch.
+- **11,5 miliardy tokenov za 12 mesiacov** v **113 tis. požiadavkách** za celkovo **$416,19** (**$0,04 / 1M tokenov**, **86,1 % cache hit rate**) cez OpenRouter (DeepSeek V4/V4.1 Flash ~82 % + GLM Flash ~10 %).
 - **14 špecializovaných AI agentov** v dennej prevádzke (každý má jednu rolu a jasné hranice).
 - **15 otestovaných promptov** zdieľaných zadarmo vrátane známych zlyhaní.
 - **Celý tento web a e-mail** (`marianstancik@agentmail.to`) spravujú AI agenti.
@@ -77,4 +77,5 @@
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v2 (2026-12-24) — Unified 12-month OpenRouter telemetry (11.5B tokens / $416.19 / 86.1% cache hit), copper + polar blue palette direction (1A + 2A).
 - v1 (2026-11-25) — Initial brand voice and positioning document based on Marian's direct input: plain-language simplicity, "what I am / what I am not", 4B tokens / $200 vs $15k proof point, Hermes Agent & OpenBot stack, 3rd-year law student disclaimer, WhatsApp primary contact, agent-managed email, Slovak tykanie.
