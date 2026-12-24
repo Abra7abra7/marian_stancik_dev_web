@@ -37,7 +37,7 @@ This website does not sell products or services and processes personal data volu
 | Purpose | Data category | Legal basis | Retention |
 |---|---|---|---|
 | Security and infrastructure protection (Cloudflare) | IP address, timestamp, user-agent, HTTP status | Legitimate interest — Art. 6(1)(f) GDPR (cybersecurity, protection against abuse) | Up to 90 days in rotating logs |
-| Cookieless traffic & performance measurement (**Cloudflare Web Analytics**) | Aggregated page views, visits, referrer, country, device type, and Core Web Vitals (LCP, INP, CLS) — **no cookies, no localStorage, no individual profiling** | Legitimate interest — Art. 6(1)(f) GDPR (measuring readership, quality, and web speed) | Aggregated data in Cloudflare; monthly summary emailed to the operator with zero personal data |
+| Cookieless traffic & performance measurement (**Cloudflare Web Analytics**) | Aggregated page views, visits, referrer, country, device type, and Core Web Vitals (LCP, INP, CLS) — **no cookies, no localStorage, no individual profiling** | Legitimate interest — Art. 6(1)(f) GDPR (measuring readership, quality, and web speed) | Aggregated data in Cloudflare (zero personal data) |
 
 ### 2.3 Direct contact (WhatsApp, agent-managed e-mail & Google Calendar/Meet)
 

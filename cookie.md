@@ -22,7 +22,7 @@ Podľa § 109 ods. 8 zákona č. 452/2021 Z. z. (v platnom znení; transpozícia
 
 - Web používa **Cloudflare Web Analytics** (`static.cloudflareinsights.com/beacon.min.js`), ktorý **neukladá žiadne cookies, localStorage ani sessionStorage** a nerobí fingerprinting návštevníkov.
 - Zaznamenávajú sa iba agregované štatistiky (zobrazenia stránok, návštevy, referrer, krajina, typ zariadenia, prehliadač a Core Web Vitals: LCP, INP, CLS) na právnom základe oprávneného záujmu (čl. 6 ods. 1 písm. f) GDPR).
-- Nevykonáva sa žiadne krížové sledovanie medzi webmi, profilovanie ani remarketing. Raz mesačne sa prevádzkovateľovi zasiela agregovaný súhrn e-mailom bez osobných údajov.
+- Nevykonáva sa žiadne krížové sledovanie medzi webmi, profilovanie ani remarketing.
 
 ### C. Čo web NEPOUŽÍVA
 
