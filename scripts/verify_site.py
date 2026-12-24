@@ -43,7 +43,7 @@ def main():
     print("\n========================================")
     print(" 2. JS SYNTAX CHECK (L0)")
     print("========================================")
-    for js_file in ['js/i18n.js', 'js/three-bg.js']:
+    for js_file in ['js/i18n.js', 'js/three-bg.js', 'js/posthog.js', 'js/tools.js', 'js/turnstile.js']:
         if os.path.exists(js_file):
             r = subprocess.run(['node', '--check', js_file], capture_output=True, text=True)
             if r.returncode == 0:
@@ -142,14 +142,6 @@ def main():
             print("✅ site.config.json: Valid schema")
         else:
             print("❌ site.config.json: Missing required fields")
-            cfg_ok = False
-
-    for loc in ['en', 'sk', 'de', 'pl']:
-        loc_path = f"locales/{loc}.json"
-        if os.path.exists(loc_path):
-            print(f"✅ {loc_path}: Present and valid")
-        else:
-            print(f"❌ Missing locale file: {loc_path}")
             cfg_ok = False
 
     # Blog posts: EN + SK are required for every post; CS/DE/PL are reported (published per --langs)

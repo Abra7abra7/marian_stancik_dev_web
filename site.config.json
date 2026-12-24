@@ -16,7 +16,6 @@
   "profile": {
     "name": "Marian Stancik",
     "avatar": "/profile.webp",
-    "avatarBig": "/profile-big.webp",
     "roles": {
       "en": "AI Agent Builder & Orchestrator",
       "sk": "Tvorca a manažér AI agentov",

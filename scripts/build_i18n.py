@@ -297,10 +297,6 @@ def head_tags(soup, page, lang, alt_langs, indexable):
     for l in alt_langs:
         if l != lang:
             new.append(soup.new_tag('meta', attrs={'property': 'og:locale:alternate', 'content': OG_LOCALE[l]}))
-    style = soup.new_tag('style')
-    style['data-i18n-build'] = '1'
-    style.string = 'a.lang-btn{text-decoration:none;display:inline-block;line-height:1.4}'
-    new.append(style)
     for el in reversed(new):
         anchor.insert_after(el)
         anchor.insert_after('\n')
@@ -383,7 +379,7 @@ def render_page(page, lang, strings, posts):
     # legal links (privacy, terms, cookies, impressum) as a separate localized line under the footer disclaimer
     ai_act = soup.find(id='footerAiAct')
     if ai_act is not None and soup.find(id='footerLegalLinks') is None:
-        legal = soup.new_tag('p', id='footerLegalLinks', style='margin:8px 0 0 0;')
+        legal = soup.new_tag('p', id='footerLegalLinks', attrs={'class': 'footer-legal-links'})
         set_html(legal, d['footerLegalLinks'])
         ai_act.insert_after(legal)
 
@@ -428,7 +424,7 @@ def render_page(page, lang, strings, posts):
         main['id'] = 'postContainerStatic'
         main.clear()
         cards = ''.join(post_card(p, show_lang) for p in posts if post_exists(show_lang, p['slug']))
-        note = '' if indexable else f'\n    <p class="section-intro" style="margin-bottom:1.5rem;">{html.escape(BLOG_FALLBACK_NOTE.get(lang, ""))}</p>'
+        note = '' if indexable else f'\n    <p class="section-intro blog-fallback-note">{html.escape(BLOG_FALLBACK_NOTE.get(lang, ""))}</p>'
         grp = BeautifulSoup(f'{note}\n    <div id="posts{show_lang.capitalize()}" class="posts-group" lang="{show_lang}">{cards}\n    </div>\n  ', 'html.parser')
         for c in list(grp.contents):
             main.append(c)

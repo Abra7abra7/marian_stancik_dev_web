@@ -20,7 +20,6 @@
 <meta content="sk_SK" property="og:locale:alternate"/>
 <meta content="de_DE" property="og:locale:alternate"/>
 <meta content="pl_PL" property="og:locale:alternate"/>
-<style data-i18n-build="1">a.lang-btn{text-decoration:none;display:inline-block;line-height:1.4}</style>
 <meta content="Vytvářím a řídím AI agenty (Hermes Agent, OpenBot), abys měl víc času, delegoval rutinu a změřil výsledek. Napiš mi rovnou na WhatsApp." name="description"/>
 
 <meta content="Marian Stancik" name="author"/>
@@ -53,7 +52,7 @@
 <meta content="Vytvářím a řídím AI agenty (Hermes Agent, OpenBot), abys měl víc času, delegoval rutinu a změřil výsledek. Napiš mi rovnou na WhatsApp." name="twitter:description"/>
 <meta content="https://www.marianstancik.dev/og-image.webp" name="twitter:image"/>
 <meta content="true" name="ai-generated-content"/>
-<link href="/css/main.min.css?v=145" rel="stylesheet"/>
+<link href="/css/main.min.css?v=146" rel="stylesheet"/>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -144,14 +143,14 @@
   ]
 }</script>
 <link href="/llms.txt" rel="alternate" title="LLM Knowledge Graph" type="text/plain"/>
-<script defer="" src="/js/posthog.min.js?v=consent5"></script>
+<script defer="" src="/js/posthog.min.js?v=consent6"></script>
 </head>
 <body>
 <a class="skip-link" data-i18n="skipLink" href="#main-content">Přeskočit na hlavní obsah</a>
 <canvas id="three-canvas"></canvas>
 <div class="content">
 <!-- === HEADER NAVIGATION === -->
-<nav aria-label="Main navigation">
+<nav aria-label="Primary">
 <div class="nav-container">
 <a aria-label="marianstancik.dev home" class="nav-logo" href="/cs/">
 <div aria-hidden="true" class="brand-mark">
@@ -176,7 +175,7 @@
 </div>
 </div>
 </nav>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 <!-- === EDITORIAL HERO === -->
 <section class="hero-editorial-section" id="hero">
 <div class="container">
@@ -228,7 +227,7 @@
 </div>
 </section>
 <!-- === WHAT YOU GET === -->
-<section aria-label="What you get here" id="what-you-get">
+<section id="what-you-get">
 <div class="container">
 <div class="section-label fade-in" data-i18n="getLabel" id="getLabel">Jednoduše a na rovinu</div>
 <h2 class="fade-in" data-i18n="getHeading" id="getHeading">Co tu přesně dostaneš.</h2>
@@ -262,7 +261,7 @@
 </div>
 </section>
 <!-- === CRITICAL VIEW OF AI & REAL NUMBERS === -->
-<section aria-label="Critical view of AI and real numbers" id="real-numbers">
+<section id="real-numbers">
 <div class="container">
 <div class="section-label fade-in" data-i18n="numLabel" id="numLabel">Reálná čísla, ne pohádky</div>
 <h2 class="fade-in" data-i18n="numHeading" id="numHeading">AI je jen nástroj. Tady je, kolik doopravdy stojí.</h2>
@@ -274,9 +273,9 @@
 <strong>$0.04 / 1M blended · 86.1% cache</strong>
 </div>
 <div aria-label="DeepSeek Flash 82 percent, GLM Flash 10 percent, other models 8 percent" class="model-mix-bar" role="img">
-<span class="mix-seg-primary" style="width: 82%;"></span>
-<span class="mix-seg-secondary" style="width: 10%;"></span>
-<span class="mix-seg-other" style="width: 8%;"></span>
+<span class="mix-seg-primary"></span>
+<span class="mix-seg-secondary"></span>
+<span class="mix-seg-other"></span>
 </div>
 <div class="model-mix-legend">
 <span class="mix-item"><span aria-hidden="true" class="mix-dot mix-seg-primary"></span><strong>DeepSeek V4 / V4.1 Flash</strong> ~82%</span>
@@ -288,7 +287,7 @@
 </div>
 </section>
 <!-- === WHO I AM / WHO I AM NOT === -->
-<section aria-label="Who I am and who I am not" id="identity">
+<section id="identity">
 <div class="container">
 <div class="section-label fade-in" data-i18n="idLabel" id="idLabel">Upřímně od začátku</div>
 <h2 class="fade-in" data-i18n="idHeading" id="idHeading">Co jsem — a co NEJSEM.</h2>
@@ -315,7 +314,7 @@
 </div>
 </section>
 <!-- === WHERE TO GO NEXT === -->
-<section aria-label="Explore the site" id="explore">
+<section id="explore">
 <div class="container">
 <div class="section-label fade-in" data-i18n="entryLabel" id="entryLabel">Start</div>
 <h2 class="fade-in" data-i18n="entryHeading" id="entryHeading">Tři cesty dál.</h2>
@@ -343,7 +342,7 @@
 </div>
 </section>
 <!-- === NEWSLETTER / LEAD CAPTURE === -->
-<section aria-label="Newsletter signup" id="lead-capture">
+<section id="lead-capture">
 <div class="container">
 <div class="lead-panel fade-in">
 <div class="section-label" data-i18n="leadLabel" id="leadLabel">Odběr novinek</div>
@@ -351,24 +350,25 @@
 <p class="section-intro lead-intro" data-i18n="leadIntro" id="leadIntro">Reálné experimenty s AI agenty, náklady na tokeny a nové nástroje zdarma — rovnou ti přijde i AI Agent Starter Kit. Žádný spam.</p>
 <form class="lead-form" id="leadForm">
 <div class="lead-input-row">
-<input aria-label="Email address" autocomplete="email" id="leadEmail" name="email" placeholder="your@email.com" required="" type="email"/>
+<label class="visually-hidden" for="leadEmail">Email address</label>
+<input aria-describedby="leadNote leadStatus" autocapitalize="none" autocomplete="email" autocorrect="off" enterkeyhint="send" id="leadEmail" inputmode="email" name="email" placeholder="your@email.com" required="" spellcheck="false" type="email"/>
 <button data-i18n="subscribeBtn" id="subscribeBtn" type="submit">Odebírat novinky</button>
 </div>
 <input name="source" type="hidden" value="homepage-newsletter"/>
-<input aria-hidden="true" autocomplete="off" name="hp" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" tabindex="-1" type="text"/>
+<input aria-hidden="true" autocomplete="off" class="sr-honeypot" name="hp" tabindex="-1" type="text"/>
 <label class="lead-consent">
 <input aria-label="GDPR consent" name="gdpr_consent_check" required="" type="checkbox"/>
 <span data-i18n="leadConsentText" id="leadConsentText">Souhlasím se <a href="/privacy-sk">Zásadami ochrany soukromí</a> a se zpracováním e-mailu pro novinky a Starter Kit.</span>
 </label>
 <div aria-hidden="true" class="cf-turnstile" data-sitekey="" data-theme="dark" hidden=""></div>
 </form>
-<div class="lead-status" id="leadStatus" role="alert"></div>
+<div aria-live="polite" class="lead-status" id="leadStatus" role="status"></div>
 <p class="lead-note" data-i18n="leadNote" id="leadNote">Double opt-in: nejdřív ti přijde potvrzovací e-mail. Žádný spam — souhlas můžeš kdykoliv odvolat odpovědí.</p>
 </div>
 </div>
 </section>
 <!-- === DIRECT CONNECT === -->
-<section aria-label="Direct contact" id="connect">
+<section id="connect">
 <div class="container">
 <div class="section-label fade-in" data-i18n="connLabel" id="connLabel">Přímý kontakt</div>
 <h2 class="fade-in" data-i18n="connHeading" id="connHeading">Napiš mi přímo.</h2>
@@ -415,7 +415,7 @@
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo">
-<div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" height="28" loading="eager" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
+<div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" decoding="async" height="28" loading="lazy" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
 <span>marian<span class="highlight">stancik</span><span class="tld">.dev</span></span>
 </div>
 <p class="footer-tagline" data-i18n="footerTagline" id="footerTagline">AI agenti v praxi, open-source nástroje a reálná čísla — celý web řídí agenti.</p>
@@ -455,7 +455,7 @@
 </div>
 <div class="footer-legal">
 <p data-i18n="footerImprint" id="footerImprint"><strong>Marián Stančík</strong> — fyzická osoba, podnikateľ (živnostník) · Černákova 2046/8, 977 01 Brezno · IČO: 57068917 · DIČ: 1082585075 · nie je platiteľ DPH · Okresný úrad Brezno, č. ŽR: 630-22847 · <a href="mailto:marianstancik@agentmail.to">marianstancik@agentmail.to</a></p>
-<p data-i18n="footerAiAct" id="footerAiAct"><strong>Upozornění:</strong> Jsem student 3. ročníku práv a ze zákona neposkytuji právní poradenství. Vše na tomto webu je můj subjektivní pohled a obsah spravují autonomní AI agenti (EU AI Act čl. 50).</p><p id="footerLegalLinks" style="margin:8px 0 0 0;"><a href="/privacy-sk">Ochrana soukromí</a> · <a href="/cookie">Cookies</a> · <a href="/terms-sk">Podmínky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/impressum">Impressum</a></p>
+<p data-i18n="footerAiAct" id="footerAiAct"><strong>Upozornění:</strong> Jsem student 3. ročníku práv a ze zákona neposkytuji právní poradenství. Vše na tomto webu je můj subjektivní pohled a obsah spravují autonomní AI agenti (EU AI Act čl. 50).</p><p class="footer-legal-links" id="footerLegalLinks"><a href="/privacy-sk">Ochrana soukromí</a> · <a href="/cookie">Cookies</a> · <a href="/terms-sk">Podmínky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/impressum">Impressum</a></p>
 </div>
 </div>
 </footer>
@@ -466,7 +466,7 @@
 <span data-i18n="waFloatText">WhatsApp</span>
 </a>
 <script defer="" src="/js/three-bg.min.js?v=144"></script>
-<script defer="" src="/js/i18n.min.js?v=20261224_copper"></script>
+<script defer="" src="/js/i18n.min.js?v=20261224_mwg"></script>
 <script defer="" src="/js/turnstile.min.js?v=1"></script>
 </body>
 </html>

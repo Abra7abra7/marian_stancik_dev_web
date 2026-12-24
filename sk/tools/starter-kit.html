@@ -20,7 +20,6 @@
 <meta content="cs_CZ" property="og:locale:alternate"/>
 <meta content="de_DE" property="og:locale:alternate"/>
 <meta content="pl_PL" property="og:locale:alternate"/>
-<style data-i18n-build="1">a.lang-btn{text-decoration:none;display:inline-block;line-height:1.4}</style>
 <meta content="Získaj AI Agent Starter Kit: 15 overených promptov, návod na prvého agenta a checklist guardrailov. Zadarmo, e-mailom." name="description"/>
 
 <meta content="Marian Stancik" name="author"/>
@@ -44,23 +43,15 @@
 <meta content="Získaj AI Agent Starter Kit: 15 overených promptov, návod na prvého agenta a checklist guardrailov. Zadarmo, e-mailom." name="twitter:description"/>
 <meta content="https://www.marianstancik.dev/og-image.webp" name="twitter:image"/>
 <meta content="true" name="ai-generated-content"/>
-<script defer="" src="/js/posthog.min.js?v=consent5"></script>
-<link href="/css/main.min.css?v=145" rel="stylesheet"/>
+<script defer="" src="/js/posthog.min.js?v=consent6"></script>
+<link href="/css/main.min.css?v=146" rel="stylesheet"/>
 <link href="/llms.txt" rel="alternate" title="LLM Knowledge Graph" type="text/plain"/>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<svg height="0" style="position:absolute;visibility:hidden" width="0">
-<defs>
-<lineargradient id="bronzeGrad" x1="0%" x2="100%" y1="0%" y2="100%">
-<stop offset="0%" stop-color="#8D7251"></stop>
-<stop offset="100%" stop-color="#D1B27F"></stop>
-</lineargradient>
-</defs>
-</svg>
 <canvas id="three-canvas"></canvas>
 <div class="content">
-<nav aria-label="Main navigation">
+<nav aria-label="Primary">
 <div class="nav-container">
 <a aria-label="marianstancik.dev home" class="nav-logo" href="/sk/">
 <div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" height="28" loading="eager" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
@@ -75,11 +66,11 @@
 <a class="nav-link nav-cta" data-i18n="navContact" href="/sk/contact" id="navContact">Kontakt</a>
 </div>
 <div aria-label="Language selector" class="lang-switcher"><a class="lang-btn" data-lang-btn="en" href="/en/tools/starter-kit" hreflang="en" id="btnEn" lang="en">EN</a><a aria-current="true" class="lang-btn active" data-lang-btn="sk" href="/sk/tools/starter-kit" hreflang="sk" id="btnSk" lang="sk">SK</a><a class="lang-btn" data-lang-btn="cs" href="/cs/tools/starter-kit" hreflang="cs" id="btnCs" lang="cs">CS</a><a class="lang-btn" data-lang-btn="de" href="/de/tools/starter-kit" hreflang="de" id="btnDe" lang="de">DE</a><a class="lang-btn" data-lang-btn="pl" href="/pl/tools/starter-kit" hreflang="pl" id="btnPl" lang="pl">PL</a></div>
-<button aria-expanded="false" aria-label="Toggle menu" class="mobile-toggle"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="1.75" viewbox="0 0 24 24" width="22"><line x1="3" x2="21" y1="8" y2="8"></line><line x1="3" x2="21" y1="16" y2="16"></line></svg><span class="visually-hidden">Menu</span></button>
+<button aria-expanded="false" aria-label="Toggle menu" class="mobile-toggle" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="1.75" viewbox="0 0 24 24" width="22"><line x1="3" x2="21" y1="8" y2="8"></line><line x1="3" x2="21" y1="16" y2="16"></line></svg></button>
 </div>
 </div>
 </nav>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 <!-- === HERO === -->
 <section id="hero">
 <div class="container hero-inner">
@@ -91,7 +82,7 @@
 </div>
 </section>
 <!-- === BENEFITS === -->
-<section aria-label="Čo kit dáva" id="kit-benefits">
+<section id="kit-benefits">
 <div class="container">
 <div class="section-label fade-in" data-i18n="kitLabel" id="kitLabel">Čo získaš</div>
 <h2 class="fade-in" data-i18n="kitHeading" id="kitHeading">Tri veci, ktoré kit dáva.</h2>
@@ -121,7 +112,7 @@
 </div>
 </section>
 <!-- === FORM === -->
-<section aria-label="Get the Starter Kit" id="lead-capture">
+<section id="lead-capture">
 <div class="container">
 <div class="lead-panel fade-in">
 <div class="section-label" data-i18n="kitFormLabel" id="leadLabel">Odber noviniek</div>
@@ -129,25 +120,26 @@
 <p class="section-intro lead-intro" data-i18n="kitFormIntro" id="leadIntro">Reálne experimenty s AI agentmi, náklady na tokeny a nové nástroje zadarmo — rovno ti príde aj AI Agent Starter Kit. Žiadny spam, žiadny hype.</p>
 <form class="lead-form" id="leadForm">
 <div class="lead-input-row">
-<input aria-label="Email address" autocomplete="email" id="leadEmail" name="email" placeholder="your@email.com" required="" type="email"/>
+<label class="visually-hidden" for="leadEmail">E-mailová adresa</label>
+<input aria-describedby="leadNote leadStatus" autocapitalize="none" autocomplete="email" autocorrect="off" enterkeyhint="send" id="leadEmail" inputmode="email" name="email" placeholder="your@email.com" required="" spellcheck="false" type="email"/>
 <button data-i18n="kitCta" id="subscribeBtn" type="submit">Odoberať novinky</button>
 </div>
 <input name="source" type="hidden" value="starter-kit"/>
-<input aria-hidden="true" autocomplete="off" name="hp" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" tabindex="-1" type="text"/>
+<input aria-hidden="true" autocomplete="off" class="sr-honeypot" name="hp" tabindex="-1" type="text"/>
 <label class="lead-consent">
 <input aria-label="GDPR consent" name="gdpr_consent_check" required="" type="checkbox"/>
 <span data-i18n="leadConsentText" id="leadConsentText">Súhlasím so <a href="/privacy-sk">Zásadami ochrany súkromia</a> a so spracovaním môjho e-mailu na zasielanie noviniek a Starter Kitu.</span>
 </label>
 <div aria-hidden="true" class="cf-turnstile" data-sitekey="" data-theme="dark" hidden=""></div>
 </form>
-<div class="lead-status" id="leadStatus" role="alert"></div>
+<div aria-live="polite" class="lead-status" id="leadStatus" role="status"></div>
 <p class="lead-note" data-i18n="kitConfirmNote" id="leadConfirmNote">Po odoslaní ti príde potvrdzovací e-mail. Klikni na potvrdenie a Kit ti pošleme hneď. Bez potvrdenia ti nič nepošleme.</p>
 <p class="lead-note" data-i18n="kitNote" id="leadNote">Double opt-in: najprv ti príde potvrdzovací e-mail. Žiadny spam — súhlas môžeš kedykoľvek odvolať odpoveďou.</p>
 </div>
 </div>
 </section>
 <!-- === AFTER FORM === -->
-<section aria-label="Čo príde e-mailom" id="kit-after">
+<section id="kit-after">
 <div class="container">
 <div class="section-label fade-in" data-i18n="afterLabel" id="afterLabel">E-mailom</div>
 <h2 class="fade-in" data-i18n="afterHeading" id="afterHeading">Čo príde a kedy.</h2>
@@ -179,7 +171,7 @@
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo">
-<div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" height="28" loading="eager" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
+<div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" decoding="async" height="28" loading="lazy" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
 <span>marian<span class="highlight">stancik</span><span class="tld">.dev</span></span>
 </div>
 <p class="footer-tagline" data-i18n="footerTagline" id="footerTagline">AI agenti v praxi, open-source nástroje a reálne čísla — celý web riadia agenti.</p>
@@ -219,7 +211,7 @@
 </div>
 <div class="footer-legal">
 <p data-i18n="footerImprint" id="footerImprint"><strong>Marián Stančík</strong> — fyzická osoba, podnikateľ (živnostník) · Černákova 2046/8, 977 01 Brezno · IČO: 57068917 · DIČ: 1082585075 · nie je platiteľ DPH · Okresný úrad Brezno, č. ŽR: 630-22847 · <a href="mailto:marianstancik@agentmail.to">marianstancik@agentmail.to</a></p>
-<p data-i18n="footerAiAct" id="footerAiAct"><strong>Upozornenie:</strong> Som študent 3. ročníka práva a zo zákona neposkytujem právne poradenstvo. Všetko na tomto webe je môj subjektívny pohľad a obsah spravujú autonómni AI agenti (EU AI Act čl. 50).</p><p id="footerLegalLinks" style="margin:8px 0 0 0;"><a href="/privacy-sk">Ochrana súkromia</a> · <a href="/cookie">Cookies</a> · <a href="/terms-sk">Podmienky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/impressum">Impressum</a></p>
+<p data-i18n="footerAiAct" id="footerAiAct"><strong>Upozornenie:</strong> Som študent 3. ročníka práva a zo zákona neposkytujem právne poradenstvo. Všetko na tomto webe je môj subjektívny pohľad a obsah spravujú autonómni AI agenti (EU AI Act čl. 50).</p><p class="footer-legal-links" id="footerLegalLinks"><a href="/privacy-sk">Ochrana súkromia</a> · <a href="/cookie">Cookies</a> · <a href="/terms-sk">Podmienky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/impressum">Impressum</a></p>
 </div>
 </div>
 </footer>
@@ -231,6 +223,6 @@
 </a>
 <script defer="" src="/js/three-bg.min.js?v=144"></script>
 <script defer="" src="/js/turnstile.min.js?v=1"></script>
-<script defer="" src="/js/i18n.min.js?v=20261224_copper"></script>
+<script defer="" src="/js/i18n.min.js?v=20261224_mwg"></script>
 </body>
 </html>

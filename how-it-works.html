@@ -66,37 +66,28 @@
   ]
 }
 </script>
-<script defer src="/js/posthog.min.js?v=consent5"></script>
-<link rel="stylesheet" href="/css/main.min.css?v=145">
+<script defer src="/js/posthog.min.js?v=consent6"></script>
+<link rel="stylesheet" href="/css/main.min.css?v=146">
 
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Knowledge Graph">
 </head>
 
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
-<svg width="0" height="0" style="position:absolute;visibility:hidden">
-  <defs>
-    <linearGradient id="bronzeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8D7251"/>
-      <stop offset="100%" stop-color="#D1B27F"/>
-    </linearGradient>
-  </defs>
-</svg>
-
 <canvas id="three-canvas"></canvas>
 <div class="content">
-<nav aria-label="Main navigation">
+<nav aria-label="Primary">
   <div class="nav-container">
     <a href="/" class="nav-logo" aria-label="marianstancik.dev home">
       <div class="brand-mark" aria-hidden="true"><img src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" sizes="28px" alt="Marian Stancik" width="28" height="28" class="brand-avatar" loading="eager"></div>
       <span class="nav-logo-text">marian<span class="highlight">stancik</span><span class="tld">.dev</span></span>
     </a>
     <div class="nav-right">
-      <div class="nav-links"><div class="lang-switcher lang-switcher-mobile"><button class="lang-btn active" data-lang-switch="en">EN</button>
-        <button class="lang-btn" data-lang-switch="sk">SK</button>
-          <button class="lang-btn" data-lang-switch="cs">CS</button>
-        <button class="lang-btn" data-lang-switch="de">DE</button>
-        <button class="lang-btn" data-lang-switch="pl">PL</button></div>
+      <div class="nav-links"><div class="lang-switcher lang-switcher-mobile"><button type="button" class="lang-btn active" data-lang-switch="en">EN</button>
+        <button type="button" class="lang-btn" data-lang-switch="sk">SK</button>
+          <button type="button" class="lang-btn" data-lang-switch="cs">CS</button>
+        <button type="button" class="lang-btn" data-lang-switch="de">DE</button>
+        <button type="button" class="lang-btn" data-lang-switch="pl">PL</button></div>
         <a href="/" class="nav-link" id="navHome" data-i18n="navHome">Home</a>
         <a href="/how-it-works" class="nav-link active" id="navHow" data-i18n="navHowItWorks">How it works</a>
         <a href="/tools" class="nav-link" id="navTools" data-i18n="navTools">Free Tools</a>
@@ -104,17 +95,17 @@
         <a href="/contact" class="nav-link nav-cta" id="navContact" data-i18n="navContact">Contact</a>
       </div>
       <div class="lang-switcher" aria-label="Language selector">
-        <button class="lang-btn active" id="btnEn" data-lang-switch="en">EN</button>
-        <button class="lang-btn" id="btnSk" data-lang-switch="sk">SK</button>
-        <button class="lang-btn" id="btnCs" data-lang-switch="cs">CS</button>
-        <button class="lang-btn" id="btnDe" data-lang-switch="de">DE</button>
-        <button class="lang-btn" id="btnPl" data-lang-switch="pl">PL</button>
+        <button type="button" class="lang-btn active" id="btnEn" data-lang-switch="en">EN</button>
+        <button type="button" class="lang-btn" id="btnSk" data-lang-switch="sk">SK</button>
+        <button type="button" class="lang-btn" id="btnCs" data-lang-switch="cs">CS</button>
+        <button type="button" class="lang-btn" id="btnDe" data-lang-switch="de">DE</button>
+        <button type="button" class="lang-btn" id="btnPl" data-lang-switch="pl">PL</button>
       </div>
-      <button class="mobile-toggle" aria-expanded="false" aria-label="Toggle menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg><span class="visually-hidden">Menu</span></button>
+      <button type="button" class="mobile-toggle" aria-expanded="false" aria-label="Toggle menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg></button>
     </div>
   </div>
 </nav>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 
 <!-- === HERO === -->
 <section id="hero">
@@ -139,7 +130,7 @@
 </section>
 
 <!-- === TEAM MAP === -->
-<section id="team-map" aria-label="The team map">
+<section id="team-map">
   <div class="container">
     <div class="section-label fade-in" id="teamLabel" data-i18n="teamLabel">The team</div>
     <h2 class="fade-in" id="teamHeading" data-i18n="teamHeading">14 agents, 14 roles.</h2>
@@ -208,7 +199,7 @@
 </section>
 
 <!-- === ONE DAY === -->
-<section id="one-day" aria-label="One day in the life of the team">
+<section id="one-day">
   <div class="container">
     <div class="section-label fade-in" id="dayLabel" data-i18n="dayLabel">One day</div>
     <h2 class="fade-in" id="dayHeading" data-i18n="dayHeading">One day in the life of the team.</h2>
@@ -224,7 +215,7 @@
 </section>
 
 <!-- === FIND === -->
-<section id="find" aria-label="What you will find here">
+<section id="find">
   <div class="container">
     <div class="section-label fade-in" id="findLabel" data-i18n="findLabel">What you'll find</div>
     <h2 class="fade-in" id="findHeading" data-i18n="findHeading">Where to go next.</h2>
@@ -260,7 +251,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="footer-logo">
-          <div class="brand-mark" aria-hidden="true"><img src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" sizes="28px" alt="Marian Stancik" width="28" height="28" class="brand-avatar" loading="eager"></div>
+          <div class="brand-mark" aria-hidden="true"><img src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" sizes="28px" alt="Marian Stancik" width="28" height="28" class="brand-avatar" loading="lazy" decoding="async"></div>
           <span>marian<span class="highlight">stancik</span><span class="tld">.dev</span></span>
         </div>
         <p class="footer-tagline" id="footerTagline" data-i18n="footerTagline">Practical AI agents, open-source tools, and honest numbers — run by agents.</p>
@@ -321,5 +312,6 @@
 </a>
 
 <script defer src="/js/three-bg.min.js?v=144"></script>
-<script defer src="/js/i18n.min.js?v=20261224_copper"></script>
+<script defer src="/js/i18n.min.js?v=20261224_mwg"></script>
 </body>
+</html>

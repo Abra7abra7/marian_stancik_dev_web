@@ -96,7 +96,7 @@ function switchLanguage(lang) {
       window.location.href = staticTarget;
       return;
     }
-    const pairedPages = ['services', 'privacy', 'terms', 'disclaimer'];
+    const pairedPages = ['privacy', 'terms', 'disclaimer'];
     for (const page of pairedPages) {
       if (path === `/${page}` || path === `/${page}.html`) {
         if (lang === 'sk' || lang === 'cs') {
@@ -141,7 +141,6 @@ function switchLanguage(lang) {
   }
 
   applyTranslations();
-  if (typeof loadDynamicPostsHome === 'function') loadDynamicPostsHome();
   if (typeof renderBlogIndexPosts === 'function') renderBlogIndexPosts();
   window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang } }));
   });
@@ -233,17 +232,7 @@ function applyTranslations() {
     }
   });
 
-  // 5. Dynamic link routing according to active language
-  const targetServicesHref = (currentLang === 'sk' || currentLang === 'cs') ? '/services-sk' : '/services';
-  document.querySelectorAll('a[href="/services"], a[href="/services-sk"], #navProducts, #navServices, .home-prod-card').forEach(el => {
-    if (el.tagName === 'A') {
-      const h = el.getAttribute('href');
-      if (h === '/services' || h === '/services-sk') {
-        el.setAttribute('href', targetServicesHref);
-      }
-    }
-  });
-
+  // 5. Dynamic legal link routing according to active language
   const legalPages = ['privacy', 'terms', 'disclaimer'];
   legalPages.forEach(p => {
     const targetHref = (currentLang === 'sk' || currentLang === 'cs') ? `/${p}-sk` : `/${p}`;
@@ -260,65 +249,20 @@ function applyTranslations() {
   });
 }
 
-async function loadDynamicPostsHome() {
-  try {
-    const res = await fetch('/blog/posts.json');
-    if (!res.ok) return;
-    const posts = await res.json();
-    if (!Array.isArray(posts) || posts.length === 0) return;
-    const container = document.getElementById('homeBlogGrid');
-    if (!container) return;
-    const d = translations[currentLang] || translations.en;
-
-    container.innerHTML = posts.slice(0, 3).map(p => {
-      let title = p.title;
-      let excerpt = p.excerpt;
-      let date = p.displayDate;
-      let targetUrl = p.url;
-
-      if (currentLang === 'sk' || (currentLang === 'cs' && !p.urlCs)) {
-        title = p.titleSk || p.title;
-        excerpt = p.excerptSk || p.excerpt;
-        date = p.displayDateSk || p.displayDate;
-        targetUrl = p.urlSk || p.url;
-      } else if (currentLang === 'cs') {
-        title = p.titleCs || p.titleSk || p.title;
-        excerpt = p.excerptCs || p.excerptSk || p.excerpt;
-        date = p.displayDateCs || p.displayDateSk || p.displayDate;
-        targetUrl = p.urlCs || p.urlSk || p.url;
-      } else if (currentLang === 'de') {
-        title = p.titleDe || p.title;
-        excerpt = p.excerptDe || p.excerpt;
-        date = p.displayDateDe || p.displayDate;
-        targetUrl = p.urlDe || p.url;
-      } else if (currentLang === 'pl') {
-        title = p.titlePl || p.title;
-        excerpt = p.excerptPl || p.excerpt;
-        date = p.displayDatePl || p.displayDate;
-        targetUrl = p.urlPl || p.url;
-      }
-
-      return `
-<a href="/${targetUrl}" class="blog-card fade-in visible">
-  <div class="blog-card-date">${date}</div>
-  <h3>${title}</h3>
-  <p>${excerpt}</p>
-  <div class="blog-card-arrow">${d.blogReadPost || 'Read post'} <span>→</span></div>
-</a>`;
-    }).join('');
-  } catch(e){}
-}
-
 async function renderBlogIndexPosts() {
   const enGroup = document.getElementById('postsEn');
   const skGroup = document.getElementById('postsSk');
   const deGroup = document.getElementById('postsDe');
   const plGroup = document.getElementById('postsPl');
   if (enGroup && skGroup && deGroup && plGroup) {
-    enGroup.style.display = currentLang === 'en' ? 'block' : 'none';
-    skGroup.style.display = currentLang === 'sk' ? 'block' : 'none';
-    deGroup.style.display = currentLang === 'de' ? 'block' : 'none';
-    plGroup.style.display = currentLang === 'pl' ? 'block' : 'none';
+    enGroup.classList.toggle('posts-group-hidden', currentLang !== 'en');
+    skGroup.classList.toggle('posts-group-hidden', currentLang !== 'sk');
+    deGroup.classList.toggle('posts-group-hidden', currentLang !== 'de');
+    plGroup.classList.toggle('posts-group-hidden', currentLang !== 'pl');
+    enGroup.style.display = '';
+    skGroup.style.display = '';
+    deGroup.style.display = '';
+    plGroup.style.display = '';
     return;
   }
   const container = document.getElementById('postContainer');
@@ -328,9 +272,9 @@ async function renderBlogIndexPosts() {
     if (!res.ok) return;
     const posts = await res.json();
     if (!Array.isArray(posts) || posts.length === 0) return;
-    const d = translations[currentLang] || translations.en;
 
-    container.innerHTML = posts.map(p => {
+    const frag = document.createDocumentFragment();
+    posts.forEach(p => {
       let title = p.title;
       let excerpt = p.excerpt;
       let date = p.displayDate;
@@ -363,20 +307,44 @@ async function renderBlogIndexPosts() {
         targetUrl = p.urlPl || p.url;
       }
 
-      const tagsHtml = (p.tags || []).map(t => `<span>${t}</span>`).join('');
+      const a = document.createElement('a');
+      a.href = '/' + targetUrl;
+      a.className = 'post-item fade-in visible';
+      a.setAttribute('lang', currentLang);
 
-      return `
-<a href="/${targetUrl}" class="post-item fade-in visible" lang="${currentLang}">
-  <div class="post-top">
-    <span class="post-date">${date}</span>
-    <span class="post-read">${readTime}</span>
-  </div>
-  <h2>${title}</h2>
-  <p>${excerpt}</p>
-  <div class="post-tags">${tagsHtml}</div>
-</a>`;
-    }).join('');
-  } catch(e){}
+      const top = document.createElement('div');
+      top.className = 'post-top';
+      const dateEl = document.createElement('span');
+      dateEl.className = 'post-date';
+      dateEl.textContent = date || '';
+      const readEl = document.createElement('span');
+      readEl.className = 'post-read';
+      readEl.textContent = readTime || '';
+      top.appendChild(dateEl);
+      top.appendChild(readEl);
+
+      const h2 = document.createElement('h2');
+      h2.textContent = title || '';
+      const desc = document.createElement('p');
+      desc.textContent = excerpt || '';
+
+      const tagsWrap = document.createElement('div');
+      tagsWrap.className = 'post-tags';
+      (p.tags || []).forEach(t => {
+        const sp = document.createElement('span');
+        sp.textContent = t;
+        tagsWrap.appendChild(sp);
+      });
+
+      a.appendChild(top);
+      a.appendChild(h2);
+      a.appendChild(desc);
+      a.appendChild(tagsWrap);
+      frag.appendChild(a);
+    });
+    container.textContent = '';
+    container.appendChild(frag);
+  } catch (e) {}
 }
 
 // Scroll / Fade-in Initialization
@@ -391,10 +359,8 @@ function bootI18n() {
     initScrollObserver();
     applyTranslations();
     if ('requestIdleCallback' in window) {
-      requestIdleCallback(loadDynamicPostsHome);
       requestIdleCallback(renderBlogIndexPosts);
     } else {
-      setTimeout(loadDynamicPostsHome, 50);
       setTimeout(renderBlogIndexPosts, 50);
     }
   });
@@ -405,19 +371,40 @@ if (document.readyState === 'loading') {
   bootI18n();
 }
 
-// Mobile nav toggle
+// Mobile nav toggle (with inert background & Escape dismiss)
+function setMobileNavState(isOpen) {
+  const nav = document.querySelector('.nav-links');
+  const toggle = document.querySelector('.mobile-toggle');
+  if (!nav) return;
+  nav.classList.toggle('open', isOpen);
+  toggle?.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  const shouldInert = Boolean(isOpen && window.innerWidth <= 900);
+  document.querySelectorAll('main, footer').forEach(el => {
+    el.inert = shouldInert;
+  });
+}
+
 document.querySelector('.mobile-toggle')?.addEventListener('click', function() {
   const nav = document.querySelector('.nav-links');
-  const isOpen = nav?.classList.toggle('open');
-  this.setAttribute('aria-expanded', isOpen);
+  const nextOpen = !nav?.classList.contains('open');
+  setMobileNavState(nextOpen);
+});
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    const nav = document.querySelector('.nav-links');
+    if (nav && nav.classList.contains('open')) {
+      setMobileNavState(false);
+      document.querySelector('.mobile-toggle')?.focus();
+    }
+  }
 });
 
 document.addEventListener('click', function(e) {
   const nav = document.querySelector('.nav-links');
   const toggle = document.querySelector('.mobile-toggle');
   if (nav && nav.classList.contains('open') && !nav.contains(e.target) && !toggle?.contains(e.target)) {
-    nav.classList.remove('open');
-    toggle?.setAttribute('aria-expanded', 'false');
+    setMobileNavState(false);
   }
 });
 
@@ -454,11 +441,20 @@ document.addEventListener('click', function(e) {
           : isPl ? 'Twój adres e-mail zostanie trwale usunięty bez zbędnej zwłoki (najpóźniej w ciągu 30 dni zgodnie z art. 17 RODO) i nie otrzymasz już żadnych wiadomości.'
           : 'Your email will be permanently deleted from the operator’s inbox without undue delay (within 30 days at the latest under Art. 17 GDPR) and no further emails will be sent. A confirmation email is on its way.';
         status.className = 'lead-status lead-success';
-        status.innerHTML = `
-          <div style="text-align:left;padding:18px 20px;border-radius:12px;border:1px solid rgba(205,127,50,0.45);background:rgba(205,127,50,0.08);margin-top:8px;">
-            <p style="margin:0 0 8px;font-weight:700;font-size:1.05rem;color:#F0F0F5;">${uTitle}</p>
-            <p style="margin:0;color:#CBD5E1;font-size:0.92rem;line-height:1.55;">${uDesc}</p>
-          </div>`;
+        status.setAttribute('role', 'status');
+        status.setAttribute('aria-live', 'polite');
+        const card = document.createElement('div');
+        card.className = 'lead-card';
+        const titleP = document.createElement('p');
+        titleP.className = 'lead-card-title';
+        titleP.textContent = uTitle;
+        const descP = document.createElement('p');
+        descP.className = 'lead-card-desc lead-card-desc-last';
+        descP.textContent = uDesc;
+        card.appendChild(titleP);
+        card.appendChild(descP);
+        status.textContent = '';
+        status.appendChild(card);
       } else {
         status.className = 'lead-status lead-error';
         status.textContent = (isSk || isCs)
@@ -512,16 +508,38 @@ document.addEventListener('click', function(e) {
       };
 
       status.className = 'lead-status lead-success';
-      status.innerHTML = `
-        <div style="text-align:left;padding:18px 20px;border-radius:12px;border:1px solid rgba(205,127,50,0.45);background:rgba(205,127,50,0.08);margin-top:8px;">
-          <p style="margin:0 0 8px;font-weight:700;font-size:1.05rem;color:#F0F0F5;">${copy.title}</p>
-          <p style="margin:0 0 16px;color:#CBD5E1;font-size:0.92rem;line-height:1.55;">${copy.desc}</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
-            <a href="${kitFile}" download class="btn-primary" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;">⬇ ${copy.dl}</a>
-            <a href="${langPrefix}/tools/prompt-library" class="btn-secondary" style="display:inline-flex;align-items:center;text-decoration:none;">${copy.lib} →</a>
-          </div>
-          <p style="margin:0;font-size:0.82rem;color:#94A3B8;">${copy.tip}</p>
-        </div>`;
+      status.setAttribute('role', 'status');
+      status.setAttribute('aria-live', 'polite');
+      const card = document.createElement('div');
+      card.className = 'lead-card';
+      const titleP = document.createElement('p');
+      titleP.className = 'lead-card-title';
+      titleP.textContent = copy.title;
+      const descP = document.createElement('p');
+      descP.className = 'lead-card-desc';
+      descP.textContent = copy.desc;
+      const actions = document.createElement('div');
+      actions.className = 'lead-card-actions';
+      const dlA = document.createElement('a');
+      dlA.href = kitFile;
+      dlA.setAttribute('download', '');
+      dlA.className = 'btn-primary';
+      dlA.textContent = '⬇ ' + copy.dl;
+      const libA = document.createElement('a');
+      libA.href = `${langPrefix}/tools/prompt-library`;
+      libA.className = 'btn-secondary';
+      libA.textContent = copy.lib + ' →';
+      actions.appendChild(dlA);
+      actions.appendChild(libA);
+      const tipP = document.createElement('p');
+      tipP.className = 'lead-card-tip';
+      tipP.textContent = copy.tip;
+      card.appendChild(titleP);
+      card.appendChild(descP);
+      card.appendChild(actions);
+      card.appendChild(tipP);
+      status.textContent = '';
+      status.appendChild(card);
     } else if (state === '2') {
       status.className = 'lead-status lead-error';
       status.textContent = (isSk || isCs)
@@ -542,16 +560,35 @@ document.addEventListener('click', function(e) {
 })();
 
 // Lead form
+const leadEmailInput = document.getElementById('leadEmail');
+leadEmailInput?.addEventListener('input', function() {
+  if (this.hasAttribute('aria-invalid')) this.removeAttribute('aria-invalid');
+});
+
 document.getElementById('leadForm')?.addEventListener('submit', async function(e) {
   e.preventDefault();
   const btn = document.getElementById('subscribeBtn');
   const status = document.getElementById('leadStatus');
-  const email = document.getElementById('leadEmail')?.value.trim();
-  if (!email) return;
+  const emailInput = document.getElementById('leadEmail');
+  const email = emailInput?.value.trim();
+  if (!email) {
+    emailInput?.setAttribute('aria-invalid', 'true');
+    emailInput?.focus();
+    return;
+  }
   btn.disabled = true;
   btn.textContent = '...';
   status.textContent = '';
   status.className = 'lead-status';
+  status.setAttribute('role', 'status');
+  status.setAttribute('aria-live', 'polite');
+  const successMsg = {
+    sk: '✅ Takmer hotovo! Poslali sme ti potvrdzovací e-mail — klikni na odkaz v ňom a Kit ti príde.',
+    cs: '✅ Téměř hotovo! Poslali jsme ti potvrzovací e-mail — klikni na odkaz v něm a Kit ti přijde.',
+    de: '✅ Fast fertig! Wir haben dir eine Bestätigungs-E-Mail geschickt — klicke auf den Link darin.',
+    pl: '✅ Prawie gotowe! Wysłaliśmy e-mail potwierdzający — kliknij link w nim.',
+    en: '✅ Almost done! We sent you a confirmation email — click the link in it and the Kit is on its way.'
+  };
   try {
     const consentChecked = Boolean(document.querySelector('#leadForm input[name="gdpr_consent_check"]')?.checked);
     const hpVal = document.querySelector('#leadForm input[name="hp"]')?.value || '';
@@ -562,16 +599,24 @@ document.getElementById('leadForm')?.addEventListener('submit', async function(e
     });
     const data = await res.json();
     if (res.ok && data.status === 'ok') {
-      status.textContent = currentLang === 'sk' ? '✅ Takmer hotovo! Poslali sme ti potvrdzovací e-mail — klikni na odkaz v ňom a Kit ti príde.' : (currentLang === 'de' ? '✅ Fast fertig! Wir haben dir eine Bestätigungs-E-Mail geschickt — klicke auf den Link darin.' : (currentLang === 'pl' ? '✅ Prawie gotowe! Wysłaliśmy e-mail potwierdzający — kliknij link w nim.' : '✅ Almost done! We sent you a confirmation email — click the link in it and the Kit is on its way.'));
+      status.textContent = successMsg[currentLang] || successMsg.en;
       status.className = 'lead-status lead-success';
-      document.getElementById('leadEmail').value = '';
+      status.setAttribute('role', 'status');
+      status.setAttribute('aria-live', 'polite');
+      emailInput?.removeAttribute('aria-invalid');
+      if (emailInput) emailInput.value = '';
     } else {
       status.textContent = '❌ ' + (data.error || 'Error. Try again.');
       status.className = 'lead-status lead-error';
+      status.setAttribute('role', 'alert');
+      emailInput?.setAttribute('aria-invalid', 'true');
+      emailInput?.focus();
     }
   } catch (err) {
     status.textContent = '❌ Network error.';
     status.className = 'lead-status lead-error';
+    status.setAttribute('role', 'alert');
+    emailInput?.setAttribute('aria-invalid', 'true');
   }
   btn.disabled = false;
   btn.textContent = translations[currentLang]?.subscribeBtn || 'Subscribe';

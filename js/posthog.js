@@ -181,82 +181,99 @@
     setTimeout(purgePostHogStorage, 300);
   }
 
-  // ---------- UI ----------
-  var STYLE_ID = 'ms-consent-style';
-  function injectStyle() {
-    if (document.getElementById(STYLE_ID)) return;
-    var css = '' +
-      '.ms-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:640px;margin:0 auto;' +
-      'background:var(--color-bg-secondary,#0D1520);color:var(--color-text,#F4F7FB);border:1px solid var(--color-border-hover,rgba(183,153,112,.48));' +
-      'border-radius:16px;padding:20px 22px;box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 24px var(--color-glow,rgba(141,114,81,.22));' +
-      'font-family:inherit;font-size:14px;line-height:1.55;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}' +
-      '.ms-consent[hidden]{display:none}' +
-      '.ms-consent h2{margin:0 0 6px;font-size:16px;font-weight:600;color:var(--color-accent,#B79970);letter-spacing:.01em;border:0;padding:0}' +
-      '.ms-consent p{margin:0 0 14px;color:var(--color-text-muted,#B4C0CF);font-size:13.5px}' +
-      '.ms-consent a{color:var(--color-accent,#B79970);text-decoration:underline}' +
-      '.ms-consent-actions{display:flex;gap:10px;flex-wrap:wrap}' +
-      '.ms-consent-btn{flex:1 1 140px;min-height:42px;padding:10px 16px;border-radius:10px;cursor:pointer;font:inherit;font-size:14px;font-weight:600;' +
-      'background:transparent;color:var(--color-text,#F4F7FB);border:1px solid var(--color-accent,#B79970);transition:background .2s,color .2s}' +
-      '.ms-consent-btn:hover{background:var(--color-accent,#B79970);color:var(--color-bg,#0D1520)}' +
-      '.ms-consent-btn:focus-visible{outline:2px solid var(--color-accent,#B79970);outline-offset:2px}' +
-      '.ms-consent-link{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}' +
-      '.ms-consent-link:hover{color:var(--color-primary,#A88A62)}' +
-      '.ms-consent-footer{margin:8px 0 0;text-align:center;font-size:.75rem}' +
-      '@media (max-width:480px){.ms-consent{left:10px;right:10px;bottom:10px;padding:16px}}';
-    var s = document.createElement('style');
-    s.id = STYLE_ID;
-    s.textContent = css;
-    document.head.appendChild(s);
+  // ---------- UI (native <dialog>; styles live in css/main.css, fallback css/consent.min.css on standalone pages) ----------
+  function ensureStyles() {
+    if (document.querySelector('link[href*="main.min.css"], link[href*="consent.min.css"]')) return;
+    var link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = '/css/consent.min.css?v=1';
+    document.head.appendChild(link);
   }
 
   var banner = null;
   function render() {
     var x = t();
-    banner.innerHTML =
-      '<h2 id="ms-consent-title"></h2>' +
-      '<p id="ms-consent-desc"><span></span> <a href="/cookie"></a></p>' +
-      '<div class="ms-consent-actions">' +
-        '<button type="button" class="ms-consent-btn" data-ms-consent="reject"></button>' +
-        '<button type="button" class="ms-consent-btn" data-ms-consent="accept"></button>' +
-      '</div>';
-    banner.querySelector('h2').textContent = x.title;
-    banner.querySelector('p span').textContent = x.body;
-    var moreLink = banner.querySelector('p a');
-    moreLink.textContent = x.more;
+    banner.textContent = '';
+
+    var h2 = document.createElement('h2');
+    h2.id = 'ms-consent-title';
+    h2.textContent = x.title;
+
+    var p = document.createElement('p');
+    p.id = 'ms-consent-desc';
+    var span = document.createElement('span');
+    span.textContent = x.body + ' ';
+    var moreLink = document.createElement('a');
     moreLink.setAttribute('href', x.cookieUrl || '/cookie-en');
-    banner.querySelector('[data-ms-consent="reject"]').textContent = x.reject;
-    banner.querySelector('[data-ms-consent="accept"]').textContent = x.accept;
+    moreLink.textContent = x.more;
+    p.appendChild(span);
+    p.appendChild(moreLink);
+
+    var actions = document.createElement('div');
+    actions.className = 'ms-consent-actions';
+
+    var rejectBtn = document.createElement('button');
+    rejectBtn.type = 'button';
+    rejectBtn.className = 'ms-consent-btn';
+    rejectBtn.setAttribute('data-ms-consent', 'reject');
+    rejectBtn.textContent = x.reject;
+
+    var acceptBtn = document.createElement('button');
+    acceptBtn.type = 'button';
+    acceptBtn.className = 'ms-consent-btn';
+    acceptBtn.setAttribute('data-ms-consent', 'accept');
+    acceptBtn.textContent = x.accept;
+
+    actions.appendChild(rejectBtn);
+    actions.appendChild(acceptBtn);
+
+    banner.appendChild(h2);
+    banner.appendChild(p);
+    banner.appendChild(actions);
   }
 
   function ensureBanner() {
     if (banner) return banner;
-    injectStyle();
-    banner = document.createElement('div');
+    banner = document.createElement('dialog');
     banner.className = 'ms-consent';
-    banner.setAttribute('role', 'dialog');
-    banner.setAttribute('aria-modal', 'false');
     banner.setAttribute('aria-labelledby', 'ms-consent-title');
     banner.setAttribute('aria-describedby', 'ms-consent-desc');
-    banner.hidden = true;
     render();
     banner.addEventListener('click', function (ev) {
-      var b = ev.target.closest('[data-ms-consent]');
+      var b = ev.target.closest && ev.target.closest('[data-ms-consent]');
       if (!b) return;
       decide(b.getAttribute('data-ms-consent') === 'accept' ? 'granted' : 'denied');
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && banner && banner.open && !banner.matches(':modal')) {
+        close();
+      }
     });
     document.body.appendChild(banner);
     return banner;
   }
 
-  function open(focus) {
+  function open(asModal) {
     ensureBanner();
     render();
-    banner.hidden = false;
-    // Focus only when opened on request (keyboard users); on first visit neither button is pre-selected.
-    var first = focus === true && banner.querySelector('[data-ms-consent]');
-    if (first) try { first.focus({ preventScroll: true }); } catch (e) {}
+    if (banner.open) {
+      try { banner.close(); } catch (e) { banner.removeAttribute('open'); }
+    }
+    if (asModal === true && typeof banner.showModal === 'function') {
+      banner.showModal();
+      var first = banner.querySelector('[data-ms-consent]');
+      if (first) try { first.focus({ preventScroll: true }); } catch (e) {}
+    } else if (typeof banner.show === 'function') {
+      banner.show();
+    } else {
+      banner.setAttribute('open', '');
+    }
   }
-  function close() { if (banner) banner.hidden = true; }
+  function close() {
+    if (!banner) return;
+    if (banner.open && typeof banner.close === 'function') banner.close();
+    else banner.removeAttribute('open');
+  }
 
   function decide(status) {
     writeConsent(status);
@@ -284,7 +301,7 @@
   function relabel() {
     var b = document.getElementById('ms-consent-settings');
     if (b) b.textContent = t().settings;
-    if (banner && !banner.hidden) render();
+    if (banner && banner.open) render();
   }
 
   document.addEventListener('click', function (ev) {
@@ -301,14 +318,14 @@
   };
 
   function boot() {
-    injectStyle();
+    ensureStyles();
     addFooterLink();
     var c = readConsent();
     if (c === 'granted') {
       loadPostHog();
     } else {
       purgePostHogStorage(); // remove ph_* left by the previous (non-consent) setup
-      if (c !== 'denied') open();
+      if (c !== 'denied') open(false);
     }
   }
 

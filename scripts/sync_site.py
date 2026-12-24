@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Sync Site Engine — Single Source of Truth Orchestration
-Reads site.config.json + locales/{en,sk,de,pl}.json (+ per-language pages from build_i18n.py) and automatically:
+Reads site.config.json (+ per-language pages from build_i18n.py) and automatically:
 1. Generates clean .md markdown alternates for all blog posts (fixing 404 on Link headers).
 2. Generates updated llms.txt & llms-full.txt (with all 6 articles + products).
 3. Generates complete sitemap.xml with proper hreflang alternate tags.
@@ -16,7 +16,6 @@ from html.parser import HTMLParser
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_PATH = os.path.join(BASE_DIR, 'site.config.json')
-LOCALES_DIR = os.path.join(BASE_DIR, 'locales')
 POSTS_DIR = os.path.join(BASE_DIR, 'blog', 'posts')
 POSTS_SK_DIR = os.path.join(BASE_DIR, 'blog', 'posts', 'sk')
 POSTS_JSON = os.path.join(BASE_DIR, 'blog', 'posts.json')
@@ -27,15 +26,6 @@ SITEMAP_XML = os.path.join(BASE_DIR, 'sitemap.xml')
 def load_config():
     with open(CONFIG_PATH, 'r', encoding='utf-8') as f:
         return json.load(f)
-
-def load_locales():
-    locales = {}
-    for code in ['en', 'sk', 'de', 'pl']:
-        p = os.path.join(LOCALES_DIR, f"{code}.json")
-        if os.path.exists(p):
-            with open(p, 'r', encoding='utf-8') as f:
-                locales[code] = json.load(f)
-    return locales
 
 class HTMLToMarkdownExtractor(HTMLParser):
     def __init__(self):
@@ -418,9 +408,9 @@ def sync_blog_index_template():
         ('de', 'postsDe', True),
         ('pl', 'postsPl', True),
     ]:
-        style_attr = ' style="display:none;"' if hidden else ''
+        cls_attr = 'posts-group posts-group-hidden' if hidden else 'posts-group'
         cards = ''.join(post_card(p, lang) for p in posts if post_exists(lang, p['slug']))
-        groups.append(f'    <div id="{gid}" class="posts-group"{style_attr}>{cards}\n    </div>')
+        groups.append(f'    <div id="{gid}" class="{cls_attr}">{cards}\n    </div>')
     new_main_inner = "\n" + "\n\n".join(groups) + "\n  "
     doc, n_main = re.subn(
         r'(<main class="post-list" id="postContainer">).*?(</main>)',
