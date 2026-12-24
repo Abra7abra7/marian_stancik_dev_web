@@ -66,7 +66,7 @@
 
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = p.gold ? 'rgba(190, 173, 144, 0.55)' : 'rgba(148, 174, 206, 0.35)';
+      ctx.fillStyle = p.gold ? 'rgba(183, 153, 112, 0.55)' : 'rgba(148, 174, 206, 0.35)';
       ctx.fill();
 
       for (let j = i + 1; j < COUNT; j++) {
@@ -79,7 +79,7 @@
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(q.x, q.y);
-          ctx.strokeStyle = `rgba(137, 109, 73, ${alpha.toFixed(3)})`;
+          ctx.strokeStyle = `rgba(141, 114, 81, ${alpha.toFixed(3)})`;
           ctx.lineWidth = 0.7;
           ctx.stroke();
         }
@@ -93,7 +93,7 @@
         ctx.beginPath();
         ctx.moveTo(p.x, p.y);
         ctx.lineTo(mx, my);
-        ctx.strokeStyle = `rgba(190, 173, 144, ${alpha.toFixed(3)})`;
+        ctx.strokeStyle = `rgba(183, 153, 112, ${alpha.toFixed(3)})`;
         ctx.lineWidth = 0.8;
         ctx.stroke();
       }

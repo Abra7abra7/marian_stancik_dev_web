@@ -65,6 +65,14 @@
 - Na webe má byť **čo najmenej osobných informácií o autorovi** — len absolútne minimálne požiadavky zo zákona (povinné údaje živnostníka v pätičke/impressum), priamy kontakt (WhatsApp číslo, agent email) a sociálne siete.
 - **Nikdy nezobrazovať mesto (Brezno) ani zbytočné osobné detaily** v hero sekcii, pri fotke alebo v marketingových kartách. Pri fotke uvádzať len meno a čo robí/stavia (AI agenti, Hermes Agent & OpenBot).
 
+## Visual Identity & Locked Color Palette
+- **Emblem Midnight Navy (Surfaces):** `#0D1520` (background), `#090F18` (deep), `#0E1724` (secondary), `#131D2C` (emblem background & cards), `#19263A` (card hover), `#162234` (featured card).
+- **Emblem Bronze (Locked Accent):**
+  - `--color-primary-deep`: `#8D7251` (deep bronze borders, dividers, email CTA buttons)
+  - `--color-primary`: `#A88A62` (main emblem stroke bronze)
+  - `--color-accent` / `--color-primary-bright`: `#B79970` (bright bronze accent, links, active states)
+  - `--color-accent-hover`: `#D1B27F` (star highlight hover sheen)
+
 ## Contact & Channels
 - **WhatsApp (priamy kontakt):** `+421 940 377 855` (`https://wa.me/421940377855`)
 - **Profesionálny e-mail spravovaný agentom:** `marianstancik@agentmail.to`
@@ -77,5 +85,6 @@
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2026-12-24) — Locked exact Emblem Bronze palette (`#8D7251` / `#A88A62` / `#B79970` / `#D1B27F`) on Emblem Midnight Navy (`#0D1520` / `#131D2C`) sampled from the official emblem.
 - v2 (2026-12-24) — Unified 12-month OpenRouter telemetry (11.5B tokens / $416.19 / 86.1% cache hit), brushed bronze & champagne (`#6A5438` / `#9C896A` / `#BEAD90` / `#E1D4BA`) + polar blue (`#002147` / `#060E1A`) palette direction (1A + 2A).
 - v1 (2026-11-25) — Initial brand voice and positioning document based on Marian's direct input: plain-language simplicity, "what I am / what I am not", 4B tokens / $200 vs $15k proof point, Hermes Agent & OpenBot stack, 3rd-year law student disclaimer, WhatsApp primary contact, agent-managed email, Slovak tykanie.

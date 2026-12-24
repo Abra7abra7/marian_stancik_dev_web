@@ -162,11 +162,11 @@ export async function onRequestPost(context) {
       ? `Ahoj,\n\nraz si požiadal(a) o AI Agent Starter Kit na marianstancik.dev.\n\nPosledný krok: potvrď prihlásenie kliknutím na tento odkaz:\n${confirmUrl}\n\nBez potvrdenia ti nič nepošleme. Odkaz platí 30 dní.\n\nAk si o to nepožiadal(a), tento e-mail ignoruj a nič sa nestane.\n\n— Marian Stancik\n\n(Poznámka podľa čl. 50 EU AI Act: Tento e-mail odoslal automatizovaný systém marianstancik.dev pod ľudským dohľadom.)`
       : `Hi,\n\nyou requested the AI Agent Starter Kit on marianstancik.dev.\n\nOne last step: confirm your subscription by clicking this link:\n${confirmUrl}\n\nNothing gets sent without confirmation. The link is valid for 30 days.\n\nIf you did not request this, ignore this email and nothing happens.\n\n— Marian Stancik\n\n(EU AI Act Art. 50 notice: This email was sent by an automated system on marianstancik.dev under human oversight.)`;
     const confHtml = `<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#222;">
-      <h2 style="color:#6A5438;">${lang === 'sk' ? 'Potvrď prihlásenie' : 'Confirm your subscription'}</h2>
+      <h2 style="color:#8D7251;">${lang === 'sk' ? 'Potvrď prihlásenie' : 'Confirm your subscription'}</h2>
       <p>${lang === 'sk'
         ? 'Raz si požiadal(a) o AI Agent Starter Kit. Posledný krok: klikni na potvrdzovacie tlačidlo nižšie. Bez potvrdenia ti nič nepošleme.'
         : 'You requested the AI Agent Starter Kit. One last step: click the confirmation button below. Nothing gets sent without confirmation.'}</p>
-      <p><a href="${confirmUrl}" style="display:inline-block;background:#6A5438;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:bold;">${lang === 'sk' ? 'Potvrdiť prihlásenie' : 'Confirm subscription'}</a></p>
+      <p><a href="${confirmUrl}" style="display:inline-block;background:#8D7251;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:bold;">${lang === 'sk' ? 'Potvrdiť prihlásenie' : 'Confirm subscription'}</a></p>
       <p style="font-size:0.8rem;color:#888;">${lang === 'sk' ? 'Odkaz platí 30 dní. Ak si o to nepožiadal(a), ignoruj tento e-mail.' : 'The link is valid for 30 days. If you did not request this, ignore this email.'}</p>
       <p style="font-size:0.75rem;color:#999;">${lang === 'sk' ? 'EU AI Act čl. 50: Automatizovaný e-mail zo systému marianstancik.dev pod ľudským dohľadom.' : 'EU AI Act Art. 50: Automated email from marianstancik.dev under human oversight.'}</p>
     </body></html>`;
