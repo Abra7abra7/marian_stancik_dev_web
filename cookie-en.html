@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cookie &amp; Storage Policy — Marian Stancik</title>
-<meta name="description" content="Information about cookies, localStorage, and opt-in PostHog EU analytics on marianstancik.dev. Operated by Marian Stancik (Sole Proprietor).">
+<meta name="description" content="Information about localStorage and cookieless Cloudflare Web Analytics on www.marianstancik.dev. Operated by Marian Stancik (Sole Proprietor).">
 <meta name="robots" content="index, follow">
 <meta name="ai-generated-content" content="true">
 <meta property="og:title" content="Cookie &amp; Storage Policy — Marian Stancik">
@@ -54,7 +54,7 @@ a:hover { color: #B79970; }
 .back-link:hover { color: #A88A62; }
 @media (max-width: 480px) { body { padding: 1.5rem 1rem; } h1 { font-size: 1.5rem; } th, td { font-size: 0.8rem; padding: 8px 6px; } }
 </style>
-<script defer src="/js/posthog.min.js?v=consent7"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "95172c5b534441ddb78006601f6cbb86"}'></script>
 </head>
 <body>
 
@@ -87,19 +87,9 @@ a:hover { color: #B79970; }
 <td>Until deleted by the user</td>
 </tr>
 <tr>
-<td>LocalStorage: <code>ms_consent_analytics</code></td>
-<td>Remembering your analytics-cookie choice</td>
-<td>12 months</td>
-</tr>
-<tr>
 <td>Session storage / token: <strong>Cloudflare Turnstile</strong> (when enabled)</td>
 <td>Optional anti-spam/anti-bot protection of the <code>#leadForm</code> (no tracking, no marketing; enabled only when the operator switches the key on)</td>
 <td>Short-lived, during form submission</td>
-</tr>
-<tr>
-<td>LocalStorage: <code>ms_self</code> (optional operator flag)</td>
-<td>Triggered only manually via <code>/?self=1</code> to exclude the operator&rsquo;s own visits from analytics (not set for regular visitors)</td>
-<td>Until cleared (<code>/?self=0</code>)</td>
 </tr>
 <tr>
 <td>Anti-spam protection (honeypot fields)</td>
@@ -109,12 +99,11 @@ a:hover { color: #B79970; }
 </tbody>
 </table>
 
-<h3>B. Analytics — <strong>opt-in consent only</strong></h3>
+<h3>B. Analytics — <strong>Cloudflare Web Analytics (cookieless &amp; zero browser storage)</strong></h3>
 <ul>
-<li>After you click &ldquo;Accept&rdquo; (the &ldquo;Analytics cookies&rdquo; dialog in the footer), PostHog EU Cloud (Frankfurt, Germany) loads with <code>localStorage</code> + cookie persistence (including <code>ph_*</code> keys in <code>localStorage</code>, <code>sessionStorage</code> and cookies) and starts recording traffic (page views, tool-usage events, and basic interactions via <code>autocapture</code> with <code>mask_all_text: true</code> enabled; session recording is disabled).</li>
-<li>Without consent, nothing is stored and no request is sent to PostHog (verified in <code>js/posthog.js</code>: before opt-in, no <code>ph_*</code> cookie or <code>localStorage</code> entry is created).</li>
-<li>No cross-site tracking between websites and no remarketing.</li>
-<li>You can change your consent at any time via &ldquo;Cookie settings&rdquo; (opting out stops further recording).</li>
+<li>This website uses <strong>Cloudflare Web Analytics</strong> (<code>static.cloudflareinsights.com/beacon.min.js</code>), which sets <strong>no cookies, no localStorage, and no sessionStorage</strong> and does not fingerprint visitors.</li>
+<li>Only aggregated statistics are collected (page views, visits, referrer, country, device type, browser, and Core Web Vitals: LCP, INP, CLS) under legitimate interest (Art. 6(1)(f) GDPR).</li>
+<li>No cross-site tracking, profiling, or remarketing. A monthly aggregated summary with zero personal data is emailed to the operator.</li>
 </ul>
 
 <h3>C. What the website DOES NOT USE</h3>
@@ -126,12 +115,12 @@ a:hover { color: #B79970; }
 <h2>3. Conclusion for the Banner</h2>
 <ul>
 <li>Strictly necessary storage does not fall under the consent requirement &rarr; no banner is needed for this category.</li>
-<li>Analytics (PostHog) is implemented as opt-in &rarr; it meets the active-consent requirement; a passive banner (&ldquo;by continuing you agree&rdquo;) is not used.</li>
+<li>Analytics (<strong>Cloudflare Web Analytics</strong>) stores zero data or cookies in your browser &rarr; <strong>no cookie banner is required</strong> and none is displayed.</li>
 <li>If, in the future, analytics with default cookies or marketing tools were added, an amendment of this policy and of consent would be required.</li>
 </ul>
 
 <h2>4. How to Clear Stored Data</h2>
-<p>You can delete LocalStorage and cookies at any time in your browser (Settings &rarr; Privacy and security &rarr; Clear browsing data), or via &ldquo;Cookie settings&rdquo; in the website footer.</p>
+<p>You can delete the stored language preference (<code>ms_lang</code>) in <code>localStorage</code> at any time in your browser (Settings &rarr; Privacy and security &rarr; Clear browsing data).</p>
 <hr />
 <p><em>Source: § 109(8) of Act No. 452/2021 Coll., current wording (verified via Slov-Lex on 1 November 2026, version effective from 18 August 2026).</em></p>
 <hr>

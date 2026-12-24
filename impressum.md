@@ -25,7 +25,7 @@ Podľa § 4 zákona č. 22/2004 Z. z. o elektronickom obchode (v platnom znení;
 
 - **Hosting/CDN:** Cloudflare Pages (Cloudflare, Inc.)
 - **E-mailová prevádzka (transakčná & príjem):** Resend (región EÚ, Írsko `eu-west-1`, bez sledovacích pixelov)
-- **Analytika:** PostHog EU (Frankfurt) — len po opt-in súhlase (viď Cookie a úložisková politika)
+- **Analytika:** Cloudflare Web Analytics (bez cookies a bez sledovania jednotlivcov — viď Cookie a úložisková politika)
 
 ## 4. Charakter služby
 

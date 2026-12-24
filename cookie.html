@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Zásady používania súborov cookies — Marian Stancik</title>
-<meta name="description" content="Informácie o používaní cookies, localStorage a opt-in analytiky PostHog EU na marianstancik.dev. Prevádzkovateľ Marian Stancik, FO.">
+<meta name="description" content="Informácie o používaní localStorage a bez-cookie analytiky Cloudflare Web Analytics na www.marianstancik.dev. Prevádzkovateľ Marián Stančík, FO.">
 <meta name="robots" content="index, follow">
 <meta name="ai-generated-content" content="true">
 <meta property="og:title" content="Zásady používania súborov cookies — Marian Stancik">
@@ -57,7 +57,7 @@ a:hover { color: #B79970; }
 .badge-cookieless { display: inline-block; padding: 2px 7px; background: rgba(33, 150, 243, 0.2); color: #64B5F6; border-radius: 4px; font-size: 0.8rem; }
 @media (max-width: 480px) { body { padding: 1.5rem 1rem; } h1 { font-size: 1.5rem; } .info-table th, .info-table td { font-size: 0.8rem; padding: 8px 6px; } }
 </style>
-<script defer src="/js/posthog.min.js?v=consent7"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "95172c5b534441ddb78006601f6cbb86"}'></script>
 </head>
 <body>
 
@@ -88,19 +88,9 @@ a:hover { color: #B79970; }
 <td style="text-align: left;">Do vymazania používateľom</td>
 </tr>
 <tr>
-<td style="text-align: left;">LocalStorage: <code>ms_consent_analytics</code></td>
-<td style="text-align: left;">Zapamätanie vášho rozhodnutia o analytických cookies</td>
-<td style="text-align: left;">12 mesiacov</td>
-</tr>
-<tr>
 <td style="text-align: left;">Session storage / token: <strong>Cloudflare Turnstile</strong> (ak je aktivovaný)</td>
 <td style="text-align: left;">Voliteľná ochrana formulára <code>#leadForm</code> proti spamu/botom (bez sledovania, bez marketingu; aktivuje sa len po zapnutí kľúča prevádzkovateľom)</td>
 <td style="text-align: left;">Krátkodobo, pri odoslaní formulára</td>
-</tr>
-<tr>
-<td style="text-align: left;">LocalStorage: <code>ms_self</code> (voliteľný prepínač prevádzkovateľa)</td>
-<td style="text-align: left;">Iba manuálne cez <code>/?self=1</code> na vylúčenie vlastných návštev prevádzkovateľa z analytiky (bežným návštevníkom sa neukladá)</td>
-<td style="text-align: left;">Do vypnutia (<code>/?self=0</code>) alebo vymazania</td>
 </tr>
 <tr>
 <td style="text-align: left;">Ochrana proti spamu (honeypot polia)</td>
@@ -109,12 +99,11 @@ a:hover { color: #B79970; }
 </tr>
 </tbody>
 </table>
-<h3>B. Analytika — <strong>len po súhlase (opt-in)</strong></h3>
+<h3>B. Analytika — <strong>Cloudflare Web Analytics (bez cookies a bez ukladania v prehliadači)</strong></h3>
 <ul>
-<li>Po kliknutí na „Súhlasím“ (dialog „Cookies a analytika“ v pätičke) sa načíta <strong>PostHog EU Cloud (Frankfurt, Nemecko)</strong> s persistence <code>localStorage+cookie</code> (vrátane kľúčov <code>ph_*</code> v <code>localStorage</code>, <code>sessionStorage</code> a cookies) a začne sa zaznamenávať návštevnosť (page views, udalosti používania nástrojov a základné interakcie cez <code>autocapture</code> so zapnutým maskovaním textov <code>mask_all_text: true</code>; nahrávanie relácií je vypnuté).</li>
-<li><strong>Bez súhlasu sa nič neukladá ani sa neposiela žiadny request na PostHog</strong> (overené v js/posthog.js: pred opt-inom nie je vytvorený žiadny ph_* cookie ani localStorage záznam).</li>
-<li>Nevykonáva sa žiadne krížové sledovanie medzi webmi ani remarketing.</li>
-<li>Súhlas môžete kedykoľvek zmeniť cez „Nastavenia cookies“ (odhlásenie = opt-out, ďalšie zaznamenávanie sa zastaví).</li>
+<li>Web používa <strong>Cloudflare Web Analytics</strong> (skript <code>static.cloudflareinsights.com/beacon.min.js</code>), ktorý <strong>neukladá žiadne cookies, localStorage ani sessionStorage</strong> a nerobí fingerprinting návštevníkov.</li>
+<li>Zaznamenávajú sa iba agregované štatistiky (zobrazenia stránok, návštevy, referrer, krajina, typ zariadenia, prehliadač a Core Web Vitals: LCP, INP, CLS) na právnom základe oprávneného záujmu (čl. 6 ods. 1 písm. f) GDPR).</li>
+<li>Nevykonáva sa žiadne krížové sledovanie medzi webmi, profilovanie ani remarketing. Raz mesačne sa prevádzkovateľovi zasiela agregovaný súhrn e-mailom bez osobných údajov.</li>
 </ul>
 <h3>C. Čo web NEPOUŽÍVA</h3>
 <ul>
@@ -124,11 +113,11 @@ a:hover { color: #B79970; }
 <h2>3. Záver pre banner</h2>
 <ul>
 <li>Technicky nevyhnutné ukladanie nespadá pod povinnosť súhlasu → nie je potrebný banner pre túto kategóriu.</li>
-<li>Analytika (PostHog) je implementovaná ako <strong>opt-in</strong> → spĺňa požiadavku aktívneho súhlasu; pasívny banner („pokračovaním súhlasíte“) sa nepoužíva.</li>
+<li>Analytika (<strong>Cloudflare Web Analytics</strong>) neukladá do prehliadača žiadne údaje ani cookies → <strong>cookie banner nie je potrebný</strong> a na webe sa nezobrazuje.</li>
 <li>Pokiaľ by sa v budúcnosti pridala analytika s predvolenými cookies alebo marketingové nástroje, je potrebná novelizácia tejto politiky a súhlasu.</li>
 </ul>
 <h2>4. Ako uložené dáta zrušiť</h2>
-<p>LocalStorage a cookies môžete kedykoľvek vymazať v prehliadači (Nastavenia → Súkromie a bezpečnosť → Vymazať údaje prehliadania), prípadne cez „Nastavenia cookies“ v pätičke webu.</p>
+<p>Uloženú jazykovú preferenciu (<code>ms_lang</code>) v <code>localStorage</code> môžete kedykoľvek vymazať v prehliadači (Nastavenia → Súkromie a bezpečnosť → Vymazať údaje prehliadania).</p>
 <hr />
 <p><em>Zdroj: § 109 ods. 8 zákona č. 452/2021 Z. z., aktuálne znenie (overené na Slov-Lex 1. 11. 2026, verzia účinná od 18. 8. 2026).</em></p>
 

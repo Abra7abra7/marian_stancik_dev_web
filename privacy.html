@@ -56,7 +56,7 @@ a:hover { color: #B79970; }
 .back-link:hover { color: #A88A62; }
 @media (max-width: 480px) { body { padding: 1.5rem 1rem; } h1 { font-size: 1.5rem; } table, th, td { font-size: 0.78rem; padding: 6px 4px; } }
 </style>
-<script defer src="/js/posthog.min.js?v=consent7"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "95172c5b534441ddb78006601f6cbb86"}'></script>
 </head>
 <body>
 
@@ -118,7 +118,7 @@ a:hover { color: #B79970; }
 </tr>
 </tbody>
 </table>
-<h3>2.2 Operational and security logs</h3>
+<h3>2.2 Operational logs, security &amp; cookieless analytics</h3>
 <table>
 <thead>
 <tr>
@@ -135,6 +135,12 @@ a:hover { color: #B79970; }
 <td style="text-align: left;">Legitimate interest — Art. 6(1)(f) GDPR (cybersecurity, protection against abuse)</td>
 <td style="text-align: left;">Up to 90 days in rotating logs</td>
 </tr>
+<tr>
+<td style="text-align: left;">Cookieless traffic &amp; performance measurement (<strong>Cloudflare Web Analytics</strong>)</td>
+<td style="text-align: left;">Aggregated page views, visits, referrer, country, device type, and Core Web Vitals (LCP, INP, CLS) — <strong>no cookies, no localStorage, no individual profiling</strong></td>
+<td style="text-align: left;">Legitimate interest — Art. 6(1)(f) GDPR (measuring readership, quality, and web speed)</td>
+<td style="text-align: left;">Aggregated data in Cloudflare; monthly summary emailed to the operator with zero personal data</td>
+</tr>
 </tbody>
 </table>
 <h3>2.3 Direct contact (WhatsApp, agent-managed e-mail &amp; Google Calendar/Meet)</h3>
@@ -142,7 +148,7 @@ a:hover { color: #B79970; }
 <h3>2.4 What we DO NOT process</h3>
 <ul>
 <li>No payment data (the website accepts no payments).</li>
-<li>No marketing, tracking or advertising cookies without consent (see the Cookie Policy; PostHog EU analytics runs <strong>only after explicit opt-in consent</strong>).</li>
+<li>No marketing, tracking or analytics cookies (traffic measurement runs exclusively via cookieless <strong>Cloudflare Web Analytics</strong> without browser storage).</li>
 <li>No profiling or automated decision-making within the meaning of Article 22 GDPR.</li>
 <li>Children&rsquo;s data: the website is not intended for persons under 16 (Art. 8 GDPR; § 15 of Act No. 18/2018 Coll. — the corresponding level of protection); we do not request consent or personal data from such persons.</li>
 </ul>
@@ -158,7 +164,7 @@ a:hover { color: #B79970; }
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>Cloudflare, Inc.</strong></td>
-<td style="text-align: left;">Hosting (Cloudflare Pages), CDN, security headers, form verification (Turnstile)</td>
+<td style="text-align: left;">Hosting (Cloudflare Pages), CDN, security headers, cookieless <strong>Web Analytics</strong>, form verification (Turnstile)</td>
 <td style="text-align: left;">USA — EU-US Data Privacy Framework certified + SCCs</td>
 </tr>
 <tr>
@@ -170,11 +176,6 @@ a:hover { color: #B79970; }
 <td style="text-align: left;"><strong>Google Workspace / Google Ireland Ltd.</strong> (Calendar, Meet)</td>
 <td style="text-align: left;">Booking of voluntary 20-minute calls via Google Calendar/Meet (domain and transactional e-mails run exclusively via Resend EU and AgentMail). Any transfer to the USA is governed by the Standard Contractual Clauses (SCCs) and the EU-US Data Privacy Framework (DPF).</td>
 <td style="text-align: left;">Ireland (EU) / USA (DPF + SCCs)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>PostHog, Inc.</strong> (EU Cloud, Frankfurt)</td>
-<td style="text-align: left;">Traffic analytics <strong>only after opt-in consent</strong></td>
-<td style="text-align: left;">Hosting: Germany (EU); provider: USA (DPA + SCCs), no marketing cookies</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Meta Platforms Ireland Ltd.</strong> (WhatsApp)</td>

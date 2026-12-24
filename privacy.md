@@ -32,11 +32,12 @@ This website does not sell products or services and processes personal data volu
 | Pending (e-mail sent, opt-in unconfirmed) | 30 days (confirmation token validity; the e-mail notification is deleted after that period) |
 | Confirmed (double opt-in confirmed) | For source `starter-kit` (`/tools/`, `/tools/starter-kit`): strictly **2 automated e-mails total** (confirmation link + downloadable Starter Kit `.md`) with no further bulk e-mails. For source `homepage-newsletter` (`/`): confirmation + Starter Kit plus occasional practical updates on AI agents and free tools. Consent may be withdrawn anytime with **1 click via the link in the e-mail** (`/api/unsubscribe`, RFC 8058 `List-Unsubscribe`), by replying, or by emailing `marianstancik@agentmail.to`. Consent records are kept for at most 6 months after withdrawal to demonstrate compliance under Art. 5(2) GDPR |
 
-### 2.2 Operational and security logs
+### 2.2 Operational logs, security & cookieless analytics
 
 | Purpose | Data category | Legal basis | Retention |
 |---|---|---|---|
 | Security and infrastructure protection (Cloudflare) | IP address, timestamp, user-agent, HTTP status | Legitimate interest — Art. 6(1)(f) GDPR (cybersecurity, protection against abuse) | Up to 90 days in rotating logs |
+| Cookieless traffic & performance measurement (**Cloudflare Web Analytics**) | Aggregated page views, visits, referrer, country, device type, and Core Web Vitals (LCP, INP, CLS) — **no cookies, no localStorage, no individual profiling** | Legitimate interest — Art. 6(1)(f) GDPR (measuring readership, quality, and web speed) | Aggregated data in Cloudflare; monthly summary emailed to the operator with zero personal data |
 
 ### 2.3 Direct contact (WhatsApp, agent-managed e-mail & Google Calendar/Meet)
 
@@ -45,7 +46,7 @@ If you contact the operator voluntarily via WhatsApp (+421 940 377 855), by e-ma
 ### 2.4 What we DO NOT process
 
 - No payment data (the website accepts no payments).
-- No marketing, tracking or advertising cookies without consent (see the Cookie Policy; PostHog EU analytics runs only after explicit opt-in consent).
+- No marketing, tracking or analytics cookies (traffic measurement runs exclusively via cookieless **Cloudflare Web Analytics** without browser storage).
 - No profiling or automated decision-making within the meaning of Article 22 GDPR.
 - Children's data: the website is not intended for persons under 16 (Art. 8 GDPR; § 15 of Act No. 18/2018 Coll. — the corresponding level of protection); we do not request consent or personal data from such persons.
 
@@ -53,10 +54,9 @@ If you contact the operator voluntarily via WhatsApp (+421 940 377 855), by e-ma
 
 | Provider | Role | Country / Transfer |
 |---|---|---|
-| Cloudflare, Inc. | Hosting (Cloudflare Pages), CDN, security headers, form verification (Turnstile) | USA — EU-US Data Privacy Framework certified + SCCs |
+| Cloudflare, Inc. | Hosting (Cloudflare Pages), CDN, security headers, cookieless **Web Analytics**, form verification (Turnstile) | USA — EU-US Data Privacy Framework certified + SCCs |
 | Resend (Plus Five Five, Inc.) — EU region, Ireland (eu-west-1) | Transactional e-mail delivery (double opt-in confirmation, Starter Kit delivery) and inbound e-mail receiving/forwarding for marianstancik.dev (zero tracking pixels / open-tracking disabled) | Ireland (EU) / USA (DPA + SCCs) |
 | Google Workspace / Google Ireland Ltd. (Calendar, Meet) | Booking of voluntary 20-minute calls via Google Calendar/Meet (domain and transactional e-mails run exclusively via Resend EU and AgentMail). Any transfer to the USA is governed by the Standard Contractual Clauses (SCCs) and the EU-US Data Privacy Framework (DPF). | Ireland (EU) / USA (DPF + SCCs) |
-| PostHog, Inc. (EU Cloud, Frankfurt) | Traffic analytics only after opt-in consent | Hosting: Germany (EU); provider: USA (DPA + SCCs), no marketing cookies |
 | Meta Platforms Ireland Ltd. (WhatsApp) | Voluntary direct contact via WhatsApp (+421 940 377 855) | Ireland (EU) / USA (DPF + SCCs) |
 | AgentMail (agentmail.to) | Receiving messages for and hosting the marianstancik@agentmail.to mailbox | USA — SCCs / contractual safeguards |
 | OpenRouter, Inc. | AI model API routing for triaging and drafting replies in the marianstancik@agentmail.to mailbox (under human oversight) | USA — SCCs / contractual safeguards |

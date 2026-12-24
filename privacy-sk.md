@@ -32,11 +32,12 @@ Táto stránka nepredáva výrobky ani služby a spracúva osobné údaje dobrov
 | **Pending** (e-mail odoslaný, opt-in nepotvrdený) | **30 dní** (platnosť potvrdzovacieho tokenu; po uplynutí lehoty sa e-mailová notifikácia maže) |
 | **Confirmed** (dvojitý opt-in potvrdený) | Pri zdroji `starter-kit` (`/tools/`, `/tools/starter-kit`) ide len o **2 automatické e-maily** (potvrdzovací odkaz + odkaz na stiahnutie Starter Kitu `.md`) bez ďalších hromadných e-mailov; pri zdroji `homepage-newsletter` (`/`) aj prípadné občasné novinky o AI agentoch a bezplatných nástrojoch. Súhlas možno kedykoľvek odvolať **1 klikom cez odkaz v e-maile** (`/api/unsubscribe`, hlavička RFC 8058 `List-Unsubscribe`), odpoveďou alebo žiadosťou na `marianstancik@agentmail.to`. Evidencia súhlasu sa uchováva najviac 6 mesiacov po odvolaní na preukázanie splnenia povinností podľa čl. 5 ods. 2 GDPR |
 
-### 2.2 Prevádzkové a bezpečnostné logy
+### 2.2 Prevádzkové logy, bezpečnosť a bez-cookie analytika
 
 | Účel | Kategória údajov | Právny základ | Doba uchovania |
 | --- | --- | --- | --- |
 | Bezpečnosť a ochrana infraštruktúry (Cloudflare) | IP adresa, časová pečiatka, user-agent, HTTP status | Oprávnený záujem — čl. 6 ods. 1 písm. f) GDPR (kybernetická bezpečnosť, ochrana pred zneužitím) | Do 90 dní v rotujúcich logoch |
+| Bez-cookie meranie návštevnosti a výkonu (**Cloudflare Web Analytics**) | Agregované zobrazenia stránok, návštevy, referrer, krajina, typ zariadenia a Core Web Vitals (LCP, INP, CLS) — **bez cookies, localStorage a profilovania jednotlivcov** | Oprávnený záujem — čl. 6 ods. 1 písm. f) GDPR (meranie čítanosti, kvality a rýchlosti webu) | Agregované dáta v Cloudflare; mesačný súhrn e-mailom prevádzkovateľovi bez osobných údajov |
 
 ### 2.3 Priamy kontakt (WhatsApp, agentom spravovaný e-mail a Google Calendar/Meet)
 
@@ -45,7 +46,7 @@ Ak prevádzkovateľa dobrovoľne kontaktujete cez WhatsApp (`+421 940 377 855`),
 ### 2.4 Čo NESPRACÚVAME
 
 - Žiadne platobné údaje (web neprijíma platby).
-- Žiadne marketingové, sledovacie ani reklamné cookies bez súhlasu (viď Cookie politika; analytika PostHog EU beží **len po výslovnom opt-in súhlase**).
+- Žiadne marketingové, sledovacie ani analytické cookies (meranie návštevnosti prebieha výhradne cez bez-cookie **Cloudflare Web Analytics** bez ukladania do prehliadača).
 - Žiadne profilovanie ani automatizované rozhodovanie v zmysle čl. 22 GDPR.
 - Osobné údaje detí: stránka nie je určená osobám mladším ako 16 rokov (čl. 8 GDPR; § 15 zákona č. 18/2018 Z. z. — zodpovedajúca úroveň ochrany); od takýchto osôb nevyžadujeme súhlas ani osobné údaje.
 
@@ -53,10 +54,9 @@ Ak prevádzkovateľa dobrovoľne kontaktujete cez WhatsApp (`+421 940 377 855`),
 
 | Subjekt | Úloha | Krajina / transfer |
 | --- | --- | --- |
-| **Cloudflare, Inc.** | Hosting (Cloudflare Pages), CDN, bezpečnostné hlavičky, overenie formulára (Turnstile) | USA — certifikovaný v EU-US Data Privacy Framework + SCC |
+| **Cloudflare, Inc.** | Hosting (Cloudflare Pages), CDN, bezpečnostné hlavičky, bez-cookie **Web Analytics**, overenie formulára (Turnstile) | USA — certifikovaný v EU-US Data Privacy Framework + SCC |
 | **Resend (Plus Five Five, Inc.)** — región EÚ, Írsko (`eu-west-1`) | Odosielanie transakčných e-mailov (potvrdenie double opt-in, zaslanie Starter Kitu) a príjem/preposielanie e-mailov pre doménu `marianstancik.dev` (bez sledovacích pixelov / open-tracking vypnutý) | Írsko (EÚ) / USA (DPA + SCC) |
 | **Google Workspace / Google Ireland Ltd.** (Calendar, Meet) | Rezervácia dobrovoľných 20-minútových hovorov cez Google Calendar/Meet (doménové a transakčné e-maily bežia výhradne cez Resend EU a AgentMail). Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF). | Írsko (EÚ) / USA (DPF + SCC) |
-| **PostHog, Inc.** (EU Cloud, Frankfurt) | Analytika návštevnosti **výhradne po opt-in súhlase** | Hosting: Nemecko (EÚ); poskytovateľ: USA (DPA + SCC), bez marketingových cookies |
 | **Meta Platforms Ireland Ltd.** (WhatsApp) | Dobrovoľný priamy kontakt cez WhatsApp (`+421 940 377 855`) | Írsko (EÚ) / USA (DPF + SCC) |
 | **AgentMail** (`agentmail.to`) | Prijímanie a správa e-mailovej schránky `marianstancik@agentmail.to` | USA — SCC / zmluvné záruky |
 | **OpenRouter, Inc.** | API smerovanie AI modelov pri triedení a návrhu odpovedí v schránke `marianstancik@agentmail.to` (pod ľudským dohľadom) | USA — SCC / zmluvné záruky |

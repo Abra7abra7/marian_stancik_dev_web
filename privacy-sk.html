@@ -56,7 +56,7 @@ a:hover { color: #B79970; }
 .back-link:hover { color: #A88A62; }
 @media (max-width: 480px) { body { padding: 1.5rem 1rem; } h1 { font-size: 1.5rem; } table, th, td { font-size: 0.78rem; padding: 6px 4px; } }
 </style>
-<script defer src="/js/posthog.min.js?v=consent7"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "95172c5b534441ddb78006601f6cbb86"}'></script>
 </head>
 <body>
 
@@ -118,7 +118,7 @@ a:hover { color: #B79970; }
 </tr>
 </tbody>
 </table>
-<h3>2.2 Prevádzkové a bezpečnostné logy</h3>
+<h3>2.2 Prevádzkové logy, bezpečnosť a bez-cookie analytika</h3>
 <table>
 <thead>
 <tr>
@@ -135,6 +135,12 @@ a:hover { color: #B79970; }
 <td style="text-align: left;">Oprávnený záujem — čl. 6 ods. 1 písm. f) GDPR (kybernetická bezpečnosť, ochrana pred zneužitím)</td>
 <td style="text-align: left;">Do 90 dní v rotujúcich logoch</td>
 </tr>
+<tr>
+<td style="text-align: left;">Bez-cookie meranie návštevnosti a výkonu (<strong>Cloudflare Web Analytics</strong>)</td>
+<td style="text-align: left;">Agregované zobrazenia stránok, návštevy, referrer, krajina, typ zariadenia a Core Web Vitals (LCP, INP, CLS) — <strong>bez cookies, localStorage a profilovania jednotlivcov</strong></td>
+<td style="text-align: left;">Oprávnený záujem — čl. 6 ods. 1 písm. f) GDPR (meranie čítanosti, kvality a rýchlosti webu)</td>
+<td style="text-align: left;">Agregované dáta v Cloudflare; mesačný súhrn e-mailom prevádzkovateľovi bez osobných údajov</td>
+</tr>
 </tbody>
 </table>
 <h3>2.3 Priamy kontakt (WhatsApp, agentom spravovaný e-mail a Google Calendar/Meet)</h3>
@@ -142,7 +148,7 @@ a:hover { color: #B79970; }
 <h3>2.4 Čo NESPRACÚVAME</h3>
 <ul>
 <li>Žiadne platobné údaje (web neprijíma platby).</li>
-<li>Žiadne marketingové, sledovacie ani reklamné cookies bez súhlasu (viď Cookie politika; analytika PostHog EU beží <strong>len po výslovnom opt-in súhlase</strong>).</li>
+<li>Žiadne marketingové, sledovacie ani analytické cookies (meranie návštevnosti prebieha výhradne cez bez-cookie <strong>Cloudflare Web Analytics</strong> bez ukladania do prehliadača).</li>
 <li>Žiadne profilovanie ani automatizované rozhodovanie v zmysle čl. 22 GDPR.</li>
 <li>Osobné údaje detí: stránka nie je určená osobám mladším ako 16 rokov (čl. 8 GDPR; § 15 zákona č. 18/2018 Z. z. — zodpovedajúca úroveň ochrany); od takýchto osôb nevyžadujeme súhlas ani osobné údaje.</li>
 </ul>
@@ -158,7 +164,7 @@ a:hover { color: #B79970; }
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>Cloudflare, Inc.</strong></td>
-<td style="text-align: left;">Hosting (Cloudflare Pages), CDN, bezpečnostné hlavičky, overenie formulára (Turnstile)</td>
+<td style="text-align: left;">Hosting (Cloudflare Pages), CDN, bezpečnostné hlavičky, bez-cookie <strong>Web Analytics</strong>, overenie formulára (Turnstile)</td>
 <td style="text-align: left;">USA — certifikovaný v EU-US Data Privacy Framework + SCC</td>
 </tr>
 <tr>
@@ -170,11 +176,6 @@ a:hover { color: #B79970; }
 <td style="text-align: left;"><strong>Google Workspace / Google Ireland Ltd.</strong> (Calendar, Meet)</td>
 <td style="text-align: left;">Rezervácia dobrovoľných 20-minútových hovorov cez Google Calendar/Meet (doménové a transakčné e-maily bežia výhradne cez Resend EU a AgentMail). Pri prípadnom prenose do USA sa uplatňujú štandardné zmluvné doložky (SCC) a EU-US Data Privacy Framework (DPF).</td>
 <td style="text-align: left;">Írsko (EÚ) / USA (DPF + SCC)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>PostHog, Inc.</strong> (EU Cloud, Frankfurt)</td>
-<td style="text-align: left;">Analytika návštevnosti <strong>výhradne po opt-in súhlase</strong></td>
-<td style="text-align: left;">Hosting: Nemecko (EÚ); poskytovateľ: USA (DPA + SCC), bez marketingových cookies</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Meta Platforms Ireland Ltd.</strong> (WhatsApp)</td>

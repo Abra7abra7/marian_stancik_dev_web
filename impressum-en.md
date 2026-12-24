@@ -25,7 +25,7 @@ Pursuant to § 4 of Act No. 22/2004 Coll. on Electronic Commerce (as amended; tr
 
 - **Hosting/CDN:** Cloudflare Pages (Cloudflare, Inc.)
 - **E-mail operation (transactional & inbound):** Resend (EU region, Ireland eu-west-1, no tracking pixels)
-- **Analytics:** PostHog EU (Frankfurt) — only after opt-in consent (see the Cookie & Storage Policy)
+- **Analytics:** Cloudflare Web Analytics (cookieless, no individual tracking — see the Cookie & Storage Policy)
 
 ## 4. Nature of the Service
 

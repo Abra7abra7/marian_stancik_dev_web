@@ -90,8 +90,31 @@ def test_speculation_rules_excludes_api_and_downloads():
 
 # --- 4. Decommissioned legacy code stays removed ---
 def test_legacy_dirs_and_scripts_removed():
-    for rel in ("cloudflare", "apps-script", "images/drone", "images/ig", "scripts/agency_report.py"):
+    for rel in (
+        "cloudflare", "apps-script", "images/drone", "images/ig",
+        "scripts/agency_report.py", "js/posthog.js", "js/posthog.min.js",
+        "css/consent.css", "css/consent.min.css",
+    ):
         assert not (REPO / rel).exists(), f"Decommissioned path still exists: {rel}"
+
+
+def test_cloudflare_web_analytics_replaces_posthog():
+    headers = HEADERS_FILE.read_text(encoding="utf-8")
+    assert "https://static.cloudflareinsights.com" in headers
+    assert "https://cloudflareinsights.com" in headers
+    assert "posthog" not in headers.lower()
+
+    for name in (
+        "privacy.html", "privacy.md", "privacy-sk.html", "privacy-sk.md",
+        "cookie.html", "cookie.md", "cookie-en.html", "cookie-en.md",
+        "impressum.html", "impressum.md", "impressum-en.html", "impressum-en.md",
+    ):
+        txt = (REPO / name).read_text(encoding="utf-8")
+        assert "Cloudflare Web Analytics" in txt, f"{name} missing Cloudflare Web Analytics"
+        assert "posthog" not in txt.lower(), f"{name} still mentions PostHog"
+
+    assert (REPO / ".github" / "workflows" / "monthly-analytics-report.yml").is_file()
+    assert (REPO / "scripts" / "monthly_analytics_report.py").is_file()
 
 
 # --- 5. Legal compliance & no personal Gmail exposure ---
