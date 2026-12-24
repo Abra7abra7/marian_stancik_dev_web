@@ -56,7 +56,7 @@ Full brand voice & positioning live in [`.agents/product-marketing.md`](.agents/
 ```
 .agents/product-marketing.md     # SINGLE SOURCE OF TRUTH for brand voice, positioning & proof points
 AGENTS.md                        # SINGLE SOURCE OF TRUTH for agent rules, architecture & workflows
-css/main.css                     # Readable design system source (Polar Blue #002147 / #060E1A + PCB Copper #C46835 / #E08B58)
+css/main.css                     # Readable design system source (Polar Blue #002147 / #060E1A + Brushed Bronze & Champagne #6A5438 / #9C896A / #BEAD90 / #E1D4BA)
 css/main.min.css                 # GENERATED minified CSS served in production (via node scripts/minify_js.mjs)
 js/three-bg.js (+ .min.js)       # Zero-CDN 2D <canvas> ambient background (mobile-disabled, pauses on hidden tab)
 404.html                         # Real HTTP 404 page (disables Cloudflare Pages SPA Soft-404 fallback)
@@ -132,5 +132,5 @@ python3 scripts/verify_site.py            # Full 10-tier verification suite (mus
 3. **GDPR & EU AI Act first.** Keep double opt-in intact, never add unapproved trackers/cookies, keep Art. 50 disclosure and the 3rd-year law student non-legal-advice boundary visible everywhere.
 4. **Single source of truth.** When updating UI text, edit the template + all 5 `locales/ui/{en,sk,cs,de,pl}.json` files (100% key parity), then run `python3 scripts/build_i18n.py` and `python3 scripts/verify_site.py`.
 5. **Invent nothing.** Never fabricate prices, metrics, legal claims, or testimonials. If something is unconfirmed, mark `TODO: confirm`.
-6. **Keep it simple.** Plain, calm, constructive language, Štefánik Polar Blue (`#002147` / `#060E1A`) + PCB Copper (`#C46835` / `#E08B58`) (`css/main.css`), no page-level `<style>` blocks on templates, no e-shop clutter, WhatsApp (`+421 940 377 855`) always easy to find. Untranslated `cs/de/pl` versions of `how-it-works` and `tools/prompt-library` are marked `noindex, follow` and excluded from `sitemap.xml` until translated. Decommissioned `cloudflare/dashboard`, `geo/success`, `assets/*.pdf`, and `AUDIT.md` have been removed.
+6. **Keep it simple.** Plain, calm, constructive language, Štefánik Polar Blue (`#002147` / `#060E1A`) + Brushed Bronze & Champagne (`#6A5438` / `#9C896A` / `#BEAD90` / `#E1D4BA`) (`css/main.css`), no page-level `<style>` blocks on templates, no e-shop clutter, WhatsApp (`+421 940 377 855`) always easy to find. Untranslated `cs/de/pl` versions of `how-it-works` and `tools/prompt-library` are marked `noindex, follow` and excluded from `sitemap.xml` until translated. Decommissioned `cloudflare/dashboard`, `geo/success`, `assets/*.pdf`, and `AUDIT.md` have been removed.
 7. **Always keep `AGENTS.md` up to date (Mandatory).** Whenever you add, remove, or change any service, third-party processor, Cloudflare/GitHub environment variable, API endpoint, legal document, DNS/e-mail setup, workflow, or repository structure, you **MUST** update `AGENTS.md` in the **same Pull Request** before merging. Never leave `AGENTS.md` out of sync with the live codebase.

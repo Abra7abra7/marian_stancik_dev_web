@@ -77,5 +77,5 @@
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
-- v2 (2026-12-24) — Unified 12-month OpenRouter telemetry (11.5B tokens / $416.19 / 86.1% cache hit), copper + polar blue palette direction (1A + 2A).
+- v2 (2026-12-24) — Unified 12-month OpenRouter telemetry (11.5B tokens / $416.19 / 86.1% cache hit), brushed bronze & champagne (`#6A5438` / `#9C896A` / `#BEAD90` / `#E1D4BA`) + polar blue (`#002147` / `#060E1A`) palette direction (1A + 2A).
 - v1 (2026-11-25) — Initial brand voice and positioning document based on Marian's direct input: plain-language simplicity, "what I am / what I am not", 4B tokens / $200 vs $15k proof point, Hermes Agent & OpenBot stack, 3rd-year law student disclaimer, WhatsApp primary contact, agent-managed email, Slovak tykanie.

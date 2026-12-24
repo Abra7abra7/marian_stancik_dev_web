@@ -4,8 +4,8 @@
       <rect width="180" height="180" rx="40" ry="40" />
     </clipPath>
     <linearGradient id="bronzeBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C46835"/>
-      <stop offset="100%" stop-color="#E08B58"/>
+      <stop offset="0%" stop-color="#6A5438"/>
+      <stop offset="100%" stop-color="#BEAD90"/>
     </linearGradient>
   </defs>
   <rect width="180" height="180" rx="40" fill="#060E1A"/>
