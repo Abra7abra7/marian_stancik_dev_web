@@ -36,6 +36,38 @@ def read_text(path, max_chars=4500):
         return f.read()[:max_chars]
 
 
+def already_drafted_or_published(topic_item):
+    """Prevent duplicate auto-blog PRs when a previous run's PR for the same topic is still open or recently merged."""
+    tid = (topic_item.get('id') or '').lower()
+    keywords = [w for w in re.split(r'[^a-z0-9]+', tid) if len(w) >= 4][:3]
+    if not keywords:
+        return False
+    # Check existing git branches (local + remote) for open hermes/blog-* drafts
+    try:
+        out = subprocess.check_output(['git', 'branch', '-a'], cwd=BASE_DIR, text=True, stderr=subprocess.DEVNULL)
+        for line in out.splitlines():
+            b = line.strip().lower()
+            if 'hermes/blog-' in b and all(k in b for k in keywords[:2]):
+                print(f"[i] Skipping topic '{tid}' — matching branch already exists: {b}")
+                return True
+    except Exception:
+        pass
+    # Check open PRs via gh CLI if available
+    try:
+        out = subprocess.check_output(
+            ['gh', 'pr', 'list', '--state', 'open', '--json', 'title,headRefName'],
+            cwd=BASE_DIR, text=True, stderr=subprocess.DEVNULL, timeout=15
+        )
+        for pr in json.loads(out):
+            blob = f"{pr.get('headRefName', '')} {pr.get('title', '')}".lower()
+            if all(k in blob for k in keywords[:2]):
+                print(f"[i] Skipping topic '{tid}' — matching open PR already exists: {pr.get('headRefName')}")
+                return True
+    except Exception:
+        pass
+    return False
+
+
 def pick_topic(custom_topic=None):
     with open(TOPICS_PATH, encoding='utf-8') as f:
         topics = json.load(f)
@@ -49,7 +81,7 @@ def pick_topic(custom_topic=None):
         }
 
     for idx, item in enumerate(topics):
-        if item.get('status') == 'pending':
+        if item.get('status') == 'pending' and not already_drafted_or_published(item):
             return topics, idx, item
 
     return topics, None, None

@@ -60,12 +60,12 @@ PAGES = [
     {'id': 'index', 'src': 'index.html', 'path': '', 'out': 'index.html', 'title_key': None, 'priority': '1.0', 'changefreq': 'weekly'},
     {'id': 'tools', 'src': 'tools/index.html', 'path': 'tools/', 'out': 'tools/index.html', 'title_key': 'navTools', 'priority': '0.9', 'changefreq': 'weekly'},
     {'id': 'promptlibrary', 'src': {'en': 'tools/prompt-library.html', 'sk': 'tools/prompt-library-sk.html'}, 'path': 'tools/prompt-library', 'out': 'tools/prompt-library.html',
-     'title_key': 'navTools', 'priority': '0.9', 'changefreq': 'weekly'},
+     'title_key': 'navTools', 'priority': '0.9', 'changefreq': 'weekly', 'indexable_langs': ['en', 'sk']},
     {'id': 'starterkit', 'src': {'en': 'tools/starter-kit.html', 'sk': 'tools/starter-kit-sk.html'}, 'path': 'tools/starter-kit', 'out': 'tools/starter-kit.html',
      'title_key': 'navTools', 'priority': '0.9', 'changefreq': 'weekly'},
     {'id': 'missionplanner', 'src': 'tools/mission-planner.html', 'path': 'tools/mission-planner', 'out': 'tools/mission-planner.html', 'title_key': 'navTools', 'priority': '0.6', 'changefreq': 'monthly'},
     {'id': 'howitworks', 'src': {'en': 'how-it-works.html', 'sk': 'how-it-works-sk.html'}, 'path': 'how-it-works', 'out': 'how-it-works.html',
-     'title_key': 'navHowItWorks', 'priority': '0.9', 'changefreq': 'weekly'},
+     'title_key': 'navHowItWorks', 'priority': '0.9', 'changefreq': 'weekly', 'indexable_langs': ['en', 'sk']},
     {'id': 'contact', 'src': 'contact.html', 'path': 'contact', 'out': 'contact.html', 'title_key': 'navContact', 'priority': '0.6', 'changefreq': 'monthly'},
     {'id': 'blog', 'src': 'blog/index.html', 'path': 'blog/', 'out': 'blog/index.html', 'title_key': 'navBlog', 'priority': '0.9', 'changefreq': 'weekly'},
 ]
@@ -106,6 +106,11 @@ def load_strings():
 
 def page_langs(page):
     return page.get('langs', LANGS)
+
+
+def indexable_langs(page):
+    """Languages that have translated body copy and should be indexed & listed in sitemap/hreflang."""
+    return page.get('indexable_langs', page_langs(page))
 
 
 def page_url(page, lang):
@@ -411,8 +416,9 @@ def render_page(page, lang, strings, posts):
     set_meta(soup, prop='og:title', value=title)
     set_meta(soup, prop='og:description', value=desc)
 
-    indexable = True
-    alt_langs = page_langs(page)
+    idx_langs = indexable_langs(page)
+    indexable = lang in idx_langs
+    alt_langs = idx_langs
     if page['id'] == 'blog':
         langs_with_posts = blog_langs(posts)
         alt_langs = langs_with_posts
@@ -482,7 +488,7 @@ def sitemap_page_entries():
     posts = load_posts()
     entries = []
     for page in PAGES:
-        langs = blog_langs(posts) if page['id'] == 'blog' else page_langs(page)
+        langs = blog_langs(posts) if page['id'] == 'blog' else indexable_langs(page)
         alts = {l: SITE + page_url(page, l) for l in langs}
         alts['x-default'] = SITE + page_url(page, DEFAULT_LANG)
         for l in langs:

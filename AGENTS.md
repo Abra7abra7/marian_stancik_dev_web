@@ -38,7 +38,7 @@ Full brand voice & positioning live in [`.agents/product-marketing.md`](.agents/
   - **Zero Cloudflare build step:** Static generated pages (`en/`, `sk/`, `cs/`, `de/`, `pl/`) are committed directly to git and served from Cloudflare's global edge CDN.
   - Every PR branch gets an automatic Cloudflare Pages preview URL.
 - **Edge Functions (`functions/`):**
-  - `functions/_middleware.js` — Apex (`marianstancik.dev` → `www`) 308 redirect, per-isolate POST `/api/*` rate limit, and content negotiation (`Accept: text/markdown` serves clean `.md` twins for AI agents).
+  - `functions/_middleware.js` — Single-hop `301` apex (`marianstancik.dev` → `www.marianstancik.dev/en/` for `/`), per-isolate POST `/api/*` rate limit, and content negotiation (`Accept: text/markdown` serves clean `.md` twins for AI agents incl. `/en/` and `/en/blog/`).
   - `functions/api/_email.js` — Unified e-mail sender using **Resend API (EU Ireland `eu-west-1`, zero tracking pixels)** from `Marian Stancik <info@marianstancik.dev>` (`Reply-To: info@marianstancik.dev`), with optional legacy Gmail fallback (`functions/api/_gmail.js`).
   - `functions/api/subscribe.js` + `functions/api/confirm.js` + `functions/api/unsubscribe.js` — Strict **GDPR double opt-in** Starter Kit delivery (`.md` bundles in `downloads/`) + **1-click Art. 7(3)/17 consent withdrawal & RFC 8058 `List-Unsubscribe`** with constant-time HMAC-SHA256 verification (`crypto.subtle.verify`), honeypot, server-side `consent === true` check, optional Cloudflare Turnstile (`TURNSTILE_SECRET_KEY`), and EU AI Act Art. 50 footer disclosures.
   - `functions/api/resend-inbound.js` — Verified (`Svix` HMAC-SHA256 + 5-min replay window) `POST /api/resend-inbound` webhook for Resend `email.received` events; fetches full inbound message via Resend Receiving API and forwards to `ADMIN_EMAIL` with `Reply-To` set to the original sender.
@@ -56,11 +56,12 @@ Full brand voice & positioning live in [`.agents/product-marketing.md`](.agents/
 ```
 .agents/product-marketing.md     # SINGLE SOURCE OF TRUTH for brand voice, positioning & proof points
 AGENTS.md                        # SINGLE SOURCE OF TRUTH for agent rules, architecture & workflows
-css/main.css                     # Readable design system source (Midnight Navy #0A111C + Bronze Gold #CD7F32 / #EBC37D)
+css/main.css                     # Readable design system source (Polar Blue #002147 / #060E1A + Brushed Bronze & Champagne #6A5438 / #9C896A / #BEAD90 / #E1D4BA)
 css/main.min.css                 # GENERATED minified CSS served in production (via node scripts/minify_js.mjs)
 js/three-bg.js (+ .min.js)       # Zero-CDN 2D <canvas> ambient background (mobile-disabled, pauses on hidden tab)
+404.html                         # Real HTTP 404 page (disables Cloudflare Pages SPA Soft-404 fallback)
 _headers                         # Cloudflare Pages security headers (CSP incl. PostHog EU + Turnstile) + caching
-_redirects                       # Direct 301 redirects (no chains) + root / 302 -> /en/
+_redirects                       # Permanent 301 redirects (root / -> /en/, unprefixed templates -> /{lang}/, consolidated blog duplicates)
 index.html                       # EN source template for homepage (root / 302 -> /en/)
 how-it-works.html, how-it-works-sk.html
 tools/index.html, tools/prompt-library*.html, tools/starter-kit*.html, tools/mission-planner.html
@@ -131,5 +132,5 @@ python3 scripts/verify_site.py            # Full 10-tier verification suite (mus
 3. **GDPR & EU AI Act first.** Keep double opt-in intact, never add unapproved trackers/cookies, keep Art. 50 disclosure and the 3rd-year law student non-legal-advice boundary visible everywhere.
 4. **Single source of truth.** When updating UI text, edit the template + all 5 `locales/ui/{en,sk,cs,de,pl}.json` files (100% key parity), then run `python3 scripts/build_i18n.py` and `python3 scripts/verify_site.py`.
 5. **Invent nothing.** Never fabricate prices, metrics, legal claims, or testimonials. If something is unconfirmed, mark `TODO: confirm`.
-6. **Keep it simple.** Plain language, Midnight Navy + Bronze Gold (`css/main.css`), no page-level `<style>` blocks, no e-shop clutter, WhatsApp (`+421 940 377 855`) always easy to find.
+6. **Keep it simple.** Plain, calm, constructive language, Štefánik Polar Blue (`#002147` / `#060E1A`) + Brushed Bronze & Champagne (`#6A5438` / `#9C896A` / `#BEAD90` / `#E1D4BA`) (`css/main.css`), no page-level `<style>` blocks on templates, no e-shop clutter, WhatsApp (`+421 940 377 855`) always easy to find. Untranslated `cs/de/pl` versions of `how-it-works` and `tools/prompt-library` are marked `noindex, follow` and excluded from `sitemap.xml` until translated. Decommissioned `cloudflare/dashboard`, `geo/success`, `assets/*.pdf`, and `AUDIT.md` have been removed.
 7. **Always keep `AGENTS.md` up to date (Mandatory).** Whenever you add, remove, or change any service, third-party processor, Cloudflare/GitHub environment variable, API endpoint, legal document, DNS/e-mail setup, workflow, or repository structure, you **MUST** update `AGENTS.md` in the **same Pull Request** before merging. Never leave `AGENTS.md` out of sync with the live codebase.

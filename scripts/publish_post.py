@@ -89,7 +89,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#08080F">
+<meta name="theme-color" content="#060E1A">
 
 <!-- Open Graph -->
 <meta property="og:title" content="{title} — Marian Stancik">
@@ -169,34 +169,36 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
 <style>
 *,*::before,*::after{{margin:0;padding:0;box-sizing:border-box}}
-body{{font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#08080F;color:#E8E8F0;line-height:1.8;-webkit-font-smoothing:antialiased}}
+body{{font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:radial-gradient(ellipse 90% 55% at 50% 0%,#002147 0%,#060E1A 52%,#040912 100%) no-repeat fixed;background-color:#060E1A;color:#F4F7FB;line-height:1.8;-webkit-font-smoothing:antialiased}}
 .container{{max-width:740px;margin:0 auto;padding:0 24px}}
-nav{{padding:16px 24px;border-bottom:1px solid rgba(255,255,255,0.04);background:rgba(8,8,15,0.85);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100}}
+nav{{padding:16px 24px;border-bottom:1px solid rgba(148,174,206,0.16);background:rgba(6,14,26,0.88);backdrop-filter:blur(12px);position:sticky;top:0;z-index:100}}
 .nav-inner{{max-width:740px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}}
-.nav-inner a{{color:#8888A0;text-decoration:none;font-size:0.85rem;transition:color 0.3s}}
-.nav-inner a:hover{{color:#CD7F32}}
+.nav-inner a{{color:#98A9C0;text-decoration:none;font-size:0.85rem;transition:color 0.3s}}
+.nav-inner a:hover{{color:#BEAD90}}
 article{{padding:48px 0 80px}}
-.post-meta{{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:32px;font-size:0.78rem;color:#9090A8}}
-.post-meta .tag{{background:rgba(205,127,50,0.08);color:#E8B86D;padding:3px 10px;border-radius:100px;font-size:0.65rem;border:1px solid rgba(205,127,50,0.15)}}
-h1{{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#F0F0F5;line-height:1.25;letter-spacing:-0.02em;margin-bottom:8px}}
-h2{{font-size:1.3rem;font-weight:600;color:#F0F0F5;margin:36px 0 12px;line-height:1.35}}
+.post-meta{{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:32px;font-size:0.78rem;color:#8EA0B8}}
+.post-meta .tag{{background:rgba(137,109,73,0.12);color:#BEAD90;padding:3px 10px;border-radius:100px;font-size:0.65rem;border:1px solid rgba(190,173,144,0.28)}}
+h1{{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#F4F7FB;line-height:1.25;letter-spacing:-0.02em;margin-bottom:8px}}
+h2{{font-size:1.3rem;font-weight:600;color:#F4F7FB;margin:36px 0 12px;line-height:1.35}}
 h3{{font-size:1.05rem;font-weight:600;color:#D0D0E0;margin:24px 0 8px}}
-p{{color:#B0B0C8;margin-bottom:16px;font-size:0.95rem}}
-a{{color:#E8B86D;transition:color 0.3s}}
-a:hover{{color:#CD7F32}}
-ul,ol{{padding-left:20px;margin-bottom:16px;color:#B0B0C8;font-size:0.95rem}}
+p{{color:#B4C3D6;margin-bottom:16px;font-size:0.95rem}}
+a{{color:#BEAD90;transition:color 0.3s}}
+a:hover{{color:#E1D4BA}}
+ul,ol{{padding-left:20px;margin-bottom:16px;color:#B4C3D6;font-size:0.95rem}}
 li{{margin-bottom:6px}}
-code{{background:rgba(255,255,255,0.04);padding:2px 6px;border-radius:4px;font-size:0.85rem;color:#E8B86D;font-family:'Fira Code','Cascadia Code','JetBrains Mono',monospace}}
-pre{{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:20px;overflow-x:auto;margin-bottom:20px;font-size:0.82rem;line-height:1.5}}
-pre code{{background:none;padding:0;color:#C8C8D8}}
-.callout{{background:rgba(205,127,50,0.06);border-left:3px solid #CD7F32;border-radius:0 8px 8px 0;padding:16px 20px;margin:24px 0;color:#E8E8F0}}
-footer{{padding:36px 24px;text-align:center;color:#9090A8;font-size:0.75rem;border-top:1px solid rgba(255,255,255,0.04)}}
-footer a{{color:#8888A0;text-decoration:none}}
-footer a:hover{{color:#CD7F32}}
+code{{background:rgba(255,255,255,0.05);padding:2px 6px;border-radius:4px;font-size:0.85rem;color:#BEAD90;font-family:'Fira Code','Cascadia Code','JetBrains Mono',monospace}}
+pre{{background:rgba(11,25,46,0.7);border:1px solid rgba(148,174,206,0.16);border-radius:12px;padding:20px;overflow-x:auto;margin-bottom:20px;font-size:0.82rem;line-height:1.5}}
+pre code{{background:none;padding:0;color:#C8D4E3}}
+.callout{{background:rgba(137,109,73,0.08);border-left:3px solid #9C896A;border-radius:0 8px 8px 0;padding:16px 20px;margin:24px 0;color:#F4F7FB}}
+footer{{padding:36px 24px;text-align:center;color:#8EA0B8;font-size:0.75rem;border-top:1px solid rgba(148,174,206,0.16)}}
+footer a{{color:#98A9C0;text-decoration:none}}
+footer a:hover{{color:#BEAD90}}
+.wa-float-mini{{position:fixed;right:18px;bottom:18px;z-index:200;display:inline-flex;align-items:center;gap:8px;background:#0B192E;border:1px solid rgba(190,173,144,0.50);color:#F4F7FB;text-decoration:none;padding:9px 16px;border-radius:9999px;font-size:0.8rem;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,0.45)}}
+.wa-float-mini:hover{{background:#102440;color:#BEAD90}}
+.wa-dot{{width:8px;height:8px;border-radius:50%;background:#25D366;display:inline-block}}
 @media(max-width:600px){{article{{padding:32px 0 60px}}}}
 </style>
-<script defer src="https://api.marianstancik.dev/script.js" data-website-id="ec1c0df8-e51f-4236-9ad0-e3992f0b1637"></script>
-<script defer src="/js/posthog.js"></script>
+<script defer src="/js/posthog.min.js?v=consent4"></script>
 </head>
 <body>
 
@@ -222,7 +224,7 @@ footer a:hover{{color:#CD7F32}}
 </div>
 
 <h1>{title}</h1>
-<p class="ai-assist-label" style="font-size:0.78rem;color:#9090A8;margin:10px 0 0 0;letter-spacing:0.01em;">{ai_label} · <a href="{ai_disclaimer}">Disclaimer</a></p>
+<p class="ai-assist-label" style="font-size:0.78rem;color:#8EA0B8;margin:10px 0 0 0;letter-spacing:0.01em;">{ai_label} · <a href="{ai_disclaimer}">Disclaimer</a></p>
 
 <div class="post-content">
 {content}
@@ -232,7 +234,9 @@ footer a:hover{{color:#CD7F32}}
 
 <footer>
   <p>© {year} <a href="/{lang}/">Marian Stancik</a> — <a href="/{lang}/">www.marianstancik.dev</a></p>
+  <p style="margin-top:8px;"><a href="/privacy">Privacy Policy</a> · <a href="/cookie-en">Cookies</a> · <a href="/terms">Terms</a> · <a href="{ai_disclaimer}">Disclaimer</a> · <a href="/impressum-en">Impressum</a></p>
 </footer>
+<a href="https://wa.me/421940377855" target="_blank" rel="noopener" class="wa-float-mini" aria-label="WhatsApp +421 940 377 855"><span class="wa-dot" aria-hidden="true"></span><span>WhatsApp</span></a>
 </body>
 </html>
 """
