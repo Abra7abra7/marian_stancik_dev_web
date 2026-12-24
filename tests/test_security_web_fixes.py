@@ -90,5 +90,55 @@ def test_speculation_rules_excludes_api_and_downloads():
 
 # --- 4. Decommissioned legacy code stays removed ---
 def test_legacy_dirs_and_scripts_removed():
-    for rel in ("cloudflare", "apps-script", "images/drone", "images/ig", "scripts/agency_report.py"):
+    for rel in (
+        "cloudflare", "apps-script", "images/drone", "images/ig",
+        "scripts/agency_report.py", "js/posthog.js", "js/posthog.min.js",
+        "css/consent.css", "css/consent.min.css",
+    ):
         assert not (REPO / rel).exists(), f"Decommissioned path still exists: {rel}"
+
+
+def test_cloudflare_web_analytics_replaces_posthog():
+    headers = HEADERS_FILE.read_text(encoding="utf-8")
+    assert "https://static.cloudflareinsights.com" in headers
+    assert "https://cloudflareinsights.com" in headers
+    assert "posthog" not in headers.lower()
+
+    for name in (
+        "privacy.html", "privacy.md", "privacy-sk.html", "privacy-sk.md",
+        "cookie.html", "cookie.md", "cookie-en.html", "cookie-en.md",
+        "impressum.html", "impressum.md", "impressum-en.html", "impressum-en.md",
+    ):
+        txt = (REPO / name).read_text(encoding="utf-8")
+        assert "Cloudflare Web Analytics" in txt, f"{name} missing Cloudflare Web Analytics"
+        assert "posthog" not in txt.lower(), f"{name} still mentions PostHog"
+
+    assert (REPO / ".github" / "workflows" / "monthly-analytics-report.yml").is_file()
+    assert (REPO / "scripts" / "monthly_analytics_report.py").is_file()
+
+
+# --- 5. Legal compliance & no personal Gmail exposure ---
+def test_security_txt_and_package_no_personal_gmail():
+    sec_txt = (REPO / ".well-known" / "security.txt").read_text(encoding="utf-8")
+    pkg = (REPO / "package.json").read_text(encoding="utf-8")
+    assert "stancikmarian8@gmail.com" not in sec_txt
+    assert "stancikmarian8@gmail.com" not in pkg
+    assert "info@marianstancik.dev" in sec_txt
+
+
+def test_legal_docs_version_3_3_parity():
+    legal_files = [
+        "privacy.html", "privacy.md", "privacy-sk.html", "privacy-sk.md",
+        "terms.html", "terms.md", "terms-sk.html", "terms-sk.md",
+        "cookie.html", "cookie.md", "cookie-en.html", "cookie-en.md",
+        "impressum.html", "impressum.md", "impressum-en.html", "impressum-en.md",
+        "disclaimer.html", "disclaimer.md", "disclaimer-sk.html", "disclaimer-sk.md",
+    ]
+    for name in legal_files:
+        txt = (REPO / name).read_text(encoding="utf-8")
+        assert "3.3" in txt, f"{name} missing version 3.3"
+        assert "24. decembra 2026" in txt or "24 December 2026" in txt, f"{name} missing effective date"
+        if name.endswith(".html"):
+            assert ".skip-link:focus" in txt, f"{name} missing styled skip-link"
+            assert 'tabindex="-1"' in txt, f"{name} missing tabindex=-1 on main"
+

@@ -198,7 +198,7 @@ footer a:hover{{color:#B79970}}
 .wa-dot{{width:8px;height:8px;border-radius:50%;background:#25D366;display:inline-block}}
 @media(max-width:600px){{article{{padding:32px 0 60px}}}}
 </style>
-<script defer src="/js/posthog.min.js?v=consent6"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "95172c5b534441ddb78006601f6cbb86"}'></script>
 </head>
 <body>
 

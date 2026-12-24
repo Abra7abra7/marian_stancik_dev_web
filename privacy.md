@@ -1,19 +1,19 @@
 # Privacy Policy
 
-*Version 3.2 · Effective from 4 December 2026*
+*Version 3.3 · Effective from 24 December 2026*
 
-For website https://marianstancik.dev
+For website https://www.marianstancik.dev
 
 ## 1. Data Controller
 
 The controller of personal data under Article 4(7) of Regulation (EU) 2016/679 (GDPR) and § 5(o) of Act No. 18/2018 Coll. on Personal Data Protection is:
 
-- **Controller:** Marian Stancik — Sole Proprietor
+- **Controller:** Marián Stančík (Marian Stancik) — Sole Proprietor
 - **Place of business:** Černákova 2046/8, 977 01 Brezno, Slovak Republic
 - **Business ID (IČO):** 57068917 | **Tax ID (DIČ):** 1082585075 | Non-VAT payer
 - **Trade Register:** District Office Brezno, No. 630-22847
 - **GDPR Contact:** marianstancik@agentmail.to (agent-managed) · info@marianstancik.dev (domain outbound/inbound)
-- **Web:** https://marianstancik.dev
+- **Web:** https://www.marianstancik.dev
 
 ## 2. What Personal Data We Process and Why
 
@@ -30,13 +30,14 @@ This website does not sell products or services and processes personal data volu
 | Record status | Retention |
 |---|---|
 | Pending (e-mail sent, opt-in unconfirmed) | 30 days (confirmation token validity; the e-mail notification is deleted after that period) |
-| Confirmed (double opt-in confirmed) | Until consent is withdrawn (by replying to the e-mail or by a request to marianstancik@agentmail.to; after the Starter Kit is sent, no further bulk e-mails are sent) + at most 6 months of consent records to demonstrate compliance with obligations under Art. 5(2) GDPR |
+| Confirmed (double opt-in confirmed) | For source `starter-kit` (`/tools/`, `/tools/starter-kit`): strictly **2 automated e-mails total** (confirmation link + downloadable Starter Kit `.md`) with no further bulk e-mails. For source `homepage-newsletter` (`/`): confirmation + Starter Kit plus occasional practical updates on AI agents and free tools. Consent may be withdrawn anytime with **1 click via the link in the e-mail** (`/api/unsubscribe`, RFC 8058 `List-Unsubscribe`), by replying, or by emailing `marianstancik@agentmail.to`. Consent records are kept for at most 6 months after withdrawal to demonstrate compliance under Art. 5(2) GDPR |
 
-### 2.2 Operational and security logs
+### 2.2 Operational logs, security & cookieless analytics
 
 | Purpose | Data category | Legal basis | Retention |
 |---|---|---|---|
 | Security and infrastructure protection (Cloudflare) | IP address, timestamp, user-agent, HTTP status | Legitimate interest — Art. 6(1)(f) GDPR (cybersecurity, protection against abuse) | Up to 90 days in rotating logs |
+| Cookieless traffic & performance measurement (**Cloudflare Web Analytics**) | Aggregated page views, visits, referrer, country, device type, and Core Web Vitals (LCP, INP, CLS) — **no cookies, no localStorage, no individual profiling** | Legitimate interest — Art. 6(1)(f) GDPR (measuring readership, quality, and web speed) | Aggregated data in Cloudflare; monthly summary emailed to the operator with zero personal data |
 
 ### 2.3 Direct contact (WhatsApp, agent-managed e-mail & Google Calendar/Meet)
 
@@ -45,7 +46,7 @@ If you contact the operator voluntarily via WhatsApp (+421 940 377 855), by e-ma
 ### 2.4 What we DO NOT process
 
 - No payment data (the website accepts no payments).
-- No marketing, tracking or advertising cookies without consent (see the Cookie Policy; PostHog EU analytics runs only after explicit opt-in consent).
+- No marketing, tracking or analytics cookies (traffic measurement runs exclusively via cookieless **Cloudflare Web Analytics** without browser storage).
 - No profiling or automated decision-making within the meaning of Article 22 GDPR.
 - Children's data: the website is not intended for persons under 16 (Art. 8 GDPR; § 15 of Act No. 18/2018 Coll. — the corresponding level of protection); we do not request consent or personal data from such persons.
 
@@ -53,10 +54,9 @@ If you contact the operator voluntarily via WhatsApp (+421 940 377 855), by e-ma
 
 | Provider | Role | Country / Transfer |
 |---|---|---|
-| Cloudflare, Inc. | Hosting (Cloudflare Pages), CDN, security headers, form verification (Turnstile) | USA — EU-US Data Privacy Framework certified + SCCs |
+| Cloudflare, Inc. | Hosting (Cloudflare Pages), CDN, security headers, cookieless **Web Analytics**, form verification (Turnstile) | USA — EU-US Data Privacy Framework certified + SCCs |
 | Resend (Plus Five Five, Inc.) — EU region, Ireland (eu-west-1) | Transactional e-mail delivery (double opt-in confirmation, Starter Kit delivery) and inbound e-mail receiving/forwarding for marianstancik.dev (zero tracking pixels / open-tracking disabled) | Ireland (EU) / USA (DPA + SCCs) |
-| Google Workspace / Google Ireland Ltd. (Gmail, Calendar, Meet) | Booking of voluntary 20-minute calls and receipt of forwarded messages/notifications. Any transfer to the USA is governed by the Standard Contractual Clauses (SCCs) and the EU-US Data Privacy Framework (DPF). | Ireland (EU) / USA (DPF + SCCs) |
-| PostHog, Inc. (EU Cloud, Frankfurt) | Traffic analytics only after opt-in consent | Hosting: Germany (EU); provider: USA (DPA + SCCs), no marketing cookies |
+| Google Workspace / Google Ireland Ltd. (Calendar, Meet) | Booking of voluntary 20-minute calls via Google Calendar/Meet (domain and transactional e-mails run exclusively via Resend EU and AgentMail). Any transfer to the USA is governed by the Standard Contractual Clauses (SCCs) and the EU-US Data Privacy Framework (DPF). | Ireland (EU) / USA (DPF + SCCs) |
 | Meta Platforms Ireland Ltd. (WhatsApp) | Voluntary direct contact via WhatsApp (+421 940 377 855) | Ireland (EU) / USA (DPF + SCCs) |
 | AgentMail (agentmail.to) | Receiving messages for and hosting the marianstancik@agentmail.to mailbox | USA — SCCs / contractual safeguards |
 | OpenRouter, Inc. | AI model API routing for triaging and drafting replies in the marianstancik@agentmail.to mailbox (under human oversight) | USA — SCCs / contractual safeguards |
@@ -88,5 +88,5 @@ We inform about material changes on this page; for processing based on consent, 
 
 **Applicable law:** Regulation (EU) 2016/679 (GDPR) — effective from 25 May 2018; Act No. 18/2018 Coll. as amended; § 109 of Act No. 452/2021 Coll. (storage on end devices, see the Cookie Policy); Regulation (EU) 2024/1689 (AI Act), Art. 50 — applicable from 2 August 2026 (AI content transparency).
 
-© 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+© 2026 Marian Stancik · All rights reserved · Effective from 24 December 2026
 [Privacy (SK)](/privacy-sk) · [Terms](/terms) · [Disclaimer](/disclaimer) · [Cookies](/cookie-en) · [Impressum](/impressum-en)

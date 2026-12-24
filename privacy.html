@@ -34,6 +34,9 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7">
 
 <style>
+html { color-scheme: dark; }
+.skip-link { position: absolute; top: -100px; left: 16px; background: #A88A62; color: #0D1520; padding: 10px 16px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none; z-index: 9999; }
+.skip-link:focus { top: 16px; outline: 2px solid #D1B27F; outline-offset: 2px; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 2rem 1.25rem; color: #F4F7FB; background: radial-gradient(ellipse 90% 55% at 50% 0%, #18253A 0%, #0D1520 45%, #090F18 100%) no-repeat fixed; background-color: #0D1520; color: #F4F7FB; }
 h1, h2, h3 { color: #A88A62; }
 h1 { font-size: 2rem; border-bottom: 2px solid #A88A62; padding-bottom: 0.5rem; }
@@ -53,27 +56,27 @@ a:hover { color: #B79970; }
 .back-link:hover { color: #A88A62; }
 @media (max-width: 480px) { body { padding: 1.5rem 1rem; } h1 { font-size: 1.5rem; } table, th, td { font-size: 0.78rem; padding: 6px 4px; } }
 </style>
-<script defer src="/js/posthog.min.js?v=consent6"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "95172c5b534441ddb78006601f6cbb86"}'></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 
 <a href="/en/" class="back-link">← Back to marianstancik.dev</a>
 
 <h1>Privacy Policy</h1>
-<p><em>Version 3.2 · Effective from 4 December 2026</em></p>
-<p>For website https://marianstancik.dev</p>
+<p><em>Version 3.3 · Effective from 24 December 2026</em></p>
+<p>For website https://www.marianstancik.dev</p>
 <h2>1. Data Controller</h2>
 <p>The controller of personal data under Article 4(7) of Regulation (EU) 2016/679 (GDPR) and § 5(o) of Act No. 18/2018 Coll. on Personal Data Protection is:</p>
 <ul>
-<li><strong>Controller:</strong> Marian Stancik — Sole Proprietor (natural person – entrepreneur)</li>
+<li><strong>Controller:</strong> Marián Stančík (Marian Stancik) — Sole Proprietor (natural person – entrepreneur)</li>
 <li><strong>Place of business:</strong> Černákova 2046/8, 977 01 Brezno, Slovak Republic</li>
 <li><strong>Business ID (IČO):</strong> 57068917 | <strong>Tax ID (DIČ):</strong> 1082585075 | Non-VAT payer</li>
 <li><strong>Trade Register:</strong> District Office Brezno, No. 630-22847</li>
 <li><strong>GDPR Contact:</strong> marianstancik@agentmail.to (agent-managed) · info@marianstancik.dev (domain outbound/inbound)</li>
-<li><strong>Web:</strong> https://marianstancik.dev</li>
+<li><strong>Web:</strong> https://www.marianstancik.dev</li>
 </ul>
 <h2>2. What Personal Data We Process and Why</h2>
 <p>This website does not sell products or services and processes personal data voluntarily only through the signup form (<code>#leadForm</code>) and direct contact channels (see below). The blog and the prompt library do not collect personal data.</p>
@@ -111,11 +114,11 @@ a:hover { color: #B79970; }
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Confirmed</strong> (double opt-in confirmed)</td>
-<td style="text-align: left;">Until consent is withdrawn (by replying to the e-mail or by a request to <code>marianstancik@agentmail.to</code>; after the Starter Kit is sent, no further bulk e-mails are sent) + at most 6 months of consent records to demonstrate compliance with obligations under Art. 5(2) GDPR</td>
+<td style="text-align: left;">For source <code>starter-kit</code> (<code>/tools/</code>, <code>/tools/starter-kit</code>): strictly <strong>2 automated e-mails total</strong> (confirmation link + downloadable Starter Kit <code>.md</code>) with no further bulk e-mails. For source <code>homepage-newsletter</code> (<code>/</code>): confirmation + Starter Kit plus occasional practical updates on AI agents and free tools. Consent may be withdrawn anytime with <strong>1 click via the link in the e-mail</strong> (<code>/api/unsubscribe</code>, RFC 8058 <code>List-Unsubscribe</code>), by replying, or by emailing <code>marianstancik@agentmail.to</code>. Consent records are kept for at most 6 months after withdrawal to demonstrate compliance under Art. 5(2) GDPR</td>
 </tr>
 </tbody>
 </table>
-<h3>2.2 Operational and security logs</h3>
+<h3>2.2 Operational logs, security &amp; cookieless analytics</h3>
 <table>
 <thead>
 <tr>
@@ -132,6 +135,12 @@ a:hover { color: #B79970; }
 <td style="text-align: left;">Legitimate interest — Art. 6(1)(f) GDPR (cybersecurity, protection against abuse)</td>
 <td style="text-align: left;">Up to 90 days in rotating logs</td>
 </tr>
+<tr>
+<td style="text-align: left;">Cookieless traffic &amp; performance measurement (<strong>Cloudflare Web Analytics</strong>)</td>
+<td style="text-align: left;">Aggregated page views, visits, referrer, country, device type, and Core Web Vitals (LCP, INP, CLS) — <strong>no cookies, no localStorage, no individual profiling</strong></td>
+<td style="text-align: left;">Legitimate interest — Art. 6(1)(f) GDPR (measuring readership, quality, and web speed)</td>
+<td style="text-align: left;">Aggregated data in Cloudflare; monthly summary emailed to the operator with zero personal data</td>
+</tr>
 </tbody>
 </table>
 <h3>2.3 Direct contact (WhatsApp, agent-managed e-mail &amp; Google Calendar/Meet)</h3>
@@ -139,7 +148,7 @@ a:hover { color: #B79970; }
 <h3>2.4 What we DO NOT process</h3>
 <ul>
 <li>No payment data (the website accepts no payments).</li>
-<li>No marketing, tracking or advertising cookies without consent (see the Cookie Policy; PostHog EU analytics runs <strong>only after explicit opt-in consent</strong>).</li>
+<li>No marketing, tracking or analytics cookies (traffic measurement runs exclusively via cookieless <strong>Cloudflare Web Analytics</strong> without browser storage).</li>
 <li>No profiling or automated decision-making within the meaning of Article 22 GDPR.</li>
 <li>Children&rsquo;s data: the website is not intended for persons under 16 (Art. 8 GDPR; § 15 of Act No. 18/2018 Coll. — the corresponding level of protection); we do not request consent or personal data from such persons.</li>
 </ul>
@@ -155,7 +164,7 @@ a:hover { color: #B79970; }
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>Cloudflare, Inc.</strong></td>
-<td style="text-align: left;">Hosting (Cloudflare Pages), CDN, security headers, form verification (Turnstile)</td>
+<td style="text-align: left;">Hosting (Cloudflare Pages), CDN, security headers, cookieless <strong>Web Analytics</strong>, form verification (Turnstile)</td>
 <td style="text-align: left;">USA — EU-US Data Privacy Framework certified + SCCs</td>
 </tr>
 <tr>
@@ -164,14 +173,9 @@ a:hover { color: #B79970; }
 <td style="text-align: left;">Ireland (EU) / USA (DPA + SCCs)</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Google Workspace / Google Ireland Ltd.</strong> (Gmail, Calendar, Meet)</td>
-<td style="text-align: left;">Booking of voluntary 20-minute calls and receipt of forwarded messages/notifications. Any transfer to the USA is governed by the Standard Contractual Clauses (SCCs) and the EU-US Data Privacy Framework (DPF).</td>
+<td style="text-align: left;"><strong>Google Workspace / Google Ireland Ltd.</strong> (Calendar, Meet)</td>
+<td style="text-align: left;">Booking of voluntary 20-minute calls via Google Calendar/Meet (domain and transactional e-mails run exclusively via Resend EU and AgentMail). Any transfer to the USA is governed by the Standard Contractual Clauses (SCCs) and the EU-US Data Privacy Framework (DPF).</td>
 <td style="text-align: left;">Ireland (EU) / USA (DPF + SCCs)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>PostHog, Inc.</strong> (EU Cloud, Frankfurt)</td>
-<td style="text-align: left;">Traffic analytics <strong>only after opt-in consent</strong></td>
-<td style="text-align: left;">Hosting: Germany (EU); provider: USA (DPA + SCCs), no marketing cookies</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Meta Platforms Ireland Ltd.</strong> (WhatsApp)</td>
@@ -212,7 +216,7 @@ a:hover { color: #B79970; }
 <hr>
 <footer>
 <p style="font-size:0.8rem; color:#7A6A5A; text-align:center;">
-  © 2026 Marian Stancik · All rights reserved · Effective from 4 December 2026
+  © 2026 Marian Stancik · All rights reserved · Effective from 24 December 2026
 </p>
 
 <p style="font-size:0.8rem;color:#7A6A5A;text-align:center;margin-top:6px;"><a href="/privacy-sk">Privacy (SK)</a> · <a href="/terms">Terms</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/cookie-en">Cookies</a> · <a href="/impressum-en">Impressum</a></p>

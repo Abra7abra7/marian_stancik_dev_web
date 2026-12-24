@@ -43,7 +43,7 @@ def main():
     print("\n========================================")
     print(" 2. JS SYNTAX CHECK (L0)")
     print("========================================")
-    for js_file in ['js/i18n.js', 'js/three-bg.js', 'js/posthog.js', 'js/tools.js', 'js/turnstile.js']:
+    for js_file in ['js/i18n.js', 'js/three-bg.js', 'js/tools.js', 'js/turnstile.js']:
         if os.path.exists(js_file):
             r = subprocess.run(['node', '--check', js_file], capture_output=True, text=True)
             if r.returncode == 0:

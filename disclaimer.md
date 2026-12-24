@@ -1,12 +1,12 @@
 # Disclaimer
 
-*Version 3.2 · Effective from 4 December 2026*
+*Version 3.3 · Effective from 24 December 2026*
 
 ## 1. Nature of the Website & Operator
 
 This website (marianstancik.dev) is the personal and business website of Marian Stancik — an AI agent developer and builder of autonomous systems.
 
-- **Operator:** Marian Stancik — Sole Proprietor
+- **Operator:** Marián Stančík (Marian Stancik) — Sole Proprietor
 - **Place of business:** Černákova 2046/8, 977 01 Brezno, Slovak Republic
 - **Business ID (IČO):** 57068917 | **Tax ID (DIČ):** 1082585075 | Non-VAT payer
 - **Trade Register:** District Office Brezno, No. 630-22847
@@ -29,7 +29,7 @@ All content (blog posts, benchmarks, code snippets, analyses) is informational a
 
 4.1 The content is provided "as is", without warranties of any kind to the extent permitted by law.
 
-4.2 In dealings with businesses, the scope of damages is governed by Act No. 513/1991 Coll. (Commercial Code); actual damage and lost profit are recoverable, but damage exceeding the amount that the liable party foresaw or could have foreseen at the time the contractual relationship arose is not recoverable (§ 379 of the Commercial Code). Liability for damage caused by an intentional act contrary to good morals cannot be excluded or limited — a person who causes such damage is liable for it (§ 424 of the Civil Code, Act No. 40/1964 Coll.; waiving future rights in advance is invalid under § 574(2) of the Civil Code). In relation to consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply.
+4.2 In dealings with businesses, the scope of damages is governed by Act No. 513/1991 Coll. (Commercial Code); actual damage and lost profit are recoverable, but damage exceeding the amount that the liable party foresaw or could have foreseen at the time the contractual relationship arose is not recoverable (§ 379 of the Commercial Code). Liability for damage caused by an intentional act contrary to good morals or by gross negligence cannot be excluded or limited — a person who causes such damage is liable for it (§ 424 of the Civil Code, Act No. 40/1964 Coll.; waiving future rights in advance is invalid under § 574(2) of the Civil Code). In relation to consumers, the mandatory provisions of the Civil Code (Act No. 40/1964 Coll., as amended) apply.
 
 4.3 In dealings with businesses (Commercial Code, Act No. 513/1991 Coll.), statutory liability rules apply; nothing here limits the contractual protection agreed in an individual contract.
 
@@ -47,6 +47,10 @@ The operator is not responsible for the content of third-party websites to which
 
 This is governed by the law of the Slovak Republic; disputes fall under the jurisdiction of the competent courts of the Slovak Republic.
 
-The Slovak version is available at [marianstancik.dev/disclaimer-sk](/disclaimer-sk).
+**Severability:** If any provision of this Disclaimer becomes invalid or unenforceable under mandatory EU or Slovak law, the remaining provisions remain in full force and effect.
+
+© 2026 Marian Stancik · All rights reserved · Effective from 24 December 2026
+
+The Slovak version is available at [www.marianstancik.dev/disclaimer-sk](/disclaimer-sk).
 
 [Privacy](/privacy) · [Terms](/terms) · [Cookies](/cookie-en) · [Impressum](/impressum-en)

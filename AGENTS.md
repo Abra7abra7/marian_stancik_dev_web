@@ -43,11 +43,12 @@ Full brand voice & positioning live in [`.agents/product-marketing.md`](.agents/
   - `functions/api/subscribe.js` + `functions/api/confirm.js` + `functions/api/unsubscribe.js` — Strict **GDPR double opt-in** Starter Kit delivery (`.md` bundles in `downloads/`) + **1-click Art. 7(3)/17 consent withdrawal & RFC 8058 `List-Unsubscribe`** with constant-time HMAC-SHA256 verification (`crypto.subtle.verify`), honeypot, server-side `consent === true` check, strict `OPTIN_SECRET` requirement, optional Cloudflare Turnstile (`TURNSTILE_SECRET_KEY`), and EU AI Act Art. 50 footer disclosures.
   - `functions/api/resend-inbound.js` — Verified (`Svix` HMAC-SHA256 + 5-min replay window) `POST /api/resend-inbound` webhook for Resend `email.received` events; fetches full inbound message via Resend Receiving API and forwards to `ADMIN_EMAIL` (`marianstancik@agentmail.to`) with `Reply-To` set to the original sender.
   - Required Cloudflare Pages **Production** Environment Variables (names only — never commit values): `RESEND_API_KEY` (Secret), `RESEND_WEBHOOK_SECRET` (Secret), `OPTIN_SECRET` (Secret), `ADMIN_EMAIL` (Text, e.g. `marianstancik@agentmail.to`). Optional: `EMAIL_FROM`, `EMAIL_REPLY_TO`, `AGENT_FORWARD_EMAIL`, `TURNSTILE_SECRET_KEY`.
-- **Analytics & DNS:**
-  - **PostHog EU Cloud (Frankfurt)** via `js/posthog.js` — strict opt-in only (zero requests / cookies before explicit consent).
+- **Analytics, Monthly Report & DNS:**
+  - **Cloudflare Web Analytics** (cookieless, zero `localStorage` / cookies, no cookie banner needed, Core Web Vitals LCP/INP/CLS) via `static.cloudflareinsights.com/beacon.min.js` on all content, legal, and blog pages.
+  - **Monthly Analytics Email Report:** `.github/workflows/monthly-analytics-report.yml` runs on the last day of each month at **18:00 UTC** (or manually via `workflow_dispatch`), executes `scripts/monthly_analytics_report.py` (stdlib-only Python querying Cloudflare GraphQL Analytics API), and emails the aggregated Slovak report via Resend EU to `REPORT_EMAIL` (default `marianstancik@agentmail.to`). Required GitHub Secrets: `CLOUDFLARE_API_TOKEN` (*Account Analytics: Read* + *Zone Analytics: Read*) and `RESEND_API_KEY`.
   - **Cloudflare DNS** (`marianstancik.dev`) — Cloudflare Pages CNAMEs (`@`, `www`), Resend EU Ireland MX/SPF/DKIM/DMARC (`inbound-smtp.eu-west-1.amazonaws.com` + `send.marianstancik.dev`), Google Search Console TXT, and Cloudflare CAA records.
 - **Decommissioned / Removed Services:**
-  - **Decommissioned / Removed Services & Legacy Files:** Legacy Hetzner CRM webhook, Umami analytics, legacy Cloudflare Worker (`api.marianstancik.dev`), `/api/geo-check`, `/api/invoice/[id]`, Gmail API fallback (`functions/api/_gmail.js`), `cloudflare/`, `apps-script/`, `images/drone/`, `images/ig/`, legacy root `locales/{en,sk,de,pl}.json`, 26 obsolete scripts, `logo-ascentia.*`, unused favicons/`browserconfig.xml`, Vercel, `app.marianstancik.dev`, `hpi.marianstancik.dev`, and Stripe product pages.
+  - **Decommissioned / Removed Services & Legacy Files:** PostHog EU (`js/posthog.js`, `css/consent.css`, cookie consent banner), legacy Hetzner CRM webhook, Umami analytics, legacy Cloudflare Worker (`api.marianstancik.dev`), `/api/geo-check`, `/api/invoice/[id]`, Gmail API fallback (`functions/api/_gmail.js`), `cloudflare/`, `apps-script/`, `images/drone/`, `images/ig/`, legacy root `locales/{en,sk,de,pl}.json`, 26 obsolete scripts, `logo-ascentia.*`, unused favicons/`browserconfig.xml`, Vercel, `app.marianstancik.dev`, `hpi.marianstancik.dev`, and Stripe product pages.
 
 ---
 
@@ -56,14 +57,12 @@ Full brand voice & positioning live in [`.agents/product-marketing.md`](.agents/
 ```
 .agents/product-marketing.md     # SINGLE SOURCE OF TRUTH for brand voice, positioning & proof points
 AGENTS.md                        # SINGLE SOURCE OF TRUTH for agent rules, architecture & workflows
-css/main.css                     # Pruned, @layer-structured design system source (Emblem Midnight Navy #0D1520 / #131D2C + Emblem Bronze #8D7251 / #A88A62 / #B79970 / #D1B27F; @view-transition, color-scheme: dark, content-visibility, forced-colors, native <dialog> consent)
+css/main.css                     # Pruned, @layer-structured design system source (Emblem Midnight Navy #0D1520 / #131D2C + Emblem Bronze #8D7251 / #A88A62 / #B79970 / #D1B27F; @view-transition, color-scheme: dark, content-visibility, forced-colors)
 css/main.min.css                 # GENERATED minified CSS served in production (via node scripts/minify_js.mjs)
-css/consent.css (+ .min.css)     # Standalone stylesheet for native <dialog> consent banner on legal & blog post pages without main.min.css
 js/three-bg.js (+ .min.js)       # Zero-CDN 2D <canvas> ambient background (mobile-disabled, pauses on hidden tab)
-js/posthog.js (+ .min.js)        # Opt-in PostHog EU loader + native <dialog> cookie consent banner (zero inline <style>)
 js/tools.js (+ .min.js)          # Prompt Library copy + filter interactions with aria-live announcements
 404.html                         # Real HTTP 404 page (disables Cloudflare Pages SPA Soft-404 fallback)
-_headers                         # Cloudflare Pages security headers (CSP base-uri 'none', COOP, CORP, Speculation-Rules, PostHog EU + Turnstile) + caching
+_headers                         # Cloudflare Pages security headers (CSP base-uri 'none', COOP, CORP, Speculation-Rules, Cloudflare Web Analytics + Turnstile) + caching
 speculation-rules.json           # Moderate prerender / conservative prefetch rules (excludes /api/*, /downloads/*, query URLs)
 _redirects                       # Permanent 301 redirects (root / -> /en/, unprefixed templates -> /{lang}/, consolidated blog duplicates)
 index.html                       # EN source template for homepage (root / 302 -> /en/)
@@ -80,11 +79,11 @@ locales/ui/{en,sk,cs,de,pl}.json # SINGLE SOURCE OF TRUTH for UI strings (100% 5
 en/ sk/ cs/ de/ pl/              # GENERATED by scripts/build_i18n.py — DO NOT hand-edit
 llms.txt, llms-full.txt          # GEO / AI-agent knowledge graph (auto-synced by scripts/sync_site.py)
 robots.txt, sitemap.xml, rss.xml # SEO & AI crawler discovery (sitemap.xml excludes llms*.txt; all AI search bots allowed)
-privacy*.{html,md}, disclaimer*.{html,md}, terms*.{html,md}, cookie*.{html,md}, impressum*.{html,md}  # Legal pages (EN+SK, v3.2, AI Act meta)
+privacy*.{html,md}, disclaimer*.{html,md}, terms*.{html,md}, cookie*.{html,md}, impressum*.{html,md}  # Legal pages (EN+SK, v3.3, AI Act meta)
 functions/                       # Cloudflare Pages Functions (_middleware.js, api/_email.js, subscribe.js, confirm.js, unsubscribe.js, resend-inbound.js)
 downloads/                       # Downloadable Starter Kit .md bundles (ai-agent-starter-kit-en.md, ai-agent-starter-kit-sk.md)
-scripts/                         # dev_server.py, build_i18n.py, check_i18n.py, verify_site.py, minify_js.mjs, sync_site.py, publish_post.py, generate_blog_draft.py
-.github/workflows/               # auto-blog.yml (Mon/Thu + manual PR generator), indexnow-on-merge.yml (auto Bing/Seznam/Yandex ping)
+scripts/                         # dev_server.py, build_i18n.py, check_i18n.py, verify_site.py, minify_js.mjs, sync_site.py, publish_post.py, generate_blog_draft.py, monthly_analytics_report.py
+.github/workflows/               # auto-blog.yml (Mon/Thu + manual PR generator), indexnow-on-merge.yml (auto Bing/Seznam/Yandex ping), monthly-analytics-report.yml (last day of month Cloudflare -> Resend summary)
 ```
 
 ---
