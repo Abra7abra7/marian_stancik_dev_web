@@ -1,8 +1,7 @@
 import { sendEmail, hasEmailConfig } from './_email.js';
 
 // Cloudflare Pages Function — Lead capture with STRICT double opt-in (legal v3.2).
-// Transactional e-mails go through Resend (EU Ireland region) via functions/api/_email.js
-// with optional fallback to Gmail API if RESEND_API_KEY is not set.
+// Transactional e-mails go through Resend (EU Ireland region) via functions/api/_email.js.
 // The welcome/kit email is sent from functions/api/confirm.js AFTER the confirmation link click.
 const ALLOWED_ORIGINS = [
   'https://www.marianstancik.dev',
@@ -115,20 +114,15 @@ export async function onRequestPost(context) {
     const timeStr = now.toTimeString().split(' ')[0];
 
     // E-mail sending via Resend (EU Ireland) — see functions/api/_email.js
-    const ADMIN_EMAIL = env.ADMIN_EMAIL || env.GMAIL_USER || '';
+    const ADMIN_EMAIL = env.ADMIN_EMAIL || '';
     async function notifyAdmin(subject, text) {
       if (!ADMIN_EMAIL) return;
       await sendEmail(env, { to: ADMIN_EMAIL, subject, text })
         .catch(e => console.error('Admin notify failed:', e.message));
     }
 
-    // CRM webhook bol odstránený (mŕtvy Hermes Hetzner) — 5.11.2026. Leads sa archivujú len e-mailom.
-    async function crmToSheets(entryType, data) {
-      return { ok: false, reason: 'CRM webhook removed' };
-    }
-
-    // ---- Lead capture: STRICT double opt-in (legal v3.0) ----
-    // Step 1: store the contact as "pending". NO welcome email and NO kit here —
+    // ---- Lead capture: STRICT double opt-in (legal v3.2) ----
+    // Step 1: send ONLY the confirmation link. NO welcome email and NO kit here —
     // the kit is sent only after the subscriber clicks the confirmation link
     // (see functions/api/confirm.js).
 
@@ -139,9 +133,7 @@ export async function onRequestPost(context) {
       return [...new Uint8Array(sig)].map(b => b.toString(16).padStart(2, '0')).join('');
     }
 
-    const crmRes = await crmToSheets('newsletter', { email, source, status: 'pending', date: dateStr, time: timeStr });
-
-    const optinSecret = env.OPTIN_SECRET || env.CRM_WEBHOOK_KEY || env.GMAIL_CLIENT_SECRET;
+    const optinSecret = env.OPTIN_SECRET;
     if (!optinSecret) {
       // signing secret is required for the opt-in token — never sign with an empty/default key
       return new Response(JSON.stringify({ error: 'Opt-in signing secret not configured (set OPTIN_SECRET)' }), { status: 500, headers: corsHeaders });
@@ -178,10 +170,12 @@ export async function onRequestPost(context) {
       return new Response(JSON.stringify({ error: 'Confirmation email could not be sent. Try again later.' }), { status: 502, headers: corsHeaders });
     }
 
-    await notifyAdmin(`✦ Nový PENDING opt-in: ${email}`, `Nový pending opt-in (čaká na potvrdenie):\nEmail: ${email}\nZdroj: ${source}\nSúhlas (Art. 7 GDPR): explicit-checkbox=true (${dateStr} ${timeStr})\nDátum: ${dateStr} ${timeStr}\nCRM: vypnutý (webhook odstránený)`, null)
-      .catch(e => console.error('Admin notify failed:', e.message));
+    await notifyAdmin(
+      `✦ Nový PENDING opt-in: ${email}`,
+      `Nový pending opt-in (čaká na potvrdenie):\nEmail: ${email}\nZdroj: ${source}\nSúhlas (Art. 7 GDPR): explicit-checkbox=true (${dateStr} ${timeStr})\nDátum: ${dateStr} ${timeStr}`
+    );
 
-    return new Response(JSON.stringify({ status: 'ok', type: 'newsletter', double_optin: 'pending', email, crm: 'disabled' }), { status: 200, headers: corsHeaders });
+    return new Response(JSON.stringify({ status: 'ok', type: 'newsletter', double_optin: 'pending', email }), { status: 200, headers: corsHeaders });
 
   } catch (err) {
     console.error('Subscribe handler error:', err.message);

@@ -20,7 +20,6 @@
 <meta content="sk_SK" property="og:locale:alternate"/>
 <meta content="de_DE" property="og:locale:alternate"/>
 <meta content="pl_PL" property="og:locale:alternate"/>
-<style data-i18n-build="1">a.lang-btn{text-decoration:none;display:inline-block;line-height:1.4}</style>
 <meta content="Blog — Vytvářím a řídím AI agenty (Hermes Agent, OpenBot), abys měl víc času, delegoval rutinu a změřil výsledek. Napiš mi rovnou na WhatsApp." name="description"/>
 
 <meta content="true" name="ai-generated-content"/>
@@ -53,7 +52,7 @@
 <meta content="Blog — Marian Stancik | AI Agent Developer" name="twitter:title"/>
 <meta content="Blog — Vytvářím a řídím AI agenty (Hermes Agent, OpenBot), abys měl víc času, delegoval rutinu a změřil výsledek. Napiš mi rovnou na WhatsApp." name="twitter:description"/>
 <meta content="https://www.marianstancik.dev/og-image.webp" name="twitter:image"/>
-<link href="/css/main.min.css?v=145" rel="stylesheet"/>
+<link href="/css/main.min.css?v=146" rel="stylesheet"/>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -157,7 +156,8 @@
 }</script>
 </head>
 <body class="blog-page">
-<nav aria-label="Main navigation">
+<a class="skip-link" data-i18n="skipLink" href="#main-content">Přeskočit na hlavní obsah</a>
+<nav aria-label="Primary">
 <div class="nav-container">
 <a aria-label="marianstancik.dev home" class="nav-logo" href="/cs/">
 <div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" height="28" loading="eager" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
@@ -173,11 +173,11 @@
 <a class="nav-link nav-cta" data-i18n="navContact" href="/cs/contact" id="navContact">Kontakt</a>
 </div>
 <div aria-label="Language selector" class="lang-switcher"><a class="lang-btn" data-lang-btn="en" href="/en/blog/" hreflang="en" id="btnEn" lang="en">EN</a><a class="lang-btn" data-lang-btn="sk" href="/sk/blog/" hreflang="sk" id="btnSk" lang="sk">SK</a><a aria-current="true" class="lang-btn active" data-lang-btn="cs" href="/cs/blog/" hreflang="cs" id="btnCs" lang="cs">CS</a><a class="lang-btn" data-lang-btn="de" href="/de/blog/" hreflang="de" id="btnDe" lang="de">DE</a><a class="lang-btn" data-lang-btn="pl" href="/pl/blog/" hreflang="pl" id="btnPl" lang="pl">PL</a></div>
-<button aria-expanded="false" aria-label="Toggle menu" class="mobile-toggle"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="1.75" viewbox="0 0 24 24" width="22"><line x1="3" x2="21" y1="8" y2="8"></line><line x1="3" x2="21" y1="16" y2="16"></line></svg><span class="visually-hidden">Menu</span></button>
+<button aria-expanded="false" aria-label="Toggle menu" class="mobile-toggle" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="1.75" viewbox="0 0 24 24" width="22"><line x1="3" x2="21" y1="8" y2="8"></line><line x1="3" x2="21" y1="16" y2="16"></line></svg></button>
 </div>
 </div>
 </nav>
-<div class="container">
+<div class="container" id="main-content" tabindex="-1">
 <header class="blog-hero">
 <div class="badge" data-i18n="blogBadge" id="blogBadge">Technický a odborný blog</div>
 <h1 data-i18n="blogTitle" id="blogTitle">Články a <span>poznatky</span></h1>
@@ -207,10 +207,10 @@
 </main>
 </div>
 <footer>
-<div class="container" style="text-align:center; padding:32px 24px; border-top:1px solid rgba(148,174,206,0.16); font-size:0.75rem; color:#8EA0B8;">
-<p>© 2026 Marian Stancik — <a href="/cs/" style="color:#A88A62;">marianstancik.dev</a> · <a href="https://wa.me/421940377855" rel="noopener" style="color:#B79970;" target="_blank">WhatsApp: +421 940 377 855</a></p>
-<p data-i18n="footerImprint" id="footerImprint" style="margin-top:8px;"><strong>Marián Stančík</strong> — fyzická osoba, podnikateľ (živnostník) · Černákova 2046/8, 977 01 Brezno · IČO: 57068917 · DIČ: 1082585075 · nie je platiteľ DPH · Okresný úrad Brezno, č. ŽR: 630-22847 · <a href="mailto:marianstancik@agentmail.to">marianstancik@agentmail.to</a></p>
-<p data-i18n="footerAiAct" id="footerAiAct" style="margin-top:8px;"><strong>Upozornění:</strong> Jsem student 3. ročníku práv a ze zákona neposkytuji právní poradenství. Vše na tomto webu je můj subjektivní pohled a obsah spravují autonomní AI agenti (EU AI Act čl. 50).</p><p id="footerLegalLinks" style="margin:8px 0 0 0;"><a href="/privacy-sk">Ochrana soukromí</a> · <a href="/cookie">Cookies</a> · <a href="/terms-sk">Podmínky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/impressum">Impressum</a></p>
+<div class="container blog-footer">
+<p>© 2026 Marian Stancik — <a class="blog-footer-home" href="/cs/">marianstancik.dev</a> · <a class="blog-footer-wa" href="https://wa.me/421940377855" rel="noopener" target="_blank">WhatsApp: +421 940 377 855</a></p>
+<p data-i18n="footerImprint" id="footerImprint"><strong>Marián Stančík</strong> — fyzická osoba, podnikateľ (živnostník) · Černákova 2046/8, 977 01 Brezno · IČO: 57068917 · DIČ: 1082585075 · nie je platiteľ DPH · Okresný úrad Brezno, č. ŽR: 630-22847 · <a href="mailto:marianstancik@agentmail.to">marianstancik@agentmail.to</a></p>
+<p data-i18n="footerAiAct" id="footerAiAct"><strong>Upozornění:</strong> Jsem student 3. ročníku práv a ze zákona neposkytuji právní poradenství. Vše na tomto webu je můj subjektivní pohled a obsah spravují autonomní AI agenti (EU AI Act čl. 50).</p><p class="footer-legal-links" id="footerLegalLinks"><a href="/privacy-sk">Ochrana soukromí</a> · <a href="/cookie">Cookies</a> · <a href="/terms-sk">Podmínky</a> · <a href="/disclaimer-sk">Disclaimer</a> · <a href="/impressum">Impressum</a></p>
 </div>
 </footer>
 <!-- FLOATING WHATSAPP -->
@@ -218,6 +218,6 @@
 <span aria-hidden="true" class="wa-float-dot"></span>
 <span data-i18n="waFloatText">WhatsApp</span>
 </a>
-<script defer="" src="/js/i18n.min.js?v=20261224_copper"></script>
-<script defer="" src="/js/posthog.min.js?v=consent5"></script></body>
+<script defer="" src="/js/i18n.min.js?v=20261224_mwg"></script>
+<script defer="" src="/js/posthog.min.js?v=consent6"></script></body>
 </html>

@@ -35,7 +35,7 @@ export async function onRequestGet(context) {
   const url = new URL(request.url);
   const token = (url.searchParams.get('token') || '').trim();
 
-  const secret = env.OPTIN_SECRET || env.CRM_WEBHOOK_KEY || env.GMAIL_CLIENT_SECRET;
+  const secret = env.OPTIN_SECRET;
   if (!secret) {
     // never verify against a default/fallback secret — require explicit configuration
     return new Response('Opt-in signing secret not configured', { status: 500 });
@@ -76,14 +76,6 @@ export async function onRequestGet(context) {
   const now = new Date();
   const dateStr = now.toISOString().split('T')[0];
   const timeStr = now.toTimeString().split(' ')[0];
-
-  // CRM webhook bol odstránený (mŕtvy Hermes Hetzner) — 5.11.2026. Archivácia len e-mailom.
-  async function crmToSheets(entryType, data) {
-    return { ok: false, reason: 'CRM webhook removed' };
-  }
-
-  // (kdysi) Flip statusu v CRM — teraz no-op
-  const crmRes = await crmToSheets('newsletter_confirm', { email, source, status: 'confirmed', date: dateStr, time: timeStr });
 
   // 2. Welcome email with the downloadable Starter Kit bundle + 1-click GDPR unsubscribe (Art. 7(3) & Art. 17)
   const unsubPayload = btoa(JSON.stringify({ e: email, l: uiLang, p: 'unsub', t: Date.now() }))
@@ -138,7 +130,7 @@ export async function onRequestGet(context) {
     // status is already confirmed; the kit email can be re-sent manually — still redirect as success
   }
 
-  const adminEmail = env.ADMIN_EMAIL || env.GMAIL_USER || '';
+  const adminEmail = env.ADMIN_EMAIL || '';
   if (adminEmail) {
     await sendEmail(env, {
       to: adminEmail,

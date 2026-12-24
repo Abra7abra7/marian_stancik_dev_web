@@ -20,7 +20,6 @@
 <meta content="sk_SK" property="og:locale:alternate"/>
 <meta content="cs_CZ" property="og:locale:alternate"/>
 <meta content="de_DE" property="og:locale:alternate"/>
-<style data-i18n-build="1">a.lang-btn{text-decoration:none;display:inline-block;line-height:1.4}</style>
 <meta content="Darmowe narzędzia — Tworzę i zarządzam agentami AI (Hermes Agent, OpenBot), aby zyskać więcej czasu, delegować rutynę i mierzyć wyniki. Napisz na WhatsApp." name="description"/>
 
 <meta content="Marian Stancik" name="author"/>
@@ -45,8 +44,8 @@
 <meta content="Darmowe narzędzia — Tworzę i zarządzam agentami AI (Hermes Agent, OpenBot), aby zyskać więcej czasu, delegować rutynę i mierzyć wyniki. Napisz na WhatsApp." name="twitter:description"/>
 <meta content="https://www.marianstancik.dev/og-image.webp" name="twitter:image"/>
 <meta content="true" name="ai-generated-content"/>
-<script defer="" src="/js/posthog.min.js?v=consent5"></script>
-<link href="/css/main.min.css?v=145" rel="stylesheet"/>
+<script defer="" src="/js/posthog.min.js?v=consent6"></script>
+<link href="/css/main.min.css?v=146" rel="stylesheet"/>
 <link href="/llms.txt" rel="alternate" title="LLM Knowledge Graph" type="text/plain"/>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -71,17 +70,9 @@
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<svg height="0" style="position:absolute;visibility:hidden" width="0">
-<defs>
-<lineargradient id="bronzeGrad" x1="0%" x2="100%" y1="0%" y2="100%">
-<stop offset="0%" stop-color="#8D7251"></stop>
-<stop offset="100%" stop-color="#D1B27F"></stop>
-</lineargradient>
-</defs>
-</svg>
 <canvas id="three-canvas"></canvas>
 <div class="content">
-<nav aria-label="Main navigation">
+<nav aria-label="Primary">
 <div class="nav-container">
 <a aria-label="marianstancik.dev home" class="nav-logo" href="/pl/">
 <div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" height="28" loading="eager" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
@@ -96,11 +87,11 @@
 <a class="nav-link nav-cta" data-i18n="navContact" href="/pl/contact" id="navContact">Kontakt</a>
 </div>
 <div aria-label="Language selector" class="lang-switcher"><a class="lang-btn" data-lang-btn="en" href="/en/tools/mission-planner" hreflang="en" id="btnEn" lang="en">EN</a><a class="lang-btn" data-lang-btn="sk" href="/sk/tools/mission-planner" hreflang="sk" id="btnSk" lang="sk">SK</a><a class="lang-btn" data-lang-btn="cs" href="/cs/tools/mission-planner" hreflang="cs" id="btnCs" lang="cs">CS</a><a class="lang-btn" data-lang-btn="de" href="/de/tools/mission-planner" hreflang="de" id="btnDe" lang="de">DE</a><a aria-current="true" class="lang-btn active" data-lang-btn="pl" href="/pl/tools/mission-planner" hreflang="pl" id="btnPl" lang="pl">PL</a></div>
-<button aria-expanded="false" aria-label="Toggle menu" class="mobile-toggle"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="1.75" viewbox="0 0 24 24" width="22"><line x1="3" x2="21" y1="8" y2="8"></line><line x1="3" x2="21" y1="16" y2="16"></line></svg><span class="visually-hidden">Menu</span></button>
+<button aria-expanded="false" aria-label="Toggle menu" class="mobile-toggle" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="1.75" viewbox="0 0 24 24" width="22"><line x1="3" x2="21" y1="8" y2="8"></line><line x1="3" x2="21" y1="16" y2="16"></line></svg></button>
 </div>
 </div>
 </nav>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 <!-- === HERO === -->
 <section id="hero">
 <div class="container hero-inner">
@@ -112,7 +103,7 @@
 </div>
 </section>
 <!-- === PLACEHOLDER === -->
-<section aria-label="Mission Planner status" id="mp-placeholder">
+<section id="mp-placeholder">
 <div class="container">
 <div class="mp-card fade-in">
 <span class="status-pill status-soon" data-i18n="pillSoon">Wkrótce</span>
@@ -120,7 +111,7 @@
 <p data-i18n="mpBody" id="mpBody">Mission Planner to kolejne darmowe narzędzie: bierze cel i rozbija go na misje, które może wykonać agent-specjalista — jeden właściciel na misję, format podsumowanie → propozycja → decyzja i jasny krok zatwierdzenia. Jeszcze nie jest gotowy.</p>
 <p data-i18n="mpBody2" id="mpBody2">Tymczasem <a href="/pl/blog/">blog</a> dokumentuje, jak działa zespół, a <a href="/pl/tools/starter-kit">Starter Kit</a> uruchomi twojego pierwszego agenta w jedno popołudnie.</p>
 </div>
-<p class="section-intro fade-in" data-i18n="mpNote" id="mpNote" style="margin-top:1.5rem;">Żadnej listy oczekujących, żadnego wcześniejszego dostępu — gdy będzie gotowy, po prostu pojawi się na stronie <a href="/pl/tools/">Darmowe narzędzia</a>.</p>
+<p class="section-intro note-spaced fade-in" data-i18n="mpNote" id="mpNote">Żadnej listy oczekujących, żadnego wcześniejszego dostępu — gdy będzie gotowy, po prostu pojawi się na stronie <a href="/pl/tools/">Darmowe narzędzia</a>.</p>
 </div>
 </section>
 <!-- Footer -->
@@ -132,7 +123,7 @@
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo">
-<div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" height="28" loading="eager" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
+<div aria-hidden="true" class="brand-mark"><img alt="Marian Stancik" class="brand-avatar" decoding="async" height="28" loading="lazy" sizes="28px" src="/profile-56.webp" srcset="/profile-56.webp 56w, /profile.webp 400w" width="28"/></div>
 <span>marian<span class="highlight">stancik</span><span class="tld">.dev</span></span>
 </div>
 <p class="footer-tagline" data-i18n="footerTagline" id="footerTagline">Praktyczni agenci AI, narzędzia open-source i prawdziwe liczby — zarządzane przez agentów.</p>
@@ -172,7 +163,7 @@
 </div>
 <div class="footer-legal">
 <p data-i18n="footerImprint" id="footerImprint"><strong>Marian Stancik</strong> — działalność jednoosobowa · Černákova 2046/8, 977 01 Brezno, Słowacja · IČO: 57068917 · DIČ: 1082585075 · Niepłatnik VAT · <a href="mailto:marianstancik@agentmail.to">marianstancik@agentmail.to</a></p>
-<p data-i18n="footerAiAct" id="footerAiAct"><strong>Zastrzeżenie:</strong> Jestem studentem 3. roku prawa i z mocy prawa nie udzielam porad prawnych. Wszystko na tej stronie to moja subiektywna opinia, a treściami zarządzają autonomiczni agenci AI (EU AI Act art. 50).</p><p id="footerLegalLinks" style="margin:8px 0 0 0;"><a href="/privacy">Prywatność</a> · <a href="/cookie-en">Cookies</a> · <a href="/terms">Zasady</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/impressum-en">Impressum</a></p>
+<p data-i18n="footerAiAct" id="footerAiAct"><strong>Zastrzeżenie:</strong> Jestem studentem 3. roku prawa i z mocy prawa nie udzielam porad prawnych. Wszystko na tej stronie to moja subiektywna opinia, a treściami zarządzają autonomiczni agenci AI (EU AI Act art. 50).</p><p class="footer-legal-links" id="footerLegalLinks"><a href="/privacy">Prywatność</a> · <a href="/cookie-en">Cookies</a> · <a href="/terms">Zasady</a> · <a href="/disclaimer">Disclaimer</a> · <a href="/impressum-en">Impressum</a></p>
 </div>
 </div>
 </footer>
@@ -183,6 +174,6 @@
 <span data-i18n="waFloatText">WhatsApp</span>
 </a>
 <script defer="" src="/js/three-bg.min.js?v=144"></script>
-<script defer="" src="/js/i18n.min.js?v=20261224_copper"></script>
+<script defer="" src="/js/i18n.min.js?v=20261224_mwg"></script>
 </body>
 </html>

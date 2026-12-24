@@ -33,15 +33,19 @@ for (const dir of DIRS) {
   }
 }
 
-// Also minify css/main.css -> css/main.min.css
-const cssSrc = join('css', 'main.css');
-const cssOut = join('css', 'main.min.css');
-if (existsSync(join(ROOT, cssSrc))) {
-  execFileSync(NPX, ['esbuild', cssSrc, '--minify', '--charset=utf8', `--outfile=${cssOut}`],
-    { cwd: ROOT, stdio: 'pipe', shell: process.platform === 'win32' });
-  const before = statSync(join(ROOT, cssSrc)).size;
-  const after = statSync(join(ROOT, cssOut)).size;
-  done.push(`${cssSrc}: ${before} -> ${after} bytes`);
+// Also minify css/*.css -> css/*.min.css (main.css, consent.css)
+const cssDir = join(ROOT, 'css');
+if (existsSync(cssDir)) {
+  for (const f of readdirSync(cssDir)) {
+    if (!f.endsWith('.css') || f.endsWith('.min.css')) continue;
+    const cssSrc = join('css', f);
+    const cssOut = cssSrc.replace(/\.css$/, '.min.css');
+    execFileSync(NPX, ['esbuild', cssSrc, '--minify', '--charset=utf8', `--outfile=${cssOut}`],
+      { cwd: ROOT, stdio: 'pipe', shell: process.platform === 'win32' });
+    const before = statSync(join(ROOT, cssSrc)).size;
+    const after = statSync(join(ROOT, cssOut)).size;
+    done.push(`${cssSrc}: ${before} -> ${after} bytes`);
+  }
 }
 
 console.log('✅ minified ' + done.length + ' files');

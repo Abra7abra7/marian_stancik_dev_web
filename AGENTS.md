@@ -39,15 +39,15 @@ Full brand voice & positioning live in [`.agents/product-marketing.md`](.agents/
   - Every PR branch gets an automatic Cloudflare Pages preview URL.
 - **Edge Functions (`functions/`):**
   - `functions/_middleware.js` — Single-hop `301` apex (`marianstancik.dev` → `www.marianstancik.dev/en/` for `/`), per-isolate POST `/api/*` rate limit, and content negotiation (`Accept: text/markdown` serves clean `.md` twins for AI agents incl. `/en/` and `/en/blog/`).
-  - `functions/api/_email.js` — Unified e-mail sender using **Resend API (EU Ireland `eu-west-1`, zero tracking pixels)** from `Marian Stancik <info@marianstancik.dev>` (`Reply-To: info@marianstancik.dev`), with optional legacy Gmail fallback (`functions/api/_gmail.js`).
-  - `functions/api/subscribe.js` + `functions/api/confirm.js` + `functions/api/unsubscribe.js` — Strict **GDPR double opt-in** Starter Kit delivery (`.md` bundles in `downloads/`) + **1-click Art. 7(3)/17 consent withdrawal & RFC 8058 `List-Unsubscribe`** with constant-time HMAC-SHA256 verification (`crypto.subtle.verify`), honeypot, server-side `consent === true` check, optional Cloudflare Turnstile (`TURNSTILE_SECRET_KEY`), and EU AI Act Art. 50 footer disclosures.
-  - `functions/api/resend-inbound.js` — Verified (`Svix` HMAC-SHA256 + 5-min replay window) `POST /api/resend-inbound` webhook for Resend `email.received` events; fetches full inbound message via Resend Receiving API and forwards to `ADMIN_EMAIL` with `Reply-To` set to the original sender.
+  - `functions/api/_email.js` — Unified e-mail sender using **Resend API (EU Ireland `eu-west-1`, zero tracking pixels)** from `Marian Stancik <info@marianstancik.dev>` (`Reply-To: info@marianstancik.dev`). Legacy Gmail API fallback (`_gmail.js`) has been removed.
+  - `functions/api/subscribe.js` + `functions/api/confirm.js` + `functions/api/unsubscribe.js` — Strict **GDPR double opt-in** Starter Kit delivery (`.md` bundles in `downloads/`) + **1-click Art. 7(3)/17 consent withdrawal & RFC 8058 `List-Unsubscribe`** with constant-time HMAC-SHA256 verification (`crypto.subtle.verify`), honeypot, server-side `consent === true` check, strict `OPTIN_SECRET` requirement, optional Cloudflare Turnstile (`TURNSTILE_SECRET_KEY`), and EU AI Act Art. 50 footer disclosures.
+  - `functions/api/resend-inbound.js` — Verified (`Svix` HMAC-SHA256 + 5-min replay window) `POST /api/resend-inbound` webhook for Resend `email.received` events; fetches full inbound message via Resend Receiving API and forwards to `ADMIN_EMAIL` (`marianstancik@agentmail.to`) with `Reply-To` set to the original sender.
   - Required Cloudflare Pages **Production** Environment Variables (names only — never commit values): `RESEND_API_KEY` (Secret), `RESEND_WEBHOOK_SECRET` (Secret), `OPTIN_SECRET` (Secret), `ADMIN_EMAIL` (Text, e.g. `marianstancik@agentmail.to`). Optional: `EMAIL_FROM`, `EMAIL_REPLY_TO`, `AGENT_FORWARD_EMAIL`, `TURNSTILE_SECRET_KEY`.
 - **Analytics & DNS:**
   - **PostHog EU Cloud (Frankfurt)** via `js/posthog.js` — strict opt-in only (zero requests / cookies before explicit consent).
   - **Cloudflare DNS** (`marianstancik.dev`) — Cloudflare Pages CNAMEs (`@`, `www`), Resend EU Ireland MX/SPF/DKIM/DMARC (`inbound-smtp.eu-west-1.amazonaws.com` + `send.marianstancik.dev`), Google Search Console TXT, and Cloudflare CAA records.
 - **Decommissioned / Removed Services:**
-  - Legacy Hetzner CRM webhook, Umami analytics, legacy Cloudflare Worker (`api.marianstancik.dev`), `/api/geo-check`, `/api/invoice/[id]`, Gmail OAuth env vars (replaced by Resend EU), Vercel, `app.marianstancik.dev`, `hpi.marianstancik.dev`, and Stripe product pages.
+  - **Decommissioned / Removed Services & Legacy Files:** Legacy Hetzner CRM webhook, Umami analytics, legacy Cloudflare Worker (`api.marianstancik.dev`), `/api/geo-check`, `/api/invoice/[id]`, Gmail API fallback (`functions/api/_gmail.js`), `cloudflare/`, `apps-script/`, `images/drone/`, `images/ig/`, legacy root `locales/{en,sk,de,pl}.json`, 26 obsolete scripts, `logo-ascentia.*`, unused favicons/`browserconfig.xml`, Vercel, `app.marianstancik.dev`, `hpi.marianstancik.dev`, and Stripe product pages.
 
 ---
 
@@ -56,11 +56,15 @@ Full brand voice & positioning live in [`.agents/product-marketing.md`](.agents/
 ```
 .agents/product-marketing.md     # SINGLE SOURCE OF TRUTH for brand voice, positioning & proof points
 AGENTS.md                        # SINGLE SOURCE OF TRUTH for agent rules, architecture & workflows
-css/main.css                     # Readable design system source (Emblem Midnight Navy #0D1520 / #131D2C + Emblem Bronze #8D7251 / #A88A62 / #B79970 / #D1B27F)
+css/main.css                     # Pruned, @layer-structured design system source (Emblem Midnight Navy #0D1520 / #131D2C + Emblem Bronze #8D7251 / #A88A62 / #B79970 / #D1B27F; @view-transition, color-scheme: dark, content-visibility, forced-colors, native <dialog> consent)
 css/main.min.css                 # GENERATED minified CSS served in production (via node scripts/minify_js.mjs)
+css/consent.css (+ .min.css)     # Standalone stylesheet for native <dialog> consent banner on legal & blog post pages without main.min.css
 js/three-bg.js (+ .min.js)       # Zero-CDN 2D <canvas> ambient background (mobile-disabled, pauses on hidden tab)
+js/posthog.js (+ .min.js)        # Opt-in PostHog EU loader + native <dialog> cookie consent banner (zero inline <style>)
+js/tools.js (+ .min.js)          # Prompt Library copy + filter interactions with aria-live announcements
 404.html                         # Real HTTP 404 page (disables Cloudflare Pages SPA Soft-404 fallback)
-_headers                         # Cloudflare Pages security headers (CSP incl. PostHog EU + Turnstile) + caching
+_headers                         # Cloudflare Pages security headers (CSP base-uri 'none', COOP, CORP, Speculation-Rules, PostHog EU + Turnstile) + caching
+speculation-rules.json           # Moderate prerender / conservative prefetch rules (excludes /api/*, /downloads/*, query URLs)
 _redirects                       # Permanent 301 redirects (root / -> /en/, unprefixed templates -> /{lang}/, consolidated blog duplicates)
 index.html                       # EN source template for homepage (root / 302 -> /en/)
 how-it-works.html, how-it-works-sk.html
@@ -113,7 +117,7 @@ scripts/                         # dev_server.py, build_i18n.py, check_i18n.py, 
 
 ```bash
 python3 scripts/dev_server.py 8080        # Local dev server with clean URLs (npm run dev)
-node scripts/minify_js.mjs                # Minify js/*.js + js/i18n/*.js + css/main.css -> css/main.min.css
+node scripts/minify_js.mjs                # Minify js/*.js + js/i18n/*.js + css/*.css -> *.min.{js,css}
 python3 scripts/build_i18n.py             # Rebuild /en /sk /cs /de /pl + js/i18n chunks
 python3 scripts/build_i18n.py --check     # Fails if generated pages are stale
 python3 scripts/check_i18n.py             # Checks hreflang, canonical, internal links, sitemap
@@ -132,5 +136,5 @@ python3 scripts/verify_site.py            # Full 10-tier verification suite (mus
 3. **GDPR & EU AI Act first.** Keep double opt-in intact, never add unapproved trackers/cookies, keep Art. 50 disclosure and the 3rd-year law student non-legal-advice boundary visible everywhere.
 4. **Single source of truth.** When updating UI text, edit the template + all 5 `locales/ui/{en,sk,cs,de,pl}.json` files (100% key parity), then run `python3 scripts/build_i18n.py` and `python3 scripts/verify_site.py`.
 5. **Invent nothing.** Never fabricate prices, metrics, legal claims, or testimonials. If something is unconfirmed, mark `TODO: confirm`.
-6. **Keep it simple.** Plain, calm, constructive language, Emblem Midnight Navy (`#0D1520` / `#131D2C`) + locked Emblem Bronze (`#8D7251` deep / `#A88A62` primary / `#B79970` accent / `#D1B27F` hover highlight) (`css/main.css`), no page-level `<style>` blocks on templates, no e-shop clutter, WhatsApp (`+421 940 377 855`) always easy to find. Untranslated `cs/de/pl` versions of `how-it-works` and `tools/prompt-library` are marked `noindex, follow` and excluded from `sitemap.xml` until translated. Decommissioned `cloudflare/dashboard`, `geo/success`, `assets/*.pdf`, and `AUDIT.md` have been removed.
+6. **Keep it simple.** Plain, calm, constructive language, Emblem Midnight Navy (`#0D1520` / `#131D2C`) + locked Emblem Bronze (`#8D7251` deep / `#A88A62` primary / `#B79970` accent / `#D1B27F` hover highlight) (`css/main.css` with `@layer`, `@view-transition`, `color-scheme: dark`, `content-visibility`), no inline `style=` on templates, no e-shop clutter, WhatsApp (`+421 940 377 855`) always easy to find. Untranslated `cs/de/pl` versions of `how-it-works` and `tools/prompt-library` are marked `noindex, follow` and excluded from `sitemap.xml` until translated. Decommissioned `cloudflare/`, `apps-script/`, `functions/api/_gmail.js`, `geo/success`, `assets/*.pdf`, legacy `locales/*.json`, `images/drone/`, `images/ig/`, 26 dead scripts, and `AUDIT.md` have been removed.
 7. **Always keep `AGENTS.md` up to date (Mandatory).** Whenever you add, remove, or change any service, third-party processor, Cloudflare/GitHub environment variable, API endpoint, legal document, DNS/e-mail setup, workflow, or repository structure, you **MUST** update `AGENTS.md` in the **same Pull Request** before merging. Never leave `AGENTS.md` out of sync with the live codebase.

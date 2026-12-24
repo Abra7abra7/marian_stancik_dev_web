@@ -26,7 +26,7 @@ async function handleUnsubscribe(context, isPost) {
   const url = new URL(request.url);
   const token = (url.searchParams.get('token') || '').trim();
 
-  const secret = env.OPTIN_SECRET || env.CRM_WEBHOOK_KEY || env.GMAIL_CLIENT_SECRET;
+  const secret = env.OPTIN_SECRET;
   if (!secret) {
     return new Response('Opt-in signing secret not configured', { status: 500 });
   }
@@ -62,7 +62,7 @@ async function handleUnsubscribe(context, isPost) {
   const timeStr = now.toTimeString().split(' ')[0];
 
   if (hasEmailConfig(env)) {
-    const adminEmail = env.ADMIN_EMAIL || env.GMAIL_USER || '';
+    const adminEmail = env.ADMIN_EMAIL || '';
     if (adminEmail) {
       await sendEmail(env, {
         to: adminEmail,
