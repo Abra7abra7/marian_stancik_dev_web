@@ -332,12 +332,144 @@ def sync_sitemap(config):
         f.write("\n".join(xml) + "\n")
     print("  Updated sitemap.xml")
 
+def sync_rss_and_blog_md():
+    """Keep rss.xml and blog/index.html.md synced with blog/posts.json (newest first)."""
+    from xml.sax.saxutils import escape as xml_escape
+    print("Generating rss.xml & blog/index.html.md...")
+    if not os.path.exists(POSTS_JSON):
+        return
+    with open(POSTS_JSON, 'r', encoding='utf-8') as f:
+        posts = json.load(f)
+    if not posts:
+        return
+
+    site = 'https://www.marianstancik.dev'
+    newest_date = posts[0].get('date', datetime.date.today().isoformat())
+
+    rss_lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0">',
+        '  <channel>',
+        '    <title>Marian Stancik — Blog</title>',
+        f'    <link>{site}/en/blog/</link>',
+        '    <description>Practical notes on autonomous AI agents (Hermes Agent, OpenBot), token economics, guardrails, and EU AI Act reflections.</description>',
+        f'    <lastBuildDate>{xml_escape(newest_date)}</lastBuildDate>',
+    ]
+    for p in posts:
+        url = f"{site}/{p['url'].lstrip('/')}"
+        rss_lines.extend([
+            '    <item>',
+            f"      <title>{xml_escape(p['title'])} — Marian Stancik</title>",
+            f'      <link>{xml_escape(url)}</link>',
+            f'      <guid isPermaLink="true">{xml_escape(url)}</guid>',
+            f"      <pubDate>{xml_escape(p.get('date', newest_date))}</pubDate>",
+            f"      <description>{xml_escape(p.get('excerpt', ''))}</description>",
+            '    </item>',
+        ])
+    rss_lines.extend(['  </channel>', '</rss>', ''])
+    with open(os.path.join(BASE_DIR, 'rss.xml'), 'w', encoding='utf-8') as f:
+        f.write("\n".join(rss_lines))
+    print(f"  Updated rss.xml ({len(posts)} items, latest {newest_date})")
+
+    md_lines = [
+        '# Marian Stancik — Blog Archive',
+        '',
+        'Practical notes on autonomous AI agents (Hermes Agent, OpenBot), real token economics, guardrails, and EU AI Act & privacy reflections.',
+        '',
+        '## Articles',
+        '',
+    ]
+    for p in posts:
+        url = f"{site}/{p['url'].lstrip('/')}"
+        md_lines.append(f"- [{p['title']}]({url}) ({p.get('date', '')}): {p.get('excerpt', '')}")
+    md_lines.extend([
+        '',
+        '## Feeds',
+        '',
+        f'- [Feed JSON]({site}/blog/posts.json)',
+        f'- [RSS XML Feed]({site}/rss.xml)',
+        f'- [LLM Context]({site}/llms.txt)',
+        '',
+    ])
+    with open(os.path.join(BASE_DIR, 'blog', 'index.html.md'), 'w', encoding='utf-8') as f:
+        f.write("\n".join(md_lines))
+    print(f"  Updated blog/index.html.md ({len(posts)} articles)")
+
+def sync_blog_index_template():
+    """Keep blog/index.html (#postContainer + JSON-LD ItemList) synced with blog/posts.json."""
+    import sys as _sys
+    _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from build_i18n import post_card, post_exists, post_rel, SITE
+
+    blog_idx_path = os.path.join(BASE_DIR, 'blog', 'index.html')
+    if not os.path.exists(POSTS_JSON) or not os.path.exists(blog_idx_path):
+        return
+    print("Syncing blog/index.html with blog/posts.json...")
+    with open(POSTS_JSON, 'r', encoding='utf-8') as f:
+        posts = json.load(f)
+    with open(blog_idx_path, 'r', encoding='utf-8') as f:
+        doc = f.read()
+
+    # Build fresh #postsEn, #postsSk, #postsDe, #postsPl blocks
+    groups = []
+    for lang, gid, hidden in [
+        ('en', 'postsEn', False),
+        ('sk', 'postsSk', True),
+        ('de', 'postsDe', True),
+        ('pl', 'postsPl', True),
+    ]:
+        style_attr = ' style="display:none;"' if hidden else ''
+        cards = ''.join(post_card(p, lang) for p in posts if post_exists(lang, p['slug']))
+        groups.append(f'    <div id="{gid}" class="posts-group"{style_attr}>{cards}\n    </div>')
+    new_main_inner = "\n" + "\n\n".join(groups) + "\n  "
+    doc, n_main = re.subn(
+        r'(<main class="post-list" id="postContainer">).*?(</main>)',
+        lambda m: m.group(1) + new_main_inner + m.group(2),
+        doc,
+        count=1,
+        flags=re.S,
+    )
+    if n_main != 1:
+        print("  WARNING: Could not locate #postContainer in blog/index.html")
+
+    # Refresh top-10 JSON-LD ItemList inside blog/index.html
+    def refresh_jsonld(match):
+        try:
+            data = json.loads(match.group(2))
+        except Exception:
+            return match.group(0)
+        for node in data.get('@graph', [data]):
+            if node.get('@type') == 'Blog' and isinstance(node.get('mainEntity'), dict):
+                top_items = []
+                for idx, p in enumerate(posts[:10], start=1):
+                    top_items.append({
+                        "@type": "ListItem",
+                        "position": idx,
+                        "url": f"{SITE}/{post_rel('en', p['slug'])}",
+                        "name": p['title'],
+                    })
+                node['mainEntity']['itemListElement'] = top_items
+        return match.group(1) + "\n" + json.dumps(data, ensure_ascii=False, indent=2) + "\n" + match.group(3)
+
+    doc = re.sub(
+        r'(<script type="application/ld\+json">)(.*?)(</script>)',
+        refresh_jsonld,
+        doc,
+        count=1,
+        flags=re.S,
+    )
+    with open(blog_idx_path, 'w', encoding='utf-8') as f:
+        f.write(doc)
+    print(f"  Updated blog/index.html ({len(posts)} posts, latest {posts[0]['date'] if posts else 'n/a'})")
+
 def main():
     print("=== STARTING SITE SYNC ENGINE ===")
     config = load_config()
     sync_blog_markdown_files()
     sync_llms_txt(config)
     sync_sitemap(config)
+    sync_rss_and_blog_md()
+    sync_blog_index_template()
     print("=== SITE SYNC COMPLETE (100% OK) ===")
 
 if __name__ == '__main__':
